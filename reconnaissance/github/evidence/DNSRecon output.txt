@@ -1,0 +1,487 @@
+└─$ dnsrecon -d github.com -n 1.1.1.1,9.9.9.9 -t std -k -b -y --disable_check_recursion --disable_check_bindversion -c "dnsrecon (github.com).csv"
+2026-12-21T18:08:43.674327+0100 INFO Starting enumeration for domain: github.com
+2026-12-21T18:08:43.674599+0100 INFO std: Performing General Enumeration against: github.com...
+2026-12-21T18:08:44.058804+0100 ERROR No answer for DNSSEC query for github.com
+2026-12-21T18:08:44.469281+0100 INFO     SOA ns-1707.awsdns-21.co.uk 205.251.198.171
+2026-12-21T18:08:44.469714+0100 INFO     SOA ns-1707.awsdns-21.co.uk 2600:9000:5306:ab00::1
+2026-12-21T18:08:46.384815+0100 INFO     NS dns4.p08.nsone.net 198.51.45.72
+2026-12-21T18:08:46.385271+0100 INFO     NS dns4.p08.nsone.net 2a00:edc0:6259:7:8::4
+2026-12-21T18:08:46.385570+0100 INFO     NS ns-1707.awsdns-21.co.uk 205.251.198.171
+2026-12-21T18:08:46.385827+0100 INFO     NS ns-1707.awsdns-21.co.uk 2600:9000:5306:ab00::1
+2026-12-21T18:08:46.386095+0100 INFO     NS ns-421.awsdns-52.com 205.251.193.165
+2026-12-21T18:08:46.386332+0100 INFO     NS ns-421.awsdns-52.com 2600:9000:5301:a500::1
+2026-12-21T18:08:46.386560+0100 INFO     NS dns2.p08.nsone.net 198.51.45.8
+2026-12-21T18:08:46.386815+0100 INFO     NS dns2.p08.nsone.net 2a00:edc0:6259:7:8::2
+2026-12-21T18:08:46.387054+0100 INFO     NS dns1.p08.nsone.net 198.51.44.8
+2026-12-21T18:08:46.387274+0100 INFO     NS dns1.p08.nsone.net 2620:4d:4000:6259:7:8:0:1
+2026-12-21T18:08:46.387489+0100 INFO     NS dns3.p08.nsone.net 198.51.44.72
+2026-12-21T18:08:46.387754+0100 INFO     NS dns3.p08.nsone.net 2620:4d:4000:6259:7:8:0:3
+2026-12-21T18:08:46.388013+0100 INFO     NS ns-520.awsdns-01.net 205.251.194.8
+2026-12-21T18:08:46.388231+0100 INFO     NS ns-520.awsdns-01.net 2600:9000:5302:800::1
+2026-12-21T18:08:46.388443+0100 INFO     NS ns-1283.awsdns-32.org 205.251.197.3
+2026-12-21T18:08:46.388659+0100 INFO     NS ns-1283.awsdns-32.org 2600:9000:5305:300::1
+2026-12-21T18:08:46.930642+0100 INFO     MX github-com.mail.protection.outlook.com 52.101.202.159
+2026-12-21T18:08:46.931110+0100 INFO     MX github-com.mail.protection.outlook.com 52.101.202.156
+2026-12-21T18:08:46.931439+0100 INFO     MX github-com.mail.protection.outlook.com 52.101.60.173
+2026-12-21T18:08:46.931779+0100 INFO     MX github-com.mail.protection.outlook.com 52.101.41.206
+2026-12-21T18:08:46.932065+0100 INFO     MX github-com.mail.protection.outlook.com 2a01:111:f403:c946::10
+2026-12-21T18:08:46.932342+0100 INFO     MX github-com.mail.protection.outlook.com 2a01:111:f403:c95d::e
+2026-12-21T18:08:46.932618+0100 INFO     MX github-com.mail.protection.outlook.com 2a01:111:f403:f900::1
+2026-12-21T18:08:46.932907+0100 INFO     MX github-com.mail.protection.outlook.com 2a01:111:f403:c918::3
+2026-12-21T18:08:47.114265+0100 INFO     A github.com 140.82.121.3
+2026-12-21T18:08:51.203464+0100 INFO     TXT github.com 00Dd0000000hHE0=1TBKg000000TN2r
+2026-12-21T18:08:51.204044+0100 INFO     TXT github.com MS=6BF03E6AF5CB689E315FB6199603BABF2C88D805
+2026-12-21T18:08:51.204414+0100 INFO     TXT github.com MS=ms44452932
+2026-12-21T18:08:51.204705+0100 INFO     TXT github.com MS=ms58704441
+2026-12-21T18:08:51.204979+0100 INFO     TXT github.com TAILSCALE-xOzoDvFUzZr5YYVCQFuD
+2026-12-21T18:08:51.205242+0100 INFO     TXT github.com adobe-idp-site-verification=b92c9e999aef825edc36e0a3d847d2dbad5b2fc0e05c79ddd7a16139b48ecf4b
+2026-12-21T18:08:51.205548+0100 INFO     TXT github.com anthropic-domain-verification-4az7qn=if8YWuRRqwLycGJDooumzHtxm
+2026-12-21T18:08:51.205813+0100 INFO     TXT github.com apple-domain-verification=RyQhdzTl6Z6x8ZP4
+2026-12-21T18:08:51.206092+0100 INFO     TXT github.com atlassian-domain-verification=jjgw98AKv2aeoYFxiL/VFaoyPkn3undEssTRuMg6C/3Fp/iqhkV4HVV7WjYlVeF8
+2026-12-21T18:08:51.206407+0100 INFO     TXT github.com calendly-site-verification=at0DQARi7IZvJtXQAWhMqpmIzpvoBNF7aam5VKKxP
+2026-12-21T18:08:51.206719+0100 INFO     TXT github.com cursor-domain-verification-gtfwmt=1rfLOtiTngX5QSxD5HvNKTvm3
+2026-12-21T18:08:51.207033+0100 INFO     TXT github.com docusign=087098e3-3d46-47b7-9b4e-8a23028154cd
+2026-12-21T18:08:51.207324+0100 INFO     TXT github.com facebook-domain-verification=39xu4jzl7roi7x0n93ldkxjiaarx50
+2026-12-21T18:08:51.207578+0100 INFO     TXT github.com google-site-verification=82Le34Flgtd15ojYhHlGF_6g72muSjamlMVThBOJpks
+2026-12-21T18:08:51.207872+0100 INFO     TXT github.com google-site-verification=UTM-3akMgubp6tQtgEuAkYNYLyYAvpTnnSrDMWoDR3o
+2026-12-21T18:08:51.208128+0100 INFO     TXT github.com jamf-site-verification=XtaPNIYghF_e_xRDI8CjgQ
+2026-12-21T18:08:51.208296+0100 INFO     TXT github.com krisp-domain-verification=ZlyiK7XLhnaoUQb2hpak1PLY7dFkl1WE
+2026-12-21T18:08:51.208371+0100 INFO     TXT github.com loom-site-verification=f3787154f1154b7880e720a511ea664d
+2026-12-21T18:08:51.208446+0100 INFO     TXT github.com miro-verification=d2e174fdb00c71e0bcf58f8e58c3da2dd80dcfa9
+2026-12-21T18:08:51.208521+0100 INFO     TXT github.com openai-domain-verification=dv-3nh33eQwdkotMIAzLrIDVZo1
+2026-12-21T18:08:51.208604+0100 INFO     TXT github.com serval-domain-verification-ydryhj=qbkiEakpwEpTvHh5fIiCqtaue
+2026-12-21T18:08:51.208680+0100 INFO     TXT github.com shopify-verification-code=t1YPwcmvnxZyBycaCpk1MPyWoFs72o
+2026-12-21T18:08:51.208764+0100 INFO     TXT github.com stripe-verification=f88ef17321660a01bab1660454192e014defa29ba7b8de9633c69d6b4912217f
+2026-12-21T18:08:51.208861+0100 INFO     TXT github.com v=spf1 ip4:192.30.252.0/22 ip4:172.170.10.240/28 ip4:40.78.162.192/28 ip4:172.170.3.48/28 include:spf.protection.outlook.com include:_netblocks.google.com include:_netblocks2.google.com include:mail.zendesk.com include:_spf.salesforce.com include:servers.mcsv.net include:mktomail.com include:sendgrid.net ip4:62.253.227.114 ip4:166.78.69.169 ip4:166.78.69.170 ip4:166.78.71.131 ~all
+2026-12-21T18:08:51.717738+0100 INFO Enumerating SRV Records
+2026-12-21T18:08:52.426074+0100 INFO     SRV _sipfederationtls._tcp.github.com sipfed.online.lync.com 52.112.124.11 5061
+2026-12-21T18:08:52.723977+0100 INFO 1 Records Found
+2026-12-21T18:08:52.724616+0100 INFO Performing Bing Search Enumeration
+2026-12-21T18:10:25.309191+0100 INFO 0 Records Found
+2026-12-21T18:10:25.309356+0100 INFO Performing Yandex Search Enumeration
+2026-12-21T18:11:51.190532+0100 INFO Performing Crt.sh Search Enumeration
+2026-12-21T18:12:20.841920+0100 INFO     *.registry.github.com wildcard
+2026-12-21T18:12:20.842117+0100 INFO     *.registry.github.com wildcard
+2026-12-21T18:12:20.842198+0100 INFO     *.examregistration-uat-api.github.com wildcard
+2026-12-21T18:12:20.842279+0100 INFO     *.github.com wildcard
+2026-12-21T18:12:20.842355+0100 INFO     *.github.com wildcard
+2026-12-21T18:12:20.842436+0100 INFO     *.examadmin.github.com wildcard
+2026-12-21T18:12:20.842508+0100 INFO     *.examregistration-api.github.com wildcard
+2026-12-21T18:12:20.842592+0100 INFO     *.examregistration-api.github.com wildcard
+2026-12-21T18:12:20.842665+0100 INFO     *.pkg.github.com wildcard
+2026-12-21T18:12:20.842722+0100 INFO     *.smtp.github.com wildcard
+2026-12-21T18:12:20.842783+0100 INFO     *.smtp.github.com wildcard
+2026-12-21T18:12:20.842847+0100 INFO     *.github.com wildcard
+2026-12-21T18:12:20.842903+0100 INFO     *.github.com wildcard
+2026-12-21T18:12:20.842960+0100 INFO     *.github.com wildcard
+2026-12-21T18:12:20.843019+0100 INFO     *.github.com wildcard
+2026-12-21T18:12:20.843090+0100 INFO     *.octocaptcha.review-lab.github.com wildcard
+2026-12-21T18:12:20.843186+0100 INFO     *.octocaptcha.review-lab.github.com wildcard
+2026-12-21T18:12:20.843276+0100 INFO     *.registry.github.com wildcard
+2026-12-21T18:12:20.843345+0100 INFO     *.registry.github.com wildcard
+2026-12-21T18:12:20.843413+0100 INFO     *.github.com wildcard
+2026-12-21T18:12:20.843467+0100 INFO     *.github.com wildcard
+2026-12-21T18:12:20.843521+0100 INFO     *.examadmin.github.com wildcard
+2026-12-21T18:12:20.843588+0100 INFO     *.examadmin.github.com wildcard
+2026-12-21T18:12:20.843656+0100 INFO     *.examregistration-api.github.com wildcard
+2026-12-21T18:12:20.843722+0100 INFO     *.examregistration-api.github.com wildcard
+2026-12-21T18:12:20.843777+0100 INFO     *.examregistration-uat-api.github.com wildcard
+2026-12-21T18:12:20.843859+0100 INFO     *.examregistration-uat-api.github.com wildcard
+2026-12-21T18:12:20.843918+0100 INFO     *.pkg.github.com wildcard
+2026-12-21T18:12:20.843972+0100 INFO     *.pkg.github.com wildcard
+2026-12-21T18:12:20.844025+0100 INFO     *.review-lab.github.com wildcard
+2026-12-21T18:12:20.844078+0100 INFO     *.review-lab.github.com wildcard
+2026-12-21T18:12:20.844139+0100 INFO     *.smtp.github.com wildcard
+2026-12-21T18:12:20.844193+0100 INFO     *.smtp.github.com wildcard
+2026-12-21T18:12:20.844288+0100 INFO     *.github.com wildcard
+2026-12-21T18:12:20.844344+0100 INFO     *.github.com wildcard
+2026-12-21T18:12:20.844399+0100 INFO     *.github.com wildcard
+2026-12-21T18:12:20.844454+0100 INFO     *.github.com wildcard
+2026-12-21T18:12:20.844509+0100 INFO     *.octocaptcha.review-lab.github.com wildcard
+2026-12-21T18:12:20.844563+0100 INFO     *.octocaptcha.review-lab.github.com wildcard
+2026-12-21T18:12:20.844621+0100 INFO     *.registry.github.com wildcard
+2026-12-21T18:12:20.844675+0100 INFO     *.registry.github.com wildcard
+2026-12-21T18:12:20.844731+0100 INFO     *.github.com wildcard
+2026-12-21T18:12:20.844785+0100 INFO     *.github.com wildcard
+2026-12-21T18:12:20.844860+0100 INFO     *.pkg.github.com wildcard
+2026-12-21T18:12:20.844917+0100 INFO     *.pkg.github.com wildcard
+2026-12-21T18:12:20.844971+0100 INFO     *.review-lab.github.com wildcard
+2026-12-21T18:12:20.845026+0100 INFO     *.review-lab.github.com wildcard
+2026-12-21T18:12:20.845082+0100 INFO     *.proxima-review-lab.github.com wildcard
+2026-12-21T18:12:20.845136+0100 INFO     *.proxima-review-lab.github.com wildcard
+2026-12-21T18:12:20.845190+0100 INFO     *.smtp.github.com wildcard
+2026-12-21T18:12:20.845244+0100 INFO     *.smtp.github.com wildcard
+2026-12-21T18:12:20.845305+0100 INFO     *.github.com wildcard
+2026-12-21T18:12:20.845372+0100 INFO     *.github.com wildcard
+2026-12-21T18:12:20.845440+0100 INFO     *.github.com wildcard
+2026-12-21T18:12:20.845493+0100 INFO     *.github.com wildcard
+2026-12-21T18:12:20.845546+0100 INFO     *.octocaptcha.review-lab.github.com wildcard
+2026-12-21T18:12:20.845600+0100 INFO     *.octocaptcha.review-lab.github.com wildcard
+2026-12-21T18:12:20.845657+0100 INFO     *.registry.github.com wildcard
+2026-12-21T18:12:20.845712+0100 INFO     *.registry.github.com wildcard
+2026-12-21T18:12:20.845766+0100 INFO     *.github.com wildcard
+2026-12-21T18:12:20.845822+0100 INFO     *.github.com wildcard
+2026-12-21T18:12:20.845879+0100 INFO     *.pkg.github.com wildcard
+2026-12-21T18:12:20.845934+0100 INFO     *.pkg.github.com wildcard
+2026-12-21T18:12:20.845988+0100 INFO     *.review-lab.github.com wildcard
+2026-12-21T18:12:20.846054+0100 INFO     *.review-lab.github.com wildcard
+2026-12-21T18:12:20.846107+0100 INFO     *.proxima-review-lab.github.com wildcard
+2026-12-21T18:12:20.846158+0100 INFO     *.proxima-review-lab.github.com wildcard
+2026-12-21T18:12:20.846215+0100 INFO     *.github.com wildcard
+2026-12-21T18:12:20.846267+0100 INFO     *.github.com wildcard
+2026-12-21T18:12:20.846320+0100 INFO     *.registry.github.com wildcard
+2026-12-21T18:12:20.846372+0100 INFO     *.registry.github.com wildcard
+2026-12-21T18:12:20.846426+0100 INFO     *.pkg.github.com wildcard
+2026-12-21T18:12:20.846478+0100 INFO     *.pkg.github.com wildcard
+2026-12-21T18:12:20.846530+0100 INFO     *.review-lab.github.com wildcard
+2026-12-21T18:12:20.846582+0100 INFO     *.review-lab.github.com wildcard
+2026-12-21T18:12:20.846639+0100 INFO     *.github.com wildcard
+2026-12-21T18:12:20.846690+0100 INFO     *.github.com wildcard
+2026-12-21T18:12:20.846743+0100 INFO     *.registry.github.com wildcard
+2026-12-21T18:12:20.846795+0100 INFO     *.registry.github.com wildcard
+2026-12-21T18:12:20.846849+0100 INFO     *.registry.github.com wildcard
+2026-12-21T18:12:20.846902+0100 INFO     *.registry.github.com wildcard
+2026-12-21T18:12:20.846955+0100 INFO     *.examadmin.github.com wildcard
+2026-12-21T18:12:20.847007+0100 INFO     *.examadmin.github.com wildcard
+2026-12-21T18:12:20.847058+0100 INFO     *.examregistration-api.github.com wildcard
+2026-12-21T18:12:20.847110+0100 INFO     *.examregistration-api.github.com wildcard
+2026-12-21T18:12:20.847164+0100 INFO     *.examregistration-uat-api.github.com wildcard
+2026-12-21T18:12:20.847221+0100 INFO     *.examregistration-uat-api.github.com wildcard
+2026-12-21T18:12:20.847275+0100 INFO     *.examadmin-uat.github.com wildcard
+2026-12-21T18:12:20.847328+0100 INFO     *.examadmin-uat.github.com wildcard
+2026-12-21T18:12:20.847380+0100 INFO     *.examadmin-uat.github.com wildcard
+2026-12-21T18:12:20.847432+0100 INFO     *.examadmin-uat.github.com wildcard
+2026-12-21T18:12:20.847494+0100 INFO     *.smtp.github.com wildcard
+2026-12-21T18:12:20.847547+0100 INFO     *.smtp.github.com wildcard
+2026-12-21T18:12:20.847606+0100 INFO     *.github.com wildcard
+2026-12-21T18:12:20.847660+0100 INFO     *.github.com wildcard
+2026-12-21T18:12:20.847723+0100 INFO     *.octocaptcha.review-lab.github.com wildcard
+2026-12-21T18:12:20.847787+0100 INFO     *.octocaptcha.review-lab.github.com wildcard
+2026-12-21T18:12:20.847836+0100 INFO     *.github.com wildcard
+2026-12-21T18:12:20.847885+0100 INFO     *.github.com wildcard
+2026-12-21T18:12:20.847934+0100 INFO     *.pkg.github.com wildcard
+2026-12-21T18:12:20.848024+0100 INFO     *.pkg.github.com wildcard
+2026-12-21T18:12:20.848071+0100 INFO     *.review-lab.github.com wildcard
+2026-12-21T18:12:20.848119+0100 INFO     *.review-lab.github.com wildcard
+2026-12-21T18:12:20.848168+0100 INFO     *.github.com wildcard
+2026-12-21T18:12:20.848234+0100 INFO     *.github.com wildcard
+2026-12-21T18:12:20.848330+0100 INFO     *.registry.github.com wildcard
+2026-12-21T18:12:20.848404+0100 INFO     *.registry.github.com wildcard
+2026-12-21T18:12:20.848460+0100 INFO     *.proxima-review-lab.github.com wildcard
+2026-12-21T18:12:20.848510+0100 INFO     *.smtp.github.com wildcard
+2026-12-21T18:12:20.848560+0100 INFO     *.octocaptcha.review-lab.github.com wildcard
+2026-12-21T18:12:20.848608+0100 INFO     *.octocaptcha.review-lab.github.com wildcard
+2026-12-21T18:12:20.848657+0100 INFO     *.github.com wildcard
+2026-12-21T18:12:20.848706+0100 INFO     *.github.com wildcard
+2026-12-21T18:12:20.848769+0100 INFO     *.github.com wildcard
+2026-12-21T18:12:20.848832+0100 INFO     *.github.com wildcard
+2026-12-21T18:12:20.848883+0100 INFO     *.pkg.github.com wildcard
+2026-12-21T18:12:20.848945+0100 INFO     *.pkg.github.com wildcard
+2026-12-21T18:12:20.849020+0100 INFO     *.review-lab.github.com wildcard
+2026-12-21T18:12:20.849082+0100 INFO     *.review-lab.github.com wildcard
+2026-12-21T18:12:20.849132+0100 INFO     *.github.com wildcard
+2026-12-21T18:12:20.849180+0100 INFO     *.github.com wildcard
+2026-12-21T18:12:20.849229+0100 INFO     *.github.com wildcard
+2026-12-21T18:12:20.849276+0100 INFO     *.github.com wildcard
+2026-12-21T18:12:20.849325+0100 INFO     *.smtp.github.com wildcard
+2026-12-21T18:12:20.849373+0100 INFO     *.smtp.github.com wildcard
+2026-12-21T18:12:20.849420+0100 INFO     *.smtp.github.com wildcard
+2026-12-21T18:12:20.849471+0100 INFO     *.smtp.github.com wildcard
+2026-12-21T18:12:20.849519+0100 INFO     *.smtp.github.com wildcard
+2026-12-21T18:12:20.849581+0100 INFO     *.proxima-review-lab.github.com wildcard
+2026-12-21T18:12:20.849647+0100 INFO     *.registry.github.com wildcard
+2026-12-21T18:12:20.849701+0100 INFO     *.github.com wildcard
+2026-12-21T18:12:20.849752+0100 INFO     *.github.com wildcard
+2026-12-21T18:12:20.849815+0100 INFO     *.github.com wildcard
+2026-12-21T18:12:20.849876+0100 INFO     *.review-lab.github.com wildcard
+2026-12-21T18:12:20.849925+0100 INFO     *.pkg.github.com wildcard
+2026-12-21T18:12:20.849988+0100 INFO     *.github.com wildcard
+2026-12-21T18:12:20.850050+0100 INFO     *.github.com wildcard
+2026-12-21T18:12:20.850098+0100 INFO     *.github.com wildcard
+2026-12-21T18:12:20.850159+0100 INFO     *.smtp.github.com wildcard
+2026-12-21T18:12:20.850221+0100 INFO     *.smtp.github.com wildcard
+2026-12-21T18:12:20.850282+0100 INFO     *.smtp.github.com wildcard
+2026-12-21T18:12:20.850345+0100 INFO     *.proxima-review-lab.github.com wildcard
+2026-12-21T18:12:20.850393+0100 INFO     *.registry.github.com wildcard
+2026-12-21T18:12:20.850444+0100 INFO     *.github.com wildcard
+2026-12-21T18:12:20.850506+0100 INFO     *.github.com wildcard
+2026-12-21T18:12:20.850569+0100 INFO     *.review-lab.github.com wildcard
+2026-12-21T18:12:20.850618+0100 INFO     *.review-lab.github.com wildcard
+2026-12-21T18:12:20.850681+0100 INFO     *.pkg.github.com wildcard
+2026-12-21T18:12:20.850742+0100 INFO     *.pkg.github.com wildcard
+2026-12-21T18:12:20.850817+0100 INFO     *.github.com wildcard
+2026-12-21T18:12:20.850865+0100 INFO     *.github.com wildcard
+2026-12-21T18:12:20.850915+0100 INFO     *.github.com wildcard
+2026-12-21T18:12:20.850991+0100 INFO     *.github.com wildcard
+2026-12-21T18:12:20.851041+0100 INFO     *.github.com wildcard
+2026-12-21T18:12:20.851089+0100 INFO     *.github.com wildcard
+2026-12-21T18:12:20.851150+0100 INFO     *.smtp.github.com wildcard
+2026-12-21T18:12:20.851214+0100 INFO     *.registry.github.com wildcard
+2026-12-21T18:12:20.851263+0100 INFO     *.registry.github.com wildcard
+2026-12-21T18:12:20.851317+0100 INFO     *.github.com wildcard
+2026-12-21T18:12:20.851381+0100 INFO     *.github.com wildcard
+2026-12-21T18:12:20.851443+0100 INFO     *.github.com wildcard
+2026-12-21T18:12:20.851509+0100 INFO     *.github.com wildcard
+2026-12-21T18:12:20.851562+0100 INFO     *.review-lab.github.com wildcard
+2026-12-21T18:12:20.851640+0100 INFO     *.review-lab.github.com wildcard
+2026-12-21T18:12:20.851689+0100 INFO     *.pkg.github.com wildcard
+2026-12-21T18:12:20.851809+0100 INFO     *.pkg.github.com wildcard
+2026-12-21T18:12:20.851874+0100 INFO     *.codespaces-dev.github.com wildcard
+2026-12-21T18:12:20.851923+0100 INFO     *.codespaces.github.com wildcard
+2026-12-21T18:12:20.851985+0100 INFO     *.codespaces-ppe.github.com wildcard
+2026-12-21T18:12:20.852033+0100 INFO     *.workspaces-dev.github.com wildcard
+2026-12-21T18:12:20.852081+0100 INFO     *.workspaces.github.com wildcard
+2026-12-21T18:12:20.852129+0100 INFO     *.workspaces-ppe.github.com wildcard
+2026-12-21T18:12:20.852190+0100 INFO     *.github.com wildcard
+2026-12-21T18:12:20.852253+0100 INFO     *.github.com wildcard
+2026-12-21T18:12:20.852308+0100 INFO     *.github.com wildcard
+2026-12-21T18:12:20.852393+0100 INFO     *.smtp.github.com wildcard
+2026-12-21T18:12:20.852474+0100 INFO     *.smtp.github.com wildcard
+2026-12-21T18:12:20.852544+0100 INFO     *.registry.github.com wildcard
+2026-12-21T18:12:20.852607+0100 INFO     *.registry.github.com wildcard
+2026-12-21T18:12:20.852675+0100 INFO     *.github.com wildcard
+2026-12-21T18:12:20.852724+0100 INFO     *.github.com wildcard
+2026-12-21T18:12:20.852791+0100 INFO     *.pkg.github.com wildcard
+2026-12-21T18:12:20.852853+0100 INFO     *.pkg.github.com wildcard
+2026-12-21T18:12:20.852908+0100 INFO     *.staging-lab.github.com wildcard
+2026-12-21T18:12:20.852974+0100 INFO     *.github.com wildcard
+2026-12-21T18:12:20.853024+0100 INFO     *.github.com wildcard
+2026-12-21T18:12:20.853096+0100 INFO     *.github.com wildcard
+2026-12-21T18:12:20.853176+0100 INFO     *.github.com wildcard
+2026-12-21T18:12:20.853241+0100 INFO     *.github.com wildcard
+2026-12-21T18:12:20.853305+0100 INFO     *.review-lab.github.com wildcard
+2026-12-21T18:12:20.853355+0100 INFO     *.review-lab.github.com wildcard
+2026-12-21T18:12:20.853417+0100 INFO     *.review-lab.github.com wildcard
+2026-12-21T18:12:20.853467+0100 INFO     *.branch.github.com wildcard
+2026-12-21T18:12:20.853530+0100 INFO     *.branch.github.com wildcard
+2026-12-21T18:12:20.853583+0100 INFO     *.smtp.github.com wildcard
+2026-12-21T18:12:20.853646+0100 INFO     *.smtp.github.com wildcard
+2026-12-21T18:12:20.853708+0100 INFO     *.smtp.github.com wildcard
+2026-12-21T18:12:20.853755+0100 INFO     *.github.com wildcard
+2026-12-21T18:12:20.853804+0100 INFO     *.github.com wildcard
+2026-12-21T18:12:20.853852+0100 INFO     *.github.com wildcard
+2026-12-21T18:12:20.853902+0100 INFO     *.github.com wildcard
+2026-12-21T18:12:20.853951+0100 INFO     *.github.com wildcard
+2026-12-21T18:12:20.853999+0100 INFO     *.registry.github.com wildcard
+2026-12-21T18:12:20.854061+0100 INFO     *.registry.github.com wildcard
+2026-12-21T18:12:20.854137+0100 INFO     *.github.com wildcard
+2026-12-21T18:12:20.854197+0100 INFO     *.branch.github.com wildcard
+2026-12-21T18:12:20.854255+0100 INFO     *.rs.github.com wildcard
+2026-12-21T18:12:20.854304+0100 INFO     *.github.com wildcard
+2026-12-21T18:12:20.854356+0100 INFO     *.github.com wildcard
+2026-12-21T18:12:20.854409+0100 INFO     *.rs.github.com wildcard
+2026-12-21T18:12:20.854472+0100 INFO     *.id.github.com wildcard
+2026-12-21T18:12:20.854534+0100 INFO     *.github.com wildcard
+2026-12-21T18:12:20.854587+0100 INFO     *.hq.github.com wildcard
+2026-12-21T18:12:20.854636+0100 INFO     *.github.com wildcard
+2026-12-21T18:12:20.854690+0100 INFO     *.stg.github.com wildcard
+2026-12-21T18:12:20.854740+0100 INFO     *.rs.github.com wildcard
+2026-12-21T18:12:20.854789+0100 INFO     *.stg.github.com wildcard
+2026-12-21T18:12:20.854836+0100 INFO     *.github.com wildcard
+2026-12-21T18:12:20.854885+0100 INFO     *.github.com wildcard
+2026-12-21T18:12:21.225508+0100 INFO     CNAME design-camp.github.com github.github.io
+2026-12-21T18:12:21.225641+0100 INFO     A github.github.io 185.199.108.153
+2026-12-21T18:12:21.225712+0100 INFO     A github.github.io 185.199.109.153
+2026-12-21T18:12:21.225771+0100 INFO     A github.github.io 185.199.110.153
+2026-12-21T18:12:21.225826+0100 INFO     A github.github.io 185.199.111.153
+2026-12-21T18:12:21.225879+0100 INFO     CNAME design-camp.github.com github.github.io
+2026-12-21T18:12:21.554710+0100 INFO     CNAME ghicons.github.com github.github.io
+2026-12-21T18:12:21.554890+0100 INFO     A github.github.io 185.199.108.153
+2026-12-21T18:12:21.554990+0100 INFO     A github.github.io 185.199.109.153
+2026-12-21T18:12:21.555119+0100 INFO     A github.github.io 185.199.110.153
+2026-12-21T18:12:21.555181+0100 INFO     A github.github.io 185.199.111.153
+2026-12-21T18:12:21.555314+0100 INFO     CNAME ghicons.github.com github.github.io
+2026-12-21T18:12:22.249405+0100 INFO     CNAME emails.github.com mkto-sj180011.com
+2026-12-21T18:12:22.249615+0100 INFO     A mkto-sj180011.com 104.17.72.206
+2026-12-21T18:12:22.249727+0100 INFO     A mkto-sj180011.com 104.17.71.206
+2026-12-21T18:12:22.249845+0100 INFO     A mkto-sj180011.com 104.17.70.206
+2026-12-21T18:12:22.249945+0100 INFO     A mkto-sj180011.com 104.17.74.206
+2026-12-21T18:12:22.250049+0100 INFO     A mkto-sj180011.com 104.17.73.206
+2026-12-21T18:12:22.556664+0100 INFO     CNAME spotlights-feed.github.com github.github.io
+2026-12-21T18:12:22.556826+0100 INFO     A github.github.io 185.199.108.153
+2026-12-21T18:12:22.556927+0100 INFO     A github.github.io 185.199.109.153
+2026-12-21T18:12:22.557045+0100 INFO     A github.github.io 185.199.110.153
+2026-12-21T18:12:22.557130+0100 INFO     A github.github.io 185.199.111.153
+2026-12-21T18:12:22.557228+0100 INFO     CNAME spotlights-feed.github.com github.github.io
+2026-12-21T18:12:22.966340+0100 INFO     A f.cloud.github.com 185.199.109.133
+2026-12-21T18:12:22.966542+0100 INFO     A f.cloud.github.com 185.199.110.133
+2026-12-21T18:12:22.966870+0100 INFO     A f.cloud.github.com 185.199.111.133
+2026-12-21T18:12:22.966993+0100 INFO     A f.cloud.github.com 185.199.108.133
+2026-12-21T18:12:23.683220+0100 INFO     CNAME support.enterprise.github.com redirect.github.com
+2026-12-21T18:12:23.683432+0100 INFO     A redirect.github.com 140.82.114.17
+2026-12-21T18:12:24.194937+0100 INFO     A ws.support.github.com 140.82.113.21
+2026-12-21T18:12:24.195078+0100 INFO     A ws.support.github.com 140.82.114.22
+2026-12-21T18:12:24.195174+0100 INFO     A ws.support.github.com 140.82.113.22
+2026-12-21T18:12:24.195273+0100 INFO     A ws.support.github.com 140.82.114.21
+2026-12-21T18:12:24.195379+0100 INFO     A ws.support.github.com 140.82.112.22
+2026-12-21T18:12:24.195471+0100 INFO     A ws.support.github.com 140.82.112.21
+2026-12-21T18:12:24.604977+0100 INFO     CNAME api.security.github.com glb-db52c2cf8be544.github.com
+2026-12-21T18:12:24.605228+0100 INFO     A glb-db52c2cf8be544.github.com 140.82.114.22
+2026-12-21T18:12:25.116550+0100 INFO     CNAME model-launchkit.github.com github.github.io
+2026-12-21T18:12:25.116777+0100 INFO     A github.github.io 185.199.110.153
+2026-12-21T18:12:25.116910+0100 INFO     A github.github.io 185.199.111.153
+2026-12-21T18:12:25.116988+0100 INFO     A github.github.io 185.199.109.153
+2026-12-21T18:12:25.117075+0100 INFO     A github.github.io 185.199.108.153
+2026-12-21T18:12:25.117159+0100 INFO     CNAME model-launchkit.github.com github.github.io
+2026-12-21T18:12:25.526310+0100 INFO     CNAME skills.github.com github.github.io
+2026-12-21T18:12:25.526493+0100 INFO     A github.github.io 185.199.111.153
+2026-12-21T18:12:25.526576+0100 INFO     A github.github.io 185.199.110.153
+2026-12-21T18:12:25.526662+0100 INFO     A github.github.io 185.199.109.153
+2026-12-21T18:12:25.526715+0100 INFO     A github.github.io 185.199.108.153
+2026-12-21T18:12:25.526812+0100 INFO     CNAME skills.github.com github.github.io
+2026-12-21T18:12:26.140588+0100 INFO     CNAME bug-bash.github.com github.github.io
+2026-12-21T18:12:26.140747+0100 INFO     A github.github.io 185.199.108.153
+2026-12-21T18:12:26.140863+0100 INFO     A github.github.io 185.199.109.153
+2026-12-21T18:12:26.140985+0100 INFO     A github.github.io 185.199.111.153
+2026-12-21T18:12:26.141069+0100 INFO     A github.github.io 185.199.110.153
+2026-12-21T18:12:26.141152+0100 INFO     CNAME bug-bash.github.com github.github.io
+2026-12-21T18:12:26.513486+0100 INFO     CNAME awesome-copilot.github.com github.github.io
+2026-12-21T18:12:26.513654+0100 INFO     A github.github.io 185.199.109.153
+2026-12-21T18:12:26.513737+0100 INFO     A github.github.io 185.199.110.153
+2026-12-21T18:12:26.513796+0100 INFO     A github.github.io 185.199.111.153
+2026-12-21T18:12:26.513849+0100 INFO     A github.github.io 185.199.108.153
+2026-12-21T18:12:26.513900+0100 INFO     CNAME awesome-copilot.github.com github.github.io
+2026-12-21T18:12:26.960102+0100 INFO     CNAME copilot-reports.github.com copilot-reports-production-fvdegcfcescuaygj.b01.azurefd.net
+2026-12-21T18:12:26.960279+0100 INFO     CNAME copilot-reports-production-fvdegcfcescuaygj.b01.azurefd.net mr-b01.tm-azurefd.net
+2026-12-21T18:12:26.960415+0100 INFO     A mr-b01.tm-azurefd.net 150.171.109.33
+2026-12-21T18:12:26.960529+0100 INFO     CNAME copilot-reports.github.com copilot-reports-production-fvdegcfcescuaygj.b01.azurefd.net
+2026-12-21T18:12:26.960642+0100 INFO     CNAME copilot-reports-production-fvdegcfcescuaygj.b01.azurefd.net mr-b01.tm-azurefd.net
+2026-12-21T18:12:27.780487+0100 INFO     CNAME gameoff.github.com github.github.io
+2026-12-21T18:12:27.780887+0100 INFO     A github.github.io 185.199.111.153
+2026-12-21T18:12:27.781157+0100 INFO     A github.github.io 185.199.109.153
+2026-12-21T18:12:27.781398+0100 INFO     A github.github.io 185.199.108.153
+2026-12-21T18:12:27.781628+0100 INFO     A github.github.io 185.199.110.153
+2026-12-21T18:12:27.781849+0100 INFO     CNAME gameoff.github.com github.github.io
+2026-12-21T18:12:28.497656+0100 INFO     CNAME communication.github.com communication.github.com.cname.campaign.adobe.com
+2026-12-21T18:12:28.498091+0100 INFO     A communication.github.com.cname.campaign.adobe.com 192.243.228.1
+2026-12-21T18:12:29.009700+0100 INFO     CNAME dev-days.github.com github.github.io
+2026-12-21T18:12:29.010130+0100 INFO     A github.github.io 185.199.109.153
+2026-12-21T18:12:29.010463+0100 INFO     A github.github.io 185.199.108.153
+2026-12-21T18:12:29.010714+0100 INFO     A github.github.io 185.199.111.153
+2026-12-21T18:12:29.010936+0100 INFO     A github.github.io 185.199.110.153
+2026-12-21T18:12:29.011146+0100 INFO     CNAME dev-days.github.com github.github.io
+2026-12-21T18:12:29.418827+0100 INFO     A ws.help.github.com 140.82.114.22
+2026-12-21T18:12:29.419261+0100 INFO     A ws.help.github.com 140.82.112.21
+2026-12-21T18:12:29.419539+0100 INFO     A ws.help.github.com 140.82.112.22
+2026-12-21T18:12:29.419842+0100 INFO     A ws.help.github.com 140.82.113.21
+2026-12-21T18:12:29.420079+0100 INFO     A ws.help.github.com 140.82.113.22
+2026-12-21T18:12:29.420295+0100 INFO     A ws.help.github.com 140.82.114.21
+2026-12-21T18:12:29.718683+0100 INFO     CNAME ducky.github.com github.github.io
+2026-12-21T18:12:29.719065+0100 INFO     A github.github.io 185.199.108.153
+2026-12-21T18:12:29.719317+0100 INFO     A github.github.io 185.199.109.153
+2026-12-21T18:12:29.719533+0100 INFO     A github.github.io 185.199.110.153
+2026-12-21T18:12:29.719789+0100 INFO     A github.github.io 185.199.111.153
+2026-12-21T18:12:29.719994+0100 INFO     CNAME ducky.github.com github.github.io
+2026-12-21T18:12:30.433930+0100 INFO     CNAME livesend.github.com github.tenant-services.seismic.com
+2026-12-21T18:12:30.434370+0100 INFO     CNAME github.tenant-services.seismic.com smc-prod-westus-ngx-cdp0.westus.cloudapp.azure.com
+2026-12-21T18:12:30.434650+0100 INFO     A smc-prod-westus-ngx-cdp0.westus.cloudapp.azure.com 172.185.17.246
+2026-12-21T18:12:34.026852+0100 INFO     A mailing.github.com 185.199.111.105
+2026-12-21T18:12:34.027282+0100 INFO     A mailing.github.com 185.199.110.105
+2026-12-21T18:12:34.027563+0100 INFO     A mailing.github.com 185.199.108.105
+2026-12-21T18:12:34.027859+0100 INFO     A mailing.github.com 185.199.109.105
+2026-12-21T18:12:34.436829+0100 INFO     CNAME vpn-ca.iad.github.com github.github.io
+2026-12-21T18:12:34.437263+0100 INFO     A github.github.io 185.199.108.153
+2026-12-21T18:12:34.437543+0100 INFO     A github.github.io 185.199.109.153
+2026-12-21T18:12:34.437782+0100 INFO     A github.github.io 185.199.110.153
+2026-12-21T18:12:34.438001+0100 INFO     A github.github.io 185.199.111.153
+2026-12-21T18:12:34.438210+0100 INFO     CNAME vpn-ca.iad.github.com github.github.io
+2026-12-21T18:12:35.153309+0100 INFO     CNAME api.mcp.github.com glb-db52c2cf8be544.github.com
+2026-12-21T18:12:35.153740+0100 INFO     A glb-db52c2cf8be544.github.com 140.82.114.22
+2026-12-21T18:12:35.393897+0100 INFO     CNAME asset-generator.github.com github.github.io
+2026-12-21T18:12:35.394335+0100 INFO     A github.github.io 185.199.108.153
+2026-12-21T18:12:35.394672+0100 INFO     A github.github.io 185.199.109.153
+2026-12-21T18:12:35.394921+0100 INFO     A github.github.io 185.199.110.153
+2026-12-21T18:12:35.395144+0100 INFO     A github.github.io 185.199.111.153
+2026-12-21T18:12:35.395384+0100 INFO     CNAME asset-generator.github.com github.github.io
+2026-12-21T18:12:35.869722+0100 INFO     CNAME dev.gtm.github.com afd-ep-con-nonprod-hna3bcdwhbccdsfp.b01.azurefd.net
+2026-12-21T18:12:35.870127+0100 INFO     CNAME afd-ep-con-nonprod-hna3bcdwhbccdsfp.b01.azurefd.net mr-b01.tm-azurefd.net
+2026-12-21T18:12:35.870397+0100 INFO     A mr-b01.tm-azurefd.net 150.171.109.83
+2026-12-21T18:12:35.870647+0100 INFO     CNAME dev.gtm.github.com afd-ep-con-nonprod-hna3bcdwhbccdsfp.b01.azurefd.net
+2026-12-21T18:12:35.870877+0100 INFO     CNAME afd-ep-con-nonprod-hna3bcdwhbccdsfp.b01.azurefd.net mr-b01.tm-azurefd.net
+2026-12-21T18:12:36.485726+0100 INFO     CNAME gsnlink.github.com d1hjitp7nw6uf1.cloudfront.net
+2026-12-21T18:12:36.486162+0100 INFO     A d1hjitp7nw6uf1.cloudfront.net 108.156.221.68
+2026-12-21T18:12:36.486512+0100 INFO     A d1hjitp7nw6uf1.cloudfront.net 108.156.221.72
+2026-12-21T18:12:36.486780+0100 INFO     A d1hjitp7nw6uf1.cloudfront.net 108.156.221.119
+2026-12-21T18:12:36.487008+0100 INFO     A d1hjitp7nw6uf1.cloudfront.net 108.156.221.24
+2026-12-21T18:12:36.487228+0100 INFO     CNAME gsnlink.github.com d1hjitp7nw6uf1.cloudfront.net
+2026-12-21T18:12:39.652412+0100 INFO     CNAME mona-arcade.github.com github.github.io
+2026-12-21T18:12:40.271743+0100 INFO     CNAME examregistration.github.com redirect.github.com
+2026-12-21T18:12:40.271935+0100 INFO     A redirect.github.com 140.82.113.17
+2026-12-21T18:12:40.578914+0100 INFO     CNAME examadmin.github.com redirect.github.com
+2026-12-21T18:12:40.579087+0100 INFO     A redirect.github.com 140.82.114.17
+2026-12-21T18:12:41.705457+0100 INFO     CNAME examregistration-api.github.com gh-cert-services-prod1.azurewebsites.net
+2026-12-21T18:12:41.705725+0100 INFO     CNAME gh-cert-services-prod1.azurewebsites.net waws-prod-dm1-285.sip.azurewebsites.windows.net
+2026-12-21T18:12:41.705844+0100 INFO     CNAME waws-prod-dm1-285.sip.azurewebsites.windows.net waws-prod-dm1-285-6514.centralus.cloudapp.azure.com
+2026-12-21T18:12:41.705949+0100 INFO     A waws-prod-dm1-285-6514.centralus.cloudapp.azure.com 20.118.56.3
+2026-12-21T18:12:42.115257+0100 INFO     CNAME examregistration-uat-api.github.com gh-cert-services-s-uat.azurewebsites.net
+2026-12-21T18:12:42.115435+0100 INFO     CNAME gh-cert-services-s-uat.azurewebsites.net waws-prod-dm1-285.sip.azurewebsites.windows.net
+2026-12-21T18:12:42.115512+0100 INFO     CNAME waws-prod-dm1-285.sip.azurewebsites.windows.net waws-prod-dm1-285-6514.centralus.cloudapp.azure.com
+2026-12-21T18:12:42.115612+0100 INFO     A waws-prod-dm1-285-6514.centralus.cloudapp.azure.com 20.118.56.3
+2026-12-21T18:12:42.354916+0100 INFO     CNAME examregistration-uat.github.com redirect.github.com
+2026-12-21T18:12:42.355057+0100 INFO     A redirect.github.com 140.82.114.17
+2026-12-21T18:12:43.343618+0100 INFO     A smtp.github.com 140.82.113.31
+2026-12-21T18:12:43.343836+0100 INFO     A smtp.github.com 140.82.112.31
+2026-12-21T18:12:43.343933+0100 INFO     A smtp.github.com 140.82.114.31
+2026-12-21T18:12:43.344019+0100 INFO     A smtp.github.com 140.82.112.32
+2026-12-21T18:12:43.344108+0100 INFO     A smtp.github.com 140.82.114.32
+2026-12-21T18:12:43.344187+0100 INFO     A smtp.github.com 140.82.113.32
+2026-12-21T18:12:43.697332+0100 INFO     CNAME skyline.github.com github.github.io
+2026-12-21T18:12:43.697528+0100 INFO     A github.github.io 185.199.108.153
+2026-12-21T18:12:43.697643+0100 INFO     A github.github.io 185.199.109.153
+2026-12-21T18:12:43.697758+0100 INFO     A github.github.io 185.199.110.153
+2026-12-21T18:12:43.697873+0100 INFO     A github.github.io 185.199.111.153
+2026-12-21T18:12:43.698002+0100 INFO     CNAME skyline.github.com github.github.io
+2026-12-21T18:12:44.887382+0100 INFO     CNAME visualstudio.github.com redirect.github.com
+2026-12-21T18:12:44.887812+0100 INFO     A redirect.github.com 140.82.112.17
+2026-12-21T18:12:46.294376+0100 INFO     A docs.github.com 185.199.109.154
+2026-12-21T18:12:46.294766+0100 INFO     A docs.github.com 185.199.111.154
+2026-12-21T18:12:46.295010+0100 INFO     A docs.github.com 185.199.110.154
+2026-12-21T18:12:46.295220+0100 INFO     A docs.github.com 185.199.108.154
+2026-12-21T18:12:46.887313+0100 INFO     A help.github.com 185.199.110.133
+2026-12-21T18:12:46.887730+0100 INFO     A help.github.com 185.199.108.133
+2026-12-21T18:12:46.887989+0100 INFO     A help.github.com 185.199.109.133
+2026-12-21T18:12:46.888205+0100 INFO     A help.github.com 185.199.111.133
+2026-12-21T18:12:48.464835+0100 INFO     CNAME vscode-auth.github.com github.github.io
+2026-12-21T18:12:48.465050+0100 INFO     A github.github.io 185.199.108.153
+2026-12-21T18:12:48.465176+0100 INFO     A github.github.io 185.199.109.153
+2026-12-21T18:12:48.465283+0100 INFO     A github.github.io 185.199.110.153
+2026-12-21T18:12:48.465382+0100 INFO     A github.github.io 185.199.111.153
+2026-12-21T18:12:48.465477+0100 INFO     CNAME vscode-auth.github.com github.github.io
+2026-12-21T18:12:48.608193+0100 INFO     CNAME styleguide.github.com redirect.github.com
+2026-12-21T18:12:48.608623+0100 INFO     A redirect.github.com 140.82.114.17
+2026-12-21T18:12:49.026025+0100 INFO     CNAME render.github.com github.com
+2026-12-21T18:12:49.026414+0100 INFO     A github.com 140.82.121.3
+2026-12-21T18:12:49.693910+0100 INFO     CNAME www.github.com github.com
+2026-12-21T18:12:49.694342+0100 INFO     A github.com 140.82.121.3
+2026-12-21T18:12:51.537370+0100 INFO     CNAME maintainers.github.com redirect.github.com
+2026-12-21T18:12:51.537805+0100 INFO     A redirect.github.com 140.82.114.17
+2026-12-21T18:12:52.253585+0100 INFO     A pkg.github.com 140.82.121.34
+2026-12-21T18:12:52.511996+0100 INFO     CNAME brandguide.github.com github.github.io
+2026-12-21T18:12:52.512411+0100 INFO     A github.github.io 185.199.109.153
+2026-12-21T18:12:52.512764+0100 INFO     A github.github.io 185.199.110.153
+2026-12-21T18:12:52.513094+0100 INFO     A github.github.io 185.199.111.153
+2026-12-21T18:12:52.513409+0100 INFO     A github.github.io 185.199.108.153
+2026-12-21T18:12:52.513710+0100 INFO     CNAME brandguide.github.com github.github.io
+2026-12-21T18:12:53.380628+0100 INFO     CNAME learn.github.com glb-db52c2cf8be544.github.com
+2026-12-21T18:12:53.381058+0100 INFO     A glb-db52c2cf8be544.github.com 140.82.113.22
+2026-12-21T18:12:53.647003+0100 INFO     CNAME status.github.com redirect.github.com
+2026-12-21T18:12:53.647424+0100 INFO     A redirect.github.com 140.82.114.17
+2026-12-21T18:12:53.779942+0100 INFO     CNAME slack.github.com glb-db52c2cf8be544.github.com
+2026-12-21T18:12:53.780095+0100 INFO     A glb-db52c2cf8be544.github.com 140.82.113.22
+2026-12-21T18:12:55.017593+0100 INFO     CNAME enterprise.github.com glb-db52c2cf8be544.github.com
+2026-12-21T18:12:55.017856+0100 INFO     A glb-db52c2cf8be544.github.com 140.82.114.22
+2026-12-21T18:12:55.324428+0100 INFO     CNAME education.github.com glb-db52c2cf8be544.github.com
+2026-12-21T18:12:55.324590+0100 INFO     A glb-db52c2cf8be544.github.com 140.82.112.21
+2026-12-21T18:12:55.746342+0100 INFO     CNAME community.github.com redirect.github.com
+2026-12-21T18:12:55.746498+0100 INFO     A redirect.github.com 140.82.113.17
+2026-12-21T18:12:56.143811+0100 INFO     A jobs.github.com 0.0.0.0
+2026-12-21T18:12:56.553192+0100 INFO     A atom-installer.github.com 185.199.108.133
+2026-12-21T18:12:56.553348+0100 INFO     A atom-installer.github.com 185.199.111.133
+2026-12-21T18:12:56.553422+0100 INFO     A atom-installer.github.com 185.199.110.133
+2026-12-21T18:12:56.553480+0100 INFO     A atom-installer.github.com 185.199.109.133
+2026-12-21T18:12:59.221005+0100 INFO     CNAME central.github.com glb-db52c2cf8be544.github.com
+2026-12-21T18:12:59.221168+0100 INFO     A glb-db52c2cf8be544.github.com 140.82.114.22
+2026-12-21T18:12:59.221301+0100 INFO 202 Records Found
+2026-12-21T18:12:59.221482+0100 INFO Completed enumeration for domain: github.com
+
+2026-12-21T18:12:59.221589+0100 INFO Saving records to CSV file: dnsrecon (github.com).csv

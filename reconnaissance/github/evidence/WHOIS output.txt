@@ -1,0 +1,77 @@
+$ whois github.com
+
+REGISTRY WHOIS RESPONSE
+Domain Name: GITHUB.COM
+Registry Domain ID: 1264983250_DOMAIN_COM-VRSN
+Registrar WHOIS Server: whois.markmonitor.com
+Registrar URL: http://www.markmonitor.com
+Updated Date: 2026-09-07T09:22:52Z
+Creation Date: 2007-10-09T18:20:50Z
+Registry Expiry Date: 2028-10-09T18:20:50Z
+Registrar: MarkMonitor Inc.
+Registrar IANA ID: 292
+Registrar Abuse Contact Email: abusecomplaints@markmonitor.com
+Registrar Abuse Contact Phone: +1.2086851750
+Domain Status: clientDeleteProhibited https://icann.org/epp#clientDeleteProhibited
+Domain Status: clientTransferProhibited https://icann.org/epp#clientTransferProhibited
+Domain Status: clientUpdateProhibited https://icann.org/epp#clientUpdateProhibited
+Name Server: DNS1.P08.NSONE.NET
+Name Server: DNS2.P08.NSONE.NET
+Name Server: DNS3.P08.NSONE.NET
+Name Server: DNS4.P08.NSONE.NET
+Name Server: NS-1283.AWSDNS-32.ORG
+Name Server: NS-1707.AWSDNS-21.CO.UK
+Name Server: NS-421.AWSDNS-52.COM
+Name Server: NS-520.AWSDNS-01.NET
+DNSSEC: unsigned
+URL of the ICANN Whois Inaccuracy Complaint Form: https://www.icann.org/wicf/
+Last update of whois database: 2026-12-18T12:12:00Z
+
+The registry response also included the Verisign WHOIS terms of use and stated that the registry database contains .COM, .NET, .EDU domains and registrars.
+
+REGISTRAR WHOIS RESPONSE
+Domain Name: github.com
+Registry Domain ID: 1264983250_DOMAIN_COM-VRSN
+Registrar WHOIS Server: whois.markmonitor.com
+Registrar Registration Expiration Date: 2028-10-09T18:20:50.000+00:00
+Registry Expiry Date: 2028-10-09T00:00:00.000+00:00
+Creation Date: 2007-10-09T18:20:50.000+00:00
+Updated Date: 2026-09-07T09:22:52.000+00:00
+Registrant Contact URL: https://domains.markmonitor.com/whois/contact/github.com
+Registrant Name: REDACTED REGISTRANT
+Registrant Organization: REDACTED FOR PRIVACY
+Registrant Street: REDACTED FOR PRIVACY
+Registrant City: REDACTED FOR PRIVACY
+Registrant State/Province: CA
+Registrant Postal Code: REDACTED FOR PRIVACY
+Registrant Country: US
+Registrant Phone: REDACTED FOR PRIVACY
+Registrant Email: REDACTED FOR PRIVACY
+Tech Contact URL: https://domains.markmonitor.com/whois/contact/github.com
+Registrar Organization: Markmonitor Inc.
+Registrar Street: 3540 E Longwing Ln
+Registrar City: Meridian
+Registrar State/Province: ID
+Registrar Postal Code: 83646
+Registrar Country: US
+Registrar Contact URL: https://www.markmonitor.com/contact-us/
+Registrar: Markmonitor Inc.
+Registrar IANA ID: 292
+Registrar Abuse Contact: https://corp.markmonitor.com/domain/ui/abuse-report
+Registrar Abuse Contact Phone: +1.2086851750
+Registrar Abuse Contact Name: Markmonitor Inc.
+Domain Status: clientUpdateProhibited
+Domain Status: clientTransferProhibited
+Domain Status: clientDeleteProhibited
+Name Server: dns1.p08.nsone.net
+Name Server: dns2.p08.nsone.net
+Name Server: dns3.p08.nsone.net
+Name Server: dns4.p08.nsone.net
+Name Server: ns-1283.awsdns-32.org
+Name Server: ns-1707.awsdns-21.co.uk
+Name Server: ns-421.awsdns-52.com
+Name Server: ns-520.awsdns-01.net
+Name Server Status: active
+Name Server Last Changed: 2020-07-20T22:28:23.000+00:00 (most recent)
+DNSSEC: unsigned
+URL of the ICANN WHOIS Data Problem Reporting System: http://wdprs.internic.net/

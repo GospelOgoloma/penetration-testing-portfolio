@@ -1,0 +1,44 @@
+USER-SUPPLIED OUTPUT — ICANN Lookup / RDAP github.com
+
+Provenance: Prepared from the ICANN Lookup result supplied during the assessment. Formatting has been normalised; this is not a machine-exported RDAP JSON response.
+
+ICANN LOOKUP RESULT — REGISTRY RDAP INFORMATION
+Domain Information
+Name: GITHUB.COM
+Registry Domain ID: 1264983250_DOMAIN_COM-VRSN
+Domain Status:
+  clientDeleteProhibited
+  clientTransferProhibited
+  clientUpdateProhibited
+
+Nameservers:
+  DNS1.P08.NSONE.NET
+  DNS2.P08.NSONE.NET
+  DNS3.P08.NSONE.NET
+  DNS4.P08.NSONE.NET
+  NS-1283.AWSDNS-32.ORG
+  NS-1707.AWSDNS-21.CO.UK
+  NS-421.AWSDNS-52.COM
+  NS-520.AWSDNS-01.NET
+
+Dates
+Registry Expiration: 2028-10-09 18:20:50 UTC
+Updated: 2026-09-07 09:22:52 UTC
+Created: 2007-10-09 18:20:50 UTC
+
+Registrar Information
+Name: MarkMonitor Inc.
+IANA ID: 292
+Abuse contact email: abusecomplaints@markmonitor.com
+Abuse contact phone: tel:+1.2086851750
+About the Registrar: http://www.markmonitor.com
+
+DNSSEC Information
+Delegation Signed: Unsigned
+
+Authoritative Servers
+Registry Server URL: https://rdap.verisign.com/com/v1/domain/github.com
+Last updated from Registry RDAP DB: 2026-12-19T13:56:50Z
+Registrar Server URL: https://rdap.markmonitor.com/rdap/domain/GITHUB.COM
+
+Interpretation boundary: the Lookup page identified this as registry RDAP information and displayed both the registry RDAP URL and registrar RDAP URL. The presence of the registrar URL is not proof that its endpoint was separately queried successfully.

@@ -1,0 +1,100 @@
+$ dig @1.1.1.1 github.com A +noall +answer +authority +comments
+status: NOERROR; flags: qr rd ra; QUERY: 1, ANSWER: 1
+ANSWER: github.com. 9 IN A 140.82.121.3
+
+$ dig @1.1.1.1 github.com AAAA +noall +answer +authority +comments
+status: NOERROR; flags: qr rd ra; QUERY: 1, ANSWER: 0, AUTHORITY: 1
+authority: github.com. 347 IN SOA ns-1707.awsdns-21.co.uk. awsdns-hostmaster.amazon.com. 1 7200 900 1209600 86400
+
+$ dig @1.1.1.1 github.com NS +noall +answer +authority +comments
+status: NOERROR; flags: qr rd ra; QUERY: 1, ANSWER: 8
+ANSWER:
+github.com. 446 IN NS dns1.p08.nsone.net.
+github.com. 446 IN NS dns2.p08.nsone.net.
+github.com. 446 IN NS dns3.p08.nsone.net.
+github.com. 446 IN NS dns4.p08.nsone.net.
+github.com. 446 IN NS ns-1283.awsdns-32.org.
+github.com. 446 IN NS ns-1707.awsdns-21.co.uk.
+github.com. 446 IN NS ns-421.awsdns-52.com.
+github.com. 446 IN NS ns-520.awsdns-01.net.
+
+$ dig @1.0.0.1 github.com SOA +noall +answer +authority +comments
+status: NOERROR; flags: qr rd ra; QUERY: 1, ANSWER: 1
+ANSWER: github.com. 3600 IN SOA dns1.p08.nsone.net. hostmaster.nsone.net. 1656468023 43200 7200 1209600 3600
+
+$ dig @1.0.0.1 github.com MX +noall +answer +authority +comments
+status: NOERROR; flags: qr rd ra; QUERY: 1, ANSWER: 1
+ANSWER: github.com. 300 IN MX 0 github-com.mail.protection.outlook.com.
+
+$ dig @1.0.0.1 github.com TXT +noall +answer +authority +comments
+;; Truncated, retrying in TCP mode.
+status: NOERROR; flags: qr rd ra; QUERY: 1, ANSWER: 24
+ANSWER:
+github.com. 300 IN TXT "00Dd0000000hHE0=1TBKg000000TN2r"
+github.com. 300 IN TXT "MS=6BF03E6AF5CB689E315FB6199603BABF2C88D805"
+github.com. 300 IN TXT "MS=ms44452932"
+github.com. 300 IN TXT "MS=ms58704441"
+github.com. 300 IN TXT "TAILSCALE-xOzoDvFUzZr5YYVCQFuD"
+github.com. 300 IN TXT "adobe-idp-site-verification=b92c9e999aef825edc36e0a3d847d2dbad5b2fc0e05c79ddd7a16139b48ecf4b"
+github.com. 300 IN TXT "anthropic-domain-verification-4az7qn=if8YWuRRqwLycGJDooumzHtxm"
+github.com. 300 IN TXT "apple-domain-verification=RyQhdzTl6Z6x8ZP4"
+github.com. 300 IN TXT "atlassian-domain-verification=jjgw98AKv2aeoYFxiL/VFaoyPkn3undEssTRuMg6C/3Fp/iqhkV4HVV7WjYlVeF8"
+github.com. 300 IN TXT "calendly-site-verification=at0DQARi7IZvJtXQAWhMqpmIzpvoBNF7aam5VKKxP"
+github.com. 300 IN TXT "cursor-domain-verification-gtfwmt=1rfLOtiTngX5QSxD5HvNKTvm3"
+github.com. 300 IN TXT "docusign=087098e3-3d46-47b7-9b4e-8a23028154cd"
+github.com. 300 IN TXT "facebook-domain-verification=39xu4jzl7roi7x0n93ldkxjiaarx50"
+github.com. 300 IN TXT "google-site-verification=82Le34Flgtd15ojYhHlGF_6g72muSjamlMVThBOJpks"
+github.com. 300 IN TXT "google-site-verification=UTM-3akMgubp6tQtgEuAkYNYLyYAvpTnnSrDMWoDR3o"
+github.com. 300 IN TXT "jamf-site-verification=XtaPNIYghF_e_xRDI8CjgQ"
+github.com. 300 IN TXT "krisp-domain-verification=ZlyiK7XLhnaoUQb2hpak1PLY7dFkl1WE"
+github.com. 300 IN TXT "loom-site-verification=f3787154f1154b7880e720a511ea664d"
+github.com. 300 IN TXT "miro-verification=d2e174fdb00c71e0bcf58f8e58c3da2dd80dcfa9"
+github.com. 300 IN TXT "openai-domain-verification=dv-3nh33eQwdkotMIAzLrIDVZo1"
+github.com. 300 IN TXT "serval-domain-verification-ydryhj=qbkiEakpwEpTvHh5fIiCqtaue"
+github.com. 300 IN TXT "shopify-verification-code=t1YPwcmvnxZyBycaCpk1MPyWoFs72o"
+github.com. 300 IN TXT "stripe-verification=f88ef17321660a01bab1660454192e014defa29ba7b8de9633c69d6b4912217f"
+github.com. 300 IN TXT "v=spf1 ip4:192.30.252.0/22 ip4:172.170.10.240/28 ip4:40.78.162.192/28 ip4:172.170.3.48/28 include:spf.protection.outlook.com include:_netblocks.google.com include:_netblocks2.google.com include:mail.zendesk.com include:_spf.salesforce.com include:servers." "mcsv.net include:mktomail.com include:sendgrid.net ip4:62.253.227.114 ip4:166.78.69.169 ip4:166.78.69.170 ip4:166.78.71.131 ~all"
+
+$ dig @1.0.0.1 github.com CAA +noall +answer +authority +comments
+status: NOERROR; flags: qr rd ra; QUERY: 1, ANSWER: 7
+ANSWER:
+github.com. 3600 IN CAA 0 issue "digicert.com"
+github.com. 3600 IN CAA 0 issue "globalsign.com"
+github.com. 3600 IN CAA 0 issue "letsencrypt.org"
+github.com. 3600 IN CAA 0 issue "sectigo.com"
+github.com. 3600 IN CAA 0 issuewild "digicert.com"
+github.com. 3600 IN CAA 0 issuewild "letsencrypt.org"
+github.com. 3600 IN CAA 0 issuewild "sectigo.com"
+
+$ dig @1.0.0.1 github.com CNAME +noall +answer +authority +comments
+status: NOERROR; flags: qr rd ra; QUERY: 1, ANSWER: 0, AUTHORITY: 1
+authority: github.com. 3600 IN SOA dns1.p08.nsone.net. hostmaster.nsone.net. 1656468023 43200 7200 1209600 3600
+
+$ dig @1.0.0.1 github.com SRV +noall +answer +authority +comments
+status: NOERROR; flags: qr rd ra; QUERY: 1, ANSWER: 0, AUTHORITY: 1
+authority: github.com. 3575 IN SOA dns1.p08.nsone.net. hostmaster.nsone.net. 1656468023 43200 7200 1209600 3600
+
+$ dig @1.0.0.1 github.com NAPTR +noall +answer +authority +comments
+status: NOERROR; flags: qr rd ra; QUERY: 1, ANSWER: 0, AUTHORITY: 1
+authority: github.com. 900 IN SOA ns-1707.awsdns-21.co.uk. awsdns-hostmaster.amazon.com. 1 7200 900 1209600 86400
+
+$ dig @1.0.0.1 -x 140.82.121.3 PTR +noall +answer +authority +comments
+status: NOERROR; flags: qr rd ra; QUERY: 1, ANSWER: 1
+ANSWER: 3.121.82.140.in-addr.arpa. 1887 IN PTR lb-140-82-121-3-fra.github.com.
+
+$ dig @1.0.0.1 -x 140.82.121.4 PTR +noall +answer +authority +comments
+status: NOERROR; flags: qr rd ra; QUERY: 1, ANSWER: 1
+ANSWER: 4.121.82.140.in-addr.arpa. 2635 IN PTR lb-140-82-121-4-fra.github.com.
+
+$ dig @1.0.0.1 github.com DNSKEY +noall +answer +authority +comments
+status: NOERROR; flags: qr rd ra; QUERY: 1, ANSWER: 0, AUTHORITY: 1
+authority: github.com. 900 IN SOA ns-1707.awsdns-21.co.uk. awsdns-hostmaster.amazon.com. 1 7200 900 1209600 86400
+
+$ dig @1.0.0.1 github.com DS +noall +answer +authority +comments
+status: NOERROR; flags: qr rd ra; QUERY: 1, ANSWER: 0, AUTHORITY: 1
+authority: com. 486 IN SOA a.gtld-servers.net. nstld.verisign-grs.com. 1797785119 1800 900 604800 900
+
+$ dig @1.0.0.1 github.com RRSIG +noall +answer +authority +comments
+status: SERVFAIL; flags: qr rd ra; QUERY: 1, ANSWER: 0
+EDE 22 (No Reachable Authority): (at delegation github.com.)
+EDE 23 (Network Error): ([2600:9000:5305:300::1]:53 returned REFUSED for github.com RRSIG)

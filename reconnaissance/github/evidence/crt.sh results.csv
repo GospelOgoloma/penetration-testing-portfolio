@@ -1,0 +1,1731 @@
+crt.sh ID,Not Before,Not After,Common Name,Matching Identities,Issuer Name
+2375351031,2008-12-11,2009-12-11,"*.github.com","*.github.com
+github.com","C=US, ST=Arizona, L=Scottsdale, O=\"GoDaddy.com, Inc.\", OU=http://certificates.godaddy.com/repository, CN=Go Daddy Secure Certification Authority, serialNumber=07969287"
+37465395,2009-12-11,2014-12-11,"*.github.com","*.github.com
+github.com","C=US, ST=Arizona, L=Scottsdale, O=\"GoDaddy.com, Inc.\", OU=http://certificates.godaddy.com/repository, CN=Go Daddy Secure Certification Authority, serialNumber=07969287"
+33703490,2010-10-28,2011-10-28,"*.stg.github.com","*.stg.github.com
+stg.github.com","C=US, ST=Arizona, L=Scottsdale, O=\"GoDaddy.com, Inc.\", OU=http://certificates.godaddy.com/repository, CN=Go Daddy Secure Certification Authority, serialNumber=07969287"
+761620,2011-05-27,2013-07-29,"github.com","github.com
+www.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert High Assurance EV CA-1"
+239901,2011-06-30,2013-07-10,"*.rs.github.com","*.rs.github.com
+rs.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert High Assurance CA-3"
+215809,2011-10-30,2013-11-06,"enterprise.github.com","enterprise.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert High Assurance CA-3"
+38867632,2011-11-16,2015-01-22,"*.stg.github.com","*.stg.github.com
+stg.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert High Assurance CA-3"
+39834899,2011-11-23,2013-01-25,"*.a.ssl.fastly.net","f.cloud.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert High Assurance CA-3"
+39642183,2011-11-23,2013-01-25,"*.a.ssl.fastly.net","f.cloud.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert High Assurance CA-3"
+1388602,2011-11-23,2013-01-25,"*.a.ssl.fastly.net","f.cloud.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert High Assurance CA-3"
+39682693,2011-11-23,2013-01-25,"*.a.ssl.fastly.net","f.cloud.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert High Assurance CA-3"
+38687535,2011-11-23,2013-01-25,"*.a.ssl.fastly.net","f.cloud.github.com
+raw.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert High Assurance CA-3"
+1360463,2012-01-06,2014-01-09,"jobs.github.com","jobs.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert High Assurance CA-3"
+1485258,2012-01-29,2014-02-05,"status.github.com","status.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert High Assurance CA-3"
+51190,2012-03-21,2014-03-26,"support.enterprise.github.com","support.enterprise.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert High Assurance CA-3"
+1485575,2012-03-26,2014-03-31,"camo.github.com","camo.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert High Assurance CA-3"
+3033465,2012-03-26,2014-03-31,"central.github.com","central.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert High Assurance CA-3"
+308530,2012-03-28,2014-04-02,"help.github.com","help.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert High Assurance CA-3"
+726812,2012-03-28,2013-04-02,"helpnext.github.com","helpnext.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert High Assurance CA-3"
+38301,2012-04-30,2014-07-09,"*.github.com","*.github.com
+github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert High Assurance CA-3"
+39765405,2012-11-30,2015-12-04,"*.hq.github.com","*.hq.github.com
+hq.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert High Assurance CA-3"
+39828855,2013-01-18,2014-01-23,"*.a.ssl.fastly.net","f.cloud.github.com
+raw.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert High Assurance CA-3"
+2654572,2013-01-18,2014-01-23,"*.a.ssl.fastly.net","f.cloud.github.com
+raw.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert High Assurance CA-3"
+1976152,2013-01-18,2014-01-23,"*.a.ssl.fastly.net","f.cloud.github.com
+raw.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert High Assurance CA-3"
+1941020,2013-01-18,2014-01-23,"*.a.ssl.fastly.net","f.cloud.github.com
+raw.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert High Assurance CA-3"
+2280988,2013-01-18,2014-01-23,"*.a.ssl.fastly.net","f.cloud.github.com
+raw.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert High Assurance CA-3"
+1865384,2013-01-18,2014-01-23,"*.a.ssl.fastly.net","f.cloud.github.com
+raw.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert High Assurance CA-3"
+1882721,2013-01-18,2014-01-23,"*.a.ssl.fastly.net","f.cloud.github.com
+raw.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert High Assurance CA-3"
+32997995,2013-01-18,2014-01-23,"*.a.ssl.fastly.net","f.cloud.github.com
+raw.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert High Assurance CA-3"
+32846810,2013-01-18,2014-01-23,"*.a.ssl.fastly.net","f.cloud.github.com
+raw.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert High Assurance CA-3"
+1092625,2013-01-18,2014-01-23,"*.a.ssl.fastly.net","f.cloud.github.com
+raw.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert High Assurance CA-3"
+32883536,2013-01-18,2014-01-23,"*.a.ssl.fastly.net","f.cloud.github.com
+raw.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert High Assurance CA-3"
+779209,2013-01-18,2014-01-23,"*.a.ssl.fastly.net","f.cloud.github.com
+raw.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert High Assurance CA-3"
+39917417,2013-01-18,2014-01-23,"*.a.ssl.fastly.net","f.cloud.github.com
+raw.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert High Assurance CA-3"
+11315387,2013-01-18,2014-01-23,"*.a.ssl.fastly.net","f.cloud.github.com
+raw.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert High Assurance CA-3"
+2543755,2013-01-18,2014-01-23,"*.a.ssl.fastly.net","f.cloud.github.com
+raw.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert High Assurance CA-3"
+2254711,2013-01-18,2014-01-23,"*.a.ssl.fastly.net","f.cloud.github.com
+raw.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert High Assurance CA-3"
+39742871,2013-01-18,2014-01-23,"*.a.ssl.fastly.net","f.cloud.github.com
+raw.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert High Assurance CA-3"
+39766925,2013-01-18,2014-01-23,"*.a.ssl.fastly.net","f.cloud.github.com
+raw.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert High Assurance CA-3"
+2529563,2013-01-18,2014-01-23,"*.a.ssl.fastly.net","f.cloud.github.com
+raw.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert High Assurance CA-3"
+2529081,2013-01-18,2014-01-23,"*.a.ssl.fastly.net","f.cloud.github.com
+raw.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert High Assurance CA-3"
+2442529,2013-01-18,2014-01-23,"*.a.ssl.fastly.net","f.cloud.github.com
+raw.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert High Assurance CA-3"
+2086696,2013-01-18,2014-01-23,"*.a.ssl.fastly.net","f.cloud.github.com
+raw.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert High Assurance CA-3"
+2040788,2013-01-18,2014-01-23,"*.a.ssl.fastly.net","f.cloud.github.com
+raw.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert High Assurance CA-3"
+2424367,2013-01-18,2014-01-23,"*.a.ssl.fastly.net","f.cloud.github.com
+raw.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert High Assurance CA-3"
+2238775,2013-01-18,2014-01-23,"*.a.ssl.fastly.net","f.cloud.github.com
+raw.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert High Assurance CA-3"
+2424129,2013-01-18,2014-01-23,"*.a.ssl.fastly.net","f.cloud.github.com
+raw.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert High Assurance CA-3"
+2121487,2013-01-18,2014-01-23,"*.a.ssl.fastly.net","f.cloud.github.com
+raw.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert High Assurance CA-3"
+2172215,2013-01-18,2014-01-23,"*.a.ssl.fastly.net","f.cloud.github.com
+raw.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert High Assurance CA-3"
+2183435,2013-01-18,2014-01-23,"*.a.ssl.fastly.net","f.cloud.github.com
+raw.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert High Assurance CA-3"
+2402212,2013-01-18,2014-01-23,"*.a.ssl.fastly.net","f.cloud.github.com
+raw.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert High Assurance CA-3"
+2403204,2013-01-18,2014-01-23,"*.a.ssl.fastly.net","f.cloud.github.com
+raw.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert High Assurance CA-3"
+2392643,2013-01-18,2014-01-23,"*.a.ssl.fastly.net","f.cloud.github.com
+raw.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert High Assurance CA-3"
+3099991,2013-01-18,2014-01-23,"*.a.ssl.fastly.net","f.cloud.github.com
+raw.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert High Assurance CA-3"
+2882038,2013-01-18,2014-01-23,"*.a.ssl.fastly.net","f.cloud.github.com
+raw.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert High Assurance CA-3"
+2583367,2013-01-18,2014-01-23,"*.a.ssl.fastly.net","f.cloud.github.com
+raw.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert High Assurance CA-3"
+2232386,2013-01-18,2014-01-23,"*.a.ssl.fastly.net","f.cloud.github.com
+raw.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert High Assurance CA-3"
+2924039,2013-01-18,2014-01-23,"*.a.ssl.fastly.net","f.cloud.github.com
+raw.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert High Assurance CA-3"
+2798833,2013-01-18,2014-01-23,"*.a.ssl.fastly.net","f.cloud.github.com
+raw.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert High Assurance CA-3"
+2692544,2013-01-18,2014-01-23,"*.a.ssl.fastly.net","f.cloud.github.com
+raw.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert High Assurance CA-3"
+2370177201,2013-01-18,2014-01-23,"*.a.ssl.fastly.net","f.cloud.github.com
+raw.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert High Assurance CA-3"
+1357978,2013-01-28,2014-02-05,"*.github.com","*.github.com
+github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert High Assurance CA-3"
+2476764,2013-06-07,2015-06-12,"*.id.github.com","*.id.github.com
+id.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert High Assurance CA-3"
+2177826,2013-06-10,2015-09-02,"github.com","github.com
+www.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert High Assurance EV CA-1"
+2175457,2013-06-10,2015-08-14,"*.rs.github.com","*.rs.github.com
+rs.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert High Assurance CA-3"
+2513950,2013-07-26,2015-07-31,"community.github.com","community.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert High Assurance CA-3"
+3687660,2013-10-22,2015-09-02,"github.com","github.com
+www.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert SHA2 Extended Validation Server CA"
+3251149,2013-12-10,2016-02-17,"jobs.github.com","jobs.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert High Assurance CA-3"
+3303571,2013-12-21,2016-01-06,"education.github.com","education.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert SHA2 High Assurance Server CA"
+4515703,2014-01-01,2015-01-05,"*.a.ssl.fastly.net","f.cloud.github.com
+raw.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert High Assurance CA-3"
+5047811,2014-01-01,2015-01-05,"*.a.ssl.fastly.net","f.cloud.github.com
+raw.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert High Assurance CA-3"
+3914584,2014-01-01,2015-01-05,"*.a.ssl.fastly.net","f.cloud.github.com
+raw.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert High Assurance CA-3"
+3780838,2014-01-01,2015-01-05,"*.a.ssl.fastly.net","f.cloud.github.com
+raw.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert High Assurance CA-3"
+4163236,2014-01-01,2015-01-05,"*.a.ssl.fastly.net","f.cloud.github.com
+raw.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert High Assurance CA-3"
+3238365,2014-01-01,2015-01-05,"*.a.ssl.fastly.net","f.cloud.github.com
+raw.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert High Assurance CA-3"
+4207682,2014-01-01,2015-01-05,"*.a.ssl.fastly.net","f.cloud.github.com
+raw.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert High Assurance CA-3"
+4764962,2014-01-01,2015-01-05,"*.a.ssl.fastly.net","f.cloud.github.com
+raw.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert High Assurance CA-3"
+5840085,2014-01-01,2015-01-05,"*.a.ssl.fastly.net","f.cloud.github.com
+raw.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert SHA2 High Assurance Server CA"
+3406458,2014-01-27,2015-02-19,"*.github.com","*.github.com
+github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert High Assurance CA-3"
+3637551,2014-02-23,2016-04-29,"support.enterprise.github.com","support.enterprise.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert High Assurance CA-3"
+3773018,2014-02-25,2015-03-02,"www.github.com","*.github.com
+www.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert High Assurance CA-3"
+3551548,2014-02-25,2015-03-02,"www.github.com","*.github.com
+www.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert High Assurance CA-3"
+3680435,2014-03-21,2016-04-18,"help.github.com","help.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert High Assurance CA-3"
+3724916,2014-03-31,2016-04-04,"dodgeball.github.com","dodgeball.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert SHA2 High Assurance Server CA"
+3781121,2014-04-08,2017-04-12,"*.github.com","*.github.com
+github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert SHA2 High Assurance Server CA"
+3777044,2014-04-08,2016-04-12,"github.com","github.com
+www.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert SHA2 Extended Validation Server CA"
+7113870,2014-04-09,2017-04-13,"*.branch.github.com","*.branch.github.com
+branch.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert SHA2 High Assurance Server CA"
+3784816,2014-04-09,2017-04-12,"community.github.com","community.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert SHA2 High Assurance Server CA"
+50014854,2014-04-09,2017-04-12,"community.github.com","community.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert SHA2 High Assurance Server CA"
+48746193,2014-04-09,2017-04-12,"community.github.com","community.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert SHA2 High Assurance Server CA"
+3785632,2014-04-09,2017-04-12,"dodgeball.github.com","dodgeball.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert SHA2 High Assurance Server CA"
+3790449,2014-04-09,2017-04-12,"education.github.com","education.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert SHA2 High Assurance Server CA"
+3772637,2014-04-09,2017-04-12,"help.github.com","help.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert SHA2 High Assurance Server CA"
+3785601,2014-04-09,2017-04-12,"helpnext.github.com","helpnext.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert SHA2 High Assurance Server CA"
+48761516,2014-04-09,2017-04-12,"jobs.github.com","jobs.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert SHA2 High Assurance Server CA"
+3785333,2014-04-09,2017-04-12,"jobs.github.com","jobs.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert SHA2 High Assurance Server CA"
+55260620,2014-04-09,2017-04-12,"jobs.github.com","jobs.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert SHA2 High Assurance Server CA"
+3794794,2014-04-09,2015-04-14,"*.rs.github.com","*.rs.github.com
+rs.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert SHA2 High Assurance Server CA"
+50014855,2014-04-17,2017-04-21,"education.github.com","education.github.com
+edu.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert SHA2 High Assurance Server CA"
+48747161,2014-04-17,2017-04-21,"education.github.com","education.github.com
+edu.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert SHA2 High Assurance Server CA"
+3862599,2014-04-17,2017-04-21,"education.github.com","education.github.com
+edu.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert SHA2 High Assurance Server CA"
+48765690,2014-06-12,2017-06-16,"talks.github.com","talks.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert SHA2 High Assurance Server CA"
+4541430,2014-06-12,2017-06-16,"talks.github.com","talks.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert SHA2 High Assurance Server CA"
+652490181,2014-06-12,2017-06-16,"talks.github.com","talks.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert SHA2 High Assurance Server CA"
+50014856,2014-06-20,2017-06-28,"cloud.github.com","cloud.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert SHA2 High Assurance Server CA"
+4406798,2014-06-20,2017-06-28,"cloud.github.com","cloud.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert SHA2 High Assurance Server CA"
+48744004,2014-06-20,2017-06-28,"cloud.github.com","cloud.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert SHA2 High Assurance Server CA"
+5955675,2014-08-04,2016-08-03,"github.com","github.com
+www.github.com","C=US, O=Symantec Corporation, OU=Symantec Trust Network, CN=Symantec Class 3 EV SSL CA - G3"
+19700046,2014-09-11,2017-09-14,"offer.github.com","offer.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert SHA2 High Assurance Server CA"
+5973549,2014-12-08,2018-02-06,"a.ssl.fastly.net","f.cloud.github.com
+raw.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert SHA2 High Assurance Server CA"
+5879976,2014-12-08,2018-02-06,"a.ssl.fastly.net","f.cloud.github.com
+raw.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert SHA2 High Assurance Server CA"
+8577703,2014-12-08,2018-02-06,"a.ssl.fastly.net","f.cloud.github.com
+raw.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert SHA2 High Assurance Server CA"
+16712796,2014-12-08,2018-02-06,"a.ssl.fastly.net","f.cloud.github.com
+raw.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert SHA2 High Assurance Server CA"
+7038669,2014-12-08,2018-02-06,"a.ssl.fastly.net","f.cloud.github.com
+raw.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert SHA2 High Assurance Server CA"
+20318454,2014-12-08,2018-02-06,"a.ssl.fastly.net","f.cloud.github.com
+raw.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert SHA2 High Assurance Server CA"
+50014864,2015-02-05,2018-02-09,"cla.github.com","cla.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert SHA2 High Assurance Server CA"
+48741681,2015-02-05,2018-02-09,"cla.github.com","cla.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert SHA2 High Assurance Server CA"
+6614439,2015-02-05,2018-02-09,"cla.github.com","cla.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert SHA2 High Assurance Server CA"
+6665828,2015-02-23,2016-03-02,"www.github.com","*.github.com
+github.com
+www.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert SHA2 High Assurance Server CA"
+7264603,2015-03-23,2017-03-27,"*.github.com","*.github.com
+github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert SHA2 High Assurance Server CA"
+48766029,2015-04-14,2018-04-18,"visualstudio.github.com","visualstudio.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert SHA2 High Assurance Server CA"
+7382809,2015-04-14,2018-04-18,"visualstudio.github.com","visualstudio.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert SHA2 High Assurance Server CA"
+7500910,2015-05-14,2017-05-18,"enterprise.github.com","enterprise.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert SHA2 Extended Validation Server CA"
+7538212,2015-05-14,2017-05-18,"enterprise.github.com","enterprise.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert SHA2 Extended Validation Server CA"
+50723471,2015-05-14,2017-05-18,"enterprise.github.com","enterprise.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert SHA2 Extended Validation Server CA"
+48765339,2015-06-04,2018-06-08,"status.github.com","status.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert SHA2 High Assurance Server CA"
+57655085,2015-06-04,2018-06-08,"status.github.com","status.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert SHA2 High Assurance Server CA"
+7890172,2015-06-04,2018-06-08,"status.github.com","status.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert SHA2 High Assurance Server CA"
+29647048,2015-06-10,2018-06-10,"schrauger.github.io","github.com
+schrauger.github.com","C=CN, O=WoSign CA Limited, CN=WoSign CA Free SSL Certificate G2"
+9310990,2015-09-07,2018-09-11,"classroom.github.com","classroom.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert SHA2 High Assurance Server CA"
+48743670,2015-09-07,2018-09-11,"classroom.github.com","classroom.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert SHA2 High Assurance Server CA"
+49387310,2015-09-07,2018-09-11,"classroom.github.com","classroom.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert SHA2 High Assurance Server CA"
+48762680,2015-10-14,2018-10-18,"mac-installer.github.com","mac-installer.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert SHA2 High Assurance Server CA"
+57149666,2015-10-14,2018-10-18,"mac-installer.github.com","mac-installer.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert SHA2 High Assurance Server CA"
+10276740,2015-10-14,2018-10-18,"mac-installer.github.com","mac-installer.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert SHA2 High Assurance Server CA"
+48762026,2015-10-14,2018-10-18,"mac-installer.github.com","mac-installer.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert SHA2 High Assurance Server CA"
+10993943,2015-11-20,2018-11-28,"atom-installer.github.com","atom-installer.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert SHA2 High Assurance Server CA"
+12061525,2016-01-14,2018-01-18,"support.enterprise.github.com","support.enterprise.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert SHA2 High Assurance Server CA"
+12168459,2016-01-20,2017-04-06,"www.github.com","*.github.com
+github.com
+www.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert SHA2 High Assurance Server CA"
+15120137,2016-03-10,2018-05-17,"github.com","github.com
+www.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert SHA2 Extended Validation Server CA"
+15010955,2016-03-10,2018-05-17,"github.com","github.com
+www.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert SHA2 Extended Validation Server CA"
+15208037,2016-03-15,2018-03-16,"github.com","github.com
+www.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign Extended Validation CA - SHA256 - G2"
+24774097,2016-07-08,2019-07-17,"import.github.com","import.github.com
+porter.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert SHA2 High Assurance Server CA"
+24185560,2016-07-08,2019-07-17,"import.github.com","import.github.com
+porter.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert SHA2 High Assurance Server CA"
+48761355,2016-07-08,2019-07-17,"import.github.com","import.github.com
+porter.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert SHA2 High Assurance Server CA"
+55262932,2016-07-08,2019-07-17,"import.github.com","import.github.com
+porter.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert SHA2 High Assurance Server CA"
+158874396,2016-11-30,2019-12-04,"GitHub, Inc.","support@github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert SHA2 Assured ID Code Signing CA"
+76843502,2017-01-13,2020-01-22,"vpn-ca.iad.github.com","vpn-ca.iad.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert SHA2 High Assurance Server CA"
+481263052,2017-01-13,2020-01-22,"vpn-ca.iad.github.com","vpn-ca.iad.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert SHA2 High Assurance Server CA"
+308256392,2017-01-16,2020-01-21,"*.registry.github.com","*.registry.github.com
+registry.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert SHA2 High Assurance Server CA"
+77851707,2017-01-16,2020-01-21,"*.registry.github.com","*.registry.github.com
+registry.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert SHA2 High Assurance Server CA"
+78351154,2017-01-18,2020-04-17,"*.github.com","*.github.com
+github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert SHA2 High Assurance Server CA"
+79487073,2017-01-18,2020-04-17,"*.github.com","*.github.com
+github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert SHA2 High Assurance Server CA"
+93926135,2017-02-10,2020-02-19,"maintainers.github.com","maintainers.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert SHA2 High Assurance Server CA"
+89426206,2017-02-10,2020-02-19,"maintainers.github.com","maintainers.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert SHA2 High Assurance Server CA"
+106850424,2017-03-20,2020-04-07,"*.github.com","*.github.com
+github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert SHA2 High Assurance Server CA"
+110109609,2017-03-20,2020-04-07,"*.github.com","*.github.com
+github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert SHA2 High Assurance Server CA"
+107288158,2017-03-20,2020-04-07,"*.github.com","*.github.com
+github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert SHA2 High Assurance Server CA"
+350950083,2017-03-21,2020-03-25,"*.smtp.github.com","*.smtp.github.com
+smtp.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert SHA2 High Assurance Server CA"
+107366920,2017-03-21,2020-03-25,"*.smtp.github.com","*.smtp.github.com
+smtp.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert SHA2 High Assurance Server CA"
+107366940,2017-03-21,2020-03-25,"*.smtp.github.com","*.smtp.github.com
+smtp.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert SHA2 High Assurance Server CA"
+108108576,2017-03-23,2020-05-13,"www.github.com","*.github.com
+github.com
+www.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert SHA2 High Assurance Server CA"
+110799854,2017-03-23,2020-05-13,"www.github.com","*.github.com
+github.com
+www.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert SHA2 High Assurance Server CA"
+110775831,2017-03-31,2020-04-28,"community.github.com","community.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert SHA2 High Assurance Server CA"
+111813798,2017-03-31,2020-04-28,"community.github.com","community.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert SHA2 High Assurance Server CA"
+111813801,2017-03-31,2020-04-28,"jobs.github.com","jobs.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert SHA2 High Assurance Server CA"
+110847960,2017-03-31,2020-04-28,"jobs.github.com","jobs.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert SHA2 High Assurance Server CA"
+113566645,2017-04-03,2020-04-27,"*.branch.github.com","*.branch.github.com
+branch.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert SHA2 High Assurance Server CA"
+112266579,2017-04-03,2020-04-27,"*.branch.github.com","*.branch.github.com
+branch.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert SHA2 High Assurance Server CA"
+114054653,2017-04-05,2020-05-11,"education.github.com","education.github.com
+edu.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert SHA2 High Assurance Server CA"
+113235895,2017-04-05,2020-05-11,"education.github.com","education.github.com
+edu.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert SHA2 High Assurance Server CA"
+133068557,2017-05-05,2018-05-09,"*.review-lab.github.com","*.review-lab.github.com
+review-lab.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert SHA2 High Assurance Server CA"
+194193548,2017-05-05,2020-05-08,"*.review-lab.github.com","*.review-lab.github.com
+review-lab.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert SHA2 High Assurance Server CA"
+133068598,2017-05-05,2020-05-08,"*.review-lab.github.com","*.review-lab.github.com
+review-lab.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert SHA2 High Assurance Server CA"
+136376513,2017-05-09,2020-05-13,"enterprise.github.com","enterprise.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert SHA2 High Assurance Server CA"
+135199774,2017-05-09,2020-05-13,"enterprise.github.com","enterprise.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert SHA2 High Assurance Server CA"
+146290136,2017-05-25,2020-05-25,"*.github.com","*.github.com
+github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign Organization Validation CA - SHA256 - G2"
+147609423,2017-05-31,2020-07-30,"cloud.github.com","cloud.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert SHA2 High Assurance Server CA"
+146638976,2017-05-31,2020-07-30,"cloud.github.com","cloud.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert SHA2 High Assurance Server CA"
+157394275,2017-06-19,2018-06-27,"*.github.com","*.github.com
+github.com","C=US, O=DigiCert Inc, CN=DigiCert ECC Secure Server CA"
+157394064,2017-06-19,2018-06-27,"*.github.com","*.github.com
+github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert SHA2 High Assurance Server CA"
+206473303,2017-08-23,2020-08-27,"styleguide.github.com","styleguide.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert SHA2 High Assurance Server CA"
+197159036,2017-08-23,2020-08-27,"styleguide.github.com","styleguide.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert SHA2 High Assurance Server CA"
+266321236,2017-11-28,2018-11-09,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+267550694,2017-11-28,2018-11-09,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+268260460,2017-11-29,2018-11-09,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+266714861,2017-11-29,2018-11-09,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+266934534,2017-11-29,2018-11-09,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+268261246,2017-11-29,2018-11-09,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+267051232,2017-11-29,2018-11-09,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+268260984,2017-11-29,2018-11-09,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+267534311,2017-11-30,2018-11-09,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+268891882,2017-11-30,2018-11-09,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+268892185,2017-12-01,2018-11-09,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+267950840,2017-12-01,2018-11-09,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+268001752,2017-12-01,2018-11-09,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+268891982,2017-12-01,2018-11-09,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+269582797,2017-12-01,2018-11-09,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+268130139,2017-12-01,2018-11-09,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+270708424,2017-12-05,2018-11-09,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+271948479,2017-12-05,2018-11-09,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+271818086,2017-12-06,2018-11-09,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+273566190,2017-12-06,2018-11-09,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+277551399,2017-12-11,2018-11-09,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+275777732,2017-12-11,2018-11-09,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+275777775,2017-12-11,2018-11-09,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+277436956,2017-12-11,2018-11-09,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+277436925,2017-12-12,2018-11-09,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+276193587,2017-12-12,2018-11-09,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+279207150,2017-12-15,2018-11-09,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+280821438,2017-12-15,2018-11-09,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+279207159,2017-12-15,2018-11-09,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+280722680,2017-12-15,2018-11-09,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+279207166,2017-12-15,2018-11-09,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+279261639,2017-12-15,2018-11-09,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+280722595,2017-12-15,2018-11-09,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+283040277,2017-12-20,2018-11-09,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+285061615,2017-12-20,2018-11-09,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+283040719,2017-12-20,2018-11-09,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+284952509,2017-12-20,2018-11-09,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+283076363,2017-12-20,2018-11-09,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+285061616,2017-12-20,2018-11-09,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+283076467,2017-12-20,2018-11-09,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+285061619,2017-12-20,2018-11-09,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+283076581,2017-12-20,2018-11-09,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+283076624,2017-12-20,2018-11-09,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+285061618,2017-12-20,2018-11-09,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+283076679,2017-12-20,2018-11-09,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+284952551,2017-12-20,2018-11-09,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+283921235,2017-12-21,2018-11-09,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+285791060,2017-12-21,2018-11-09,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+309576505,2018-01-18,2019-01-23,"support.enterprise.github.com","support.enterprise.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert SHA2 High Assurance Server CA"
+306607939,2018-01-18,2019-01-23,"support.enterprise.github.com","support.enterprise.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert SHA2 High Assurance Server CA"
+306422032,2018-01-18,2018-11-09,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+307587539,2018-01-18,2018-11-09,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+316396743,2018-01-29,2018-11-09,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+315668565,2018-01-29,2018-11-09,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+325825809,2018-02-08,2021-02-17,"cla.github.com","cla.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert SHA2 High Assurance Server CA"
+327179430,2018-02-08,2021-02-17,"cla.github.com","cla.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert SHA2 High Assurance Server CA"
+326622895,2018-02-09,2018-11-09,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+327775270,2018-02-09,2018-11-09,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+330099317,2018-02-12,2018-11-09,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+328680488,2018-02-12,2018-11-09,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+330818218,2018-02-14,2018-11-09,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+332644704,2018-02-14,2018-11-09,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+330818237,2018-02-14,2018-11-09,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+333654731,2018-02-15,2018-11-09,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+331780169,2018-02-15,2018-11-09,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+333699534,2018-02-15,2018-11-09,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+331844246,2018-02-15,2018-11-09,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+331889116,2018-02-15,2018-11-09,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+333654741,2018-02-15,2018-11-09,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+332027058,2018-02-16,2018-11-09,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+333654745,2018-02-16,2018-11-09,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+334902945,2018-02-19,2018-11-09,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+336501525,2018-02-19,2018-11-09,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+335162068,2018-02-19,2018-11-09,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+337429903,2018-02-19,2018-11-09,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+337318436,2018-02-19,2018-11-09,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+335175819,2018-02-19,2018-11-09,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+340116578,2018-02-20,2021-02-23,"slack.github.com","slack.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert SHA2 High Assurance Server CA"
+335729383,2018-02-20,2021-02-23,"slack.github.com","slack.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert SHA2 High Assurance Server CA"
+338370547,2018-02-20,2018-11-09,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+336296274,2018-02-20,2018-11-09,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+336452835,2018-02-20,2018-11-09,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+338259970,2018-02-20,2018-11-09,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+344784908,2018-02-27,2018-11-09,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+342785175,2018-02-27,2018-11-09,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+346396609,2018-03-01,2020-03-05,"status.github.com","octostatus-production.github.com
+status.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert SHA2 High Assurance Server CA"
+344873002,2018-03-01,2020-03-05,"status.github.com","octostatus-production.github.com
+status.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert SHA2 High Assurance Server CA"
+346968215,2018-03-02,2018-11-09,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+345598485,2018-03-02,2018-11-09,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+349433647,2018-03-07,2018-11-09,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+351211696,2018-03-07,2018-11-09,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+352024511,2018-03-08,2018-11-09,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+350471628,2018-03-08,2018-11-09,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+361032637,2018-03-21,2018-11-09,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+362439287,2018-03-21,2018-11-09,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+363475197,2018-03-21,2018-11-09,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+361429701,2018-03-21,2018-11-09,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+370774274,2018-03-29,2018-11-09,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+369203289,2018-03-29,2018-11-09,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+375494544,2018-04-03,2020-04-07,"learn.github.com","learn.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert SHA2 High Assurance Server CA"
+386362593,2018-04-09,2018-11-09,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+391425904,2018-04-09,2018-11-09,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+392042644,2018-04-11,2020-04-15,"lab.github.com","lab.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert SHA2 High Assurance Server CA"
+412626429,2018-04-11,2020-04-15,"lab.github.com","lab.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert SHA2 High Assurance Server CA"
+404411245,2018-04-16,2020-04-24,"visualstudio.github.com","visualstudio.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert SHA2 High Assurance Server CA"
+399471944,2018-04-16,2020-04-24,"visualstudio.github.com","visualstudio.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert SHA2 High Assurance Server CA"
+405507589,2018-04-19,2018-11-09,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+410112496,2018-04-19,2018-11-09,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+405507722,2018-04-19,2018-11-09,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+420149740,2018-04-25,2018-11-09,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+429945935,2018-04-25,2018-11-09,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+449619899,2018-05-08,2020-06-03,"github.com","github.com
+www.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert SHA2 Extended Validation Server CA"
+455589305,2018-05-08,2020-06-03,"github.com","github.com
+www.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert SHA2 Extended Validation Server CA"
+474276093,2018-05-19,2018-11-09,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+471227181,2018-05-19,2018-11-09,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+487373198,2018-05-25,2018-11-09,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+484027047,2018-05-25,2018-11-09,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+487373194,2018-05-25,2018-11-09,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+484028346,2018-05-25,2018-11-09,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+489388130,2018-05-26,2018-11-09,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+486091521,2018-05-26,2018-11-09,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+486110799,2018-05-26,2018-11-09,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+489388159,2018-05-26,2018-11-09,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+510407025,2018-06-06,2018-11-09,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+513586463,2018-06-06,2018-11-09,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+510408417,2018-06-06,2018-11-09,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+513563293,2018-06-06,2018-11-09,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+517752464,2018-06-08,2018-11-09,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+513991966,2018-06-08,2018-11-09,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+537507294,2018-06-19,2019-07-10,"*.github.com","*.github.com
+github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert SHA2 High Assurance Server CA"
+542376786,2018-06-19,2019-07-10,"*.github.com","*.github.com
+github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert SHA2 High Assurance Server CA"
+544221218,2018-06-25,2018-11-09,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+555917472,2018-06-25,2018-11-09,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+560083457,2018-06-27,2020-06-20,"www.github.com","*.github.com
+github.com
+www.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert SHA2 High Assurance Server CA"
+551732202,2018-06-27,2020-06-20,"www.github.com","*.github.com
+github.com
+www.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert SHA2 High Assurance Server CA"
+596681641,2018-07-12,2018-11-09,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+606637958,2018-07-12,2018-11-09,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+606638032,2018-07-12,2018-11-09,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+596681799,2018-07-12,2018-11-09,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+657493524,2018-07-25,2018-11-09,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+611549789,2018-07-25,2018-11-09,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+611585811,2018-07-25,2018-11-09,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+621599428,2018-07-25,2018-11-09,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+627312943,2018-07-30,2018-11-09,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+628789847,2018-07-30,2018-11-09,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+637105150,2018-08-07,2020-04-12,"vpn-ca.iad.github.com","vpn-ca.iad.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert SHA2 High Assurance Server CA"
+734357988,2018-08-13,2020-04-12,"vpn-ca.iad.github.com","vpn-ca.iad.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert SHA2 High Assurance Server CA"
+647019474,2018-08-13,2020-04-12,"vpn-ca.iad.github.com","vpn-ca.iad.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert SHA2 High Assurance Server CA"
+673158686,2018-08-24,2018-11-09,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+752335501,2018-08-24,2018-11-09,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+752335469,2018-08-24,2018-11-09,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+673164373,2018-08-24,2018-11-09,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+673368204,2018-08-24,2018-11-09,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+752335509,2018-08-24,2018-11-09,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+771743290,2018-09-06,2018-11-09,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+721798132,2018-09-06,2018-11-09,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+722229121,2018-09-06,2018-11-09,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+721898303,2018-09-06,2018-11-09,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+734714848,2018-09-10,2020-09-16,"classroom.github.com","classroom.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert SHA2 High Assurance Server CA"
+740260697,2018-09-10,2020-09-16,"classroom.github.com","classroom.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert SHA2 High Assurance Server CA"
+789574056,2018-09-14,2019-09-18,"support.enterprise.github.com","support.enterprise.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert SHA2 High Assurance Server CA"
+744050314,2018-09-14,2019-09-18,"support.enterprise.github.com","support.enterprise.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert SHA2 High Assurance Server CA"
+927568613,2018-09-17,2020-09-21,"vscode-auth.github.com","vscode-auth.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert SHA2 High Assurance Server CA"
+759890685,2018-09-17,2020-09-21,"vscode-auth.github.com","vscode-auth.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert SHA2 High Assurance Server CA"
+825865713,2018-09-28,2018-11-09,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+794918177,2018-09-28,2018-11-09,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+796147763,2018-09-28,2018-11-09,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+825865662,2018-09-28,2018-11-09,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+796168490,2018-09-28,2018-11-09,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+798304046,2018-09-29,2018-11-09,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+827367278,2018-09-29,2018-11-09,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+806839999,2018-10-02,2018-11-09,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+830442126,2018-10-02,2018-11-09,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+823414000,2018-10-05,2020-10-09,"jira.github.com","jira.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert SHA2 High Assurance Server CA"
+882936826,2018-10-05,2020-10-09,"jira.github.com","jira.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert SHA2 High Assurance Server CA"
+846003179,2018-10-08,2018-11-09,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+836916560,2018-10-08,2018-11-09,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+846132279,2018-10-10,2018-11-09,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+846133758,2018-10-10,2018-11-09,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+854127532,2018-10-10,2018-11-09,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+853905351,2018-10-11,2019-10-12,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+847096327,2018-10-11,2019-10-12,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+1009225598,2018-10-17,2020-10-23,"mac-installer.github.com","mac-installer.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert SHA2 High Assurance Server CA"
+870682256,2018-10-17,2020-10-23,"mac-installer.github.com","mac-installer.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert SHA2 High Assurance Server CA"
+901644207,2018-10-29,2019-10-12,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+907298401,2018-10-29,2019-10-12,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+901651956,2018-10-29,2019-10-12,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+907298773,2018-10-29,2019-10-12,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+943584795,2018-11-13,2019-10-12,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+949096117,2018-11-13,2019-10-12,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+981406856,2018-11-27,2020-12-01,"brandguide.github.com","brandguide.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert SHA2 High Assurance Server CA"
+1257267157,2018-11-27,2020-12-01,"lab-sandbox.github.com","lab-sandbox.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert SHA2 High Assurance Server CA"
+981453388,2018-11-27,2020-12-01,"lab-sandbox.github.com","lab-sandbox.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert SHA2 High Assurance Server CA"
+1030065569,2018-12-15,2020-12-18,"support.enterprise.github.com","support.enterprise.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert SHA2 High Assurance Server CA"
+1039361441,2018-12-15,2020-12-18,"support.enterprise.github.com","support.enterprise.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert SHA2 High Assurance Server CA"
+1106478167,2019-01-11,2019-10-12,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+1101661746,2019-01-11,2019-10-12,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+1120550179,2019-01-18,2019-10-12,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+1124697607,2019-01-18,2019-10-12,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+1124696943,2019-01-18,2019-10-12,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+1120867118,2019-01-18,2019-10-12,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+1122860454,2019-01-18,2019-10-12,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+1127626530,2019-01-18,2019-10-12,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+1122887520,2019-01-18,2019-10-12,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+1127626128,2019-01-18,2019-10-12,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+1141129540,2019-01-24,2021-01-28,"*.staging-lab.github.com","*.staging-lab.github.com
+staging-lab.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert SHA2 High Assurance Server CA"
+1164259571,2019-01-30,2019-10-12,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+1158935029,2019-01-30,2019-10-12,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+1176137248,2019-02-05,2019-10-12,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+1176200337,2019-02-05,2019-10-12,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+1202513139,2019-02-14,2019-10-12,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+1208076518,2019-02-14,2019-10-12,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+1202515675,2019-02-14,2019-10-12,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+1203334260,2019-02-14,2019-10-12,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+1208076514,2019-02-14,2019-10-12,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+1203361380,2019-02-14,2019-10-12,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+1208076512,2019-02-14,2019-10-12,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+1219612816,2019-02-20,2021-02-24,"help.github.com","help.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert SHA2 High Assurance Server CA"
+1226405357,2019-02-20,2021-02-24,"help.github.com","help.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert SHA2 High Assurance Server CA"
+1220891696,2019-02-20,2019-10-12,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+1220903526,2019-02-20,2019-10-12,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+1225833475,2019-02-20,2019-10-12,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+1226682114,2019-02-22,2019-10-12,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+1230309509,2019-02-22,2019-10-12,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+1226944068,2019-02-22,2019-10-12,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+1230309174,2019-02-22,2019-10-12,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+1299497594,2019-03-20,2019-10-12,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+1303091669,2019-03-20,2019-10-12,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+1299497658,2019-03-20,2019-10-12,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+1303091565,2019-03-20,2019-10-12,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+1299511190,2019-03-20,2019-10-12,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+1303091274,2019-03-20,2019-10-12,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+1300641877,2019-03-20,2019-10-12,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+1306141984,2019-03-20,2019-10-12,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+1300644390,2019-03-20,2019-10-12,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+1306142114,2019-03-20,2019-10-12,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+1308524714,2019-03-22,2019-10-12,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+1304840662,2019-03-22,2019-10-12,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+1304840634,2019-03-22,2019-10-12,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+1304840697,2019-03-22,2019-10-12,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+1304840645,2019-03-22,2019-10-12,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+1304859273,2019-03-22,2019-10-12,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+1308687519,2019-03-22,2019-10-12,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+1304859292,2019-03-22,2019-10-12,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+1308524629,2019-03-22,2019-10-12,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+1304859265,2019-03-22,2019-10-12,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+1328389817,2019-03-29,2019-10-12,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+1334195512,2019-03-29,2019-10-12,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+1328428297,2019-03-29,2019-10-12,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+1334194732,2019-03-29,2019-10-12,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+1376572635,2019-04-11,2019-10-12,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+1381936009,2019-04-11,2019-10-12,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+1421805074,2019-04-26,2020-04-30,"pkg.github.com","pkg.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert SHA2 High Assurance Server CA"
+1464312633,2019-04-26,2020-04-30,"pkg.github.com","pkg.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert SHA2 High Assurance Server CA"
+1422257739,2019-04-26,2020-04-30,"*.pkg.github.com","*.pkg.github.com
+pkg.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert SHA2 High Assurance Server CA"
+1464312640,2019-04-26,2020-04-30,"*.pkg.github.com","*.pkg.github.com
+pkg.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert SHA2 High Assurance Server CA"
+1440025951,2019-05-01,2019-10-12,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+1435376711,2019-05-01,2019-10-12,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+1443108969,2019-05-07,2019-10-12,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+1450033245,2019-05-07,2019-10-12,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+1443108903,2019-05-07,2019-10-12,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+1471917384,2019-05-15,2019-10-12,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+1476883152,2019-05-15,2019-10-12,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+1498130626,2019-05-20,2019-10-12,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+1491114467,2019-05-20,2019-10-12,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+1498128283,2019-05-20,2019-10-12,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+1491235223,2019-05-20,2019-10-12,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+1505473276,2019-05-22,2019-10-12,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+1500025550,2019-05-22,2019-10-12,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+1508645381,2019-05-23,2019-10-12,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+1502736039,2019-05-23,2019-10-12,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+1508645422,2019-05-23,2019-10-12,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+1502742108,2019-05-23,2019-10-12,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+1502781162,2019-05-23,2019-10-12,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+1508645475,2019-05-23,2019-10-12,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+1521907544,2019-05-29,2019-10-12,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+1527313200,2019-05-29,2019-10-12,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+1521917209,2019-05-29,2019-10-12,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+1544543992,2019-06-03,2019-10-12,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+1538168969,2019-06-03,2019-10-12,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+1552131698,2019-06-07,2019-10-12,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+1558476396,2019-06-07,2019-10-12,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+1576159411,2019-06-12,2019-10-12,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+1571345926,2019-06-12,2019-10-12,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+1573098920,2019-06-13,2019-10-12,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+1579454595,2019-06-13,2019-10-12,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+1650262353,2019-07-08,2020-07-16,"*.github.com","*.github.com
+github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert SHA2 High Assurance Server CA"
+1659898629,2019-07-08,2020-07-16,"*.github.com","*.github.com
+github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert SHA2 High Assurance Server CA"
+1663417094,2019-07-12,2019-10-12,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+1669186459,2019-07-12,2019-10-12,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+1672293443,2019-07-15,2019-10-12,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+1677828693,2019-07-15,2019-10-12,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+1672296052,2019-07-15,2019-10-12,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+1673717734,2019-07-16,2020-07-16,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+1676377415,2019-07-17,2020-07-16,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+1680498113,2019-07-17,2020-07-16,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+1685847976,2019-07-19,2021-07-23,"import.github.com","import.github.com
+porter.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert SHA2 High Assurance Server CA"
+1692322407,2019-07-19,2021-07-23,"import.github.com","import.github.com
+porter.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert SHA2 High Assurance Server CA"
+1687927297,2019-07-19,2020-07-16,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+1682985237,2019-07-19,2020-07-16,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+1715215043,2019-07-26,2020-07-16,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+1708711681,2019-07-26,2020-07-16,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+1735900903,2019-08-01,2020-07-16,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+1729682465,2019-08-01,2020-07-16,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+1747384068,2019-08-05,2020-07-16,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+1743567524,2019-08-05,2020-07-16,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+1772359622,2019-08-14,2020-07-16,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+1776969860,2019-08-14,2020-07-16,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+1775969858,2019-08-16,2020-07-16,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+1780245908,2019-08-16,2020-07-16,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+1941504742,2019-09-30,2020-10-07,"import2.github.com","import2.github.com
+importer2.github.com
+porter2.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert SHA2 High Assurance Server CA"
+1955307168,2019-09-30,2020-10-07,"import2.github.com","import2.github.com
+importer2.github.com
+porter2.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert SHA2 High Assurance Server CA"
+2728931574,2019-11-12,2021-11-16,"api.security.github.com","api.security.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert SHA2 High Assurance Server CA"
+2104147997,2019-11-12,2021-11-16,"api.security.github.com","api.security.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert SHA2 High Assurance Server CA"
+2148026628,2019-11-25,2021-11-29,"help.github.com","docs.github.com
+help.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert SHA2 High Assurance Server CA"
+2350706174,2020-01-20,2022-01-26,"*.registry.github.com","*.registry.github.com
+registry.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert SHA2 High Assurance Server CA"
+2361309149,2020-01-20,2022-01-26,"*.registry.github.com","*.registry.github.com
+registry.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert SHA2 High Assurance Server CA"
+2479308244,2020-02-20,2022-02-24,"maintainers.github.com","maintainers.github.com
+www.maintainers.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert SHA2 High Assurance Server CA"
+2495158468,2020-02-24,2020-11-04,"dns-vetting1i.map.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+2495165604,2020-02-24,2020-11-04,"dns-vetting1i.map.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+2495204005,2020-02-24,2020-11-04,"dns-vetting1i.map.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+2495205002,2020-02-24,2020-11-04,"dns-vetting1i.map.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+2495210461,2020-02-24,2020-11-04,"dns-vetting1i.map.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+2495221645,2020-02-24,2020-11-04,"dns-vetting1i.map.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+2495227086,2020-02-24,2020-11-04,"dns-vetting1i.map.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+2495230672,2020-02-24,2020-11-04,"dns-vetting1i.map.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+2495235343,2020-02-24,2020-11-04,"dns-vetting1i.map.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+2495236212,2020-02-24,2020-11-04,"dns-vetting1i.map.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+2495248722,2020-02-24,2020-11-04,"dns-vetting1i.map.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+2495459911,2020-02-24,2020-11-04,"dns-vetting1i.map.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+2495494815,2020-02-24,2020-11-04,"dns-vetting1i.map.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+2495512161,2020-02-24,2020-11-04,"dns-vetting1i.map.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+2495517733,2020-02-24,2020-11-04,"dns-vetting1i.map.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+2495521163,2020-02-24,2020-11-04,"dns-vetting1i.map.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+2495527294,2020-02-24,2020-11-04,"dns-vetting1i.map.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+2495531859,2020-02-24,2020-11-04,"dns-vetting1i.map.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+2495533746,2020-02-24,2020-11-04,"dns-vetting1i.map.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+2495541450,2020-02-24,2020-11-04,"dns-vetting1i.map.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+2495549194,2020-02-24,2020-11-04,"dns-vetting1i.map.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+2495559032,2020-02-24,2020-11-04,"dns-vetting1i.map.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+2495561705,2020-02-24,2020-11-04,"dns-vetting1i.map.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+2495576738,2020-02-24,2020-11-04,"dns-vetting1i.map.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+2504411265,2020-02-26,2020-11-04,"dns-vetting1i.map.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+2608617236,2020-03-11,2022-03-16,"graphql.github.com","graphql.github.com
+www.graphql.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert SHA2 High Assurance Server CA"
+2566182803,2020-03-11,2022-03-16,"graphql.github.com","graphql.github.com
+www.graphql.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert SHA2 High Assurance Server CA"
+2612260953,2020-03-11,2022-03-16,"graphql-stage.github.com","graphql-stage.github.com
+www.graphql-stage.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert SHA2 High Assurance Server CA"
+2566133054,2020-03-11,2022-03-16,"graphql-stage.github.com","graphql-stage.github.com
+www.graphql-stage.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert SHA2 High Assurance Server CA"
+2563582843,2020-03-11,2020-11-04,"dns-vetting1i.map.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+2563587258,2020-03-11,2020-11-04,"dns-vetting1i.map.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+2587898759,2020-03-16,2020-11-04,"dns-vetting1i.map.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+2622681493,2020-03-24,2022-03-31,"*.smtp.github.com","*.smtp.github.com
+smtp.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert SHA2 High Assurance Server CA"
+2625434633,2020-03-25,2022-03-31,"*.smtp.github.com","*.smtp.github.com
+smtp.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert SHA2 High Assurance Server CA"
+2663620577,2020-04-03,2022-04-20,"*.github.com","*.github.com
+github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert SHA2 High Assurance Server CA"
+2674239101,2020-04-06,2022-04-27,"vpn-ca.iad.github.com","vpn-ca.iad.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert SHA2 High Assurance Server CA"
+2782620187,2020-04-06,2022-04-27,"vpn-ca.iad.github.com","vpn-ca.iad.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert SHA2 High Assurance Server CA"
+2677444153,2020-04-07,2022-04-12,"*.github.com","*.github.com
+github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert SHA2 High Assurance Server CA"
+2684713828,2020-04-07,2022-04-12,"*.github.com","*.github.com
+github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert SHA2 High Assurance Server CA"
+2685467601,2020-04-07,2022-04-28,"lab.github.com","lab.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert SHA2 High Assurance Server CA"
+2678164682,2020-04-07,2022-04-28,"lab.github.com","lab.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert SHA2 High Assurance Server CA"
+2680786314,2020-04-08,2022-04-13,"*.workspaces-dev.github.com","*.workspaces-dev.github.com
+workspaces-dev.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert SHA2 High Assurance Server CA"
+2680783329,2020-04-08,2022-04-13,"*.workspaces.github.com","*.workspaces.github.com
+workspaces.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert SHA2 High Assurance Server CA"
+2680780222,2020-04-08,2022-04-13,"*.workspaces-ppe.github.com","*.workspaces-ppe.github.com
+workspaces-ppe.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert SHA2 High Assurance Server CA"
+2696237301,2020-04-15,2022-04-20,"*.codespaces-dev.github.com","*.codespaces-dev.github.com
+codespaces-dev.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert SHA2 High Assurance Server CA"
+2696237324,2020-04-15,2022-04-20,"*.codespaces.github.com","*.codespaces.github.com
+codespaces.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert SHA2 High Assurance Server CA"
+2696241381,2020-04-15,2022-04-20,"*.codespaces-ppe.github.com","*.codespaces-ppe.github.com
+codespaces-ppe.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert SHA2 High Assurance Server CA"
+2697287229,2020-04-16,2022-04-21,"render-lab.github.com","render-lab.github.com
+www.render-lab.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert SHA2 High Assurance Server CA"
+2697288179,2020-04-16,2022-04-21,"render-lab.github.com","render-lab.github.com
+www.render-lab.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert SHA2 High Assurance Server CA"
+2723918456,2020-04-16,2022-05-11,"visualstudio.github.com","visualstudio.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert SHA2 High Assurance Server CA"
+2697361364,2020-04-16,2022-05-11,"visualstudio.github.com","visualstudio.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert SHA2 High Assurance Server CA"
+2699871765,2020-04-19,2021-04-20,"dns-vetting1i.map.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+2745199221,2020-04-29,2022-05-06,"*.pkg.github.com","*.pkg.github.com
+pkg.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert SHA2 High Assurance Server CA"
+2759289561,2020-04-29,2022-05-06,"*.pkg.github.com","*.pkg.github.com
+pkg.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert SHA2 High Assurance Server CA"
+2746573879,2020-04-30,2022-05-25,"*.review-lab.github.com","*.review-lab.github.com
+review-lab.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert SHA2 High Assurance Server CA"
+2760641528,2020-04-30,2022-05-25,"*.review-lab.github.com","*.review-lab.github.com
+review-lab.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert SHA2 High Assurance Server CA"
+2769519075,2020-05-05,2022-05-10,"github.com","github.com
+www.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert SHA2 High Assurance Server CA"
+2784128140,2020-05-05,2022-05-10,"github.com","github.com
+www.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert SHA2 High Assurance Server CA"
+2779237683,2020-05-06,2022-04-14,"www.github.com","*.github.com
+github.com
+www.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert SHA2 High Assurance Server CA"
+2773891113,2020-05-06,2022-04-14,"www.github.com","*.github.com
+github.com
+www.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert SHA2 High Assurance Server CA"
+2813069258,2020-05-15,2021-04-20,"dns-vetting1i.map.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+2813088472,2020-05-15,2021-04-20,"dns-vetting1i.map.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+2932090798,2020-06-10,2022-06-15,"render.github.com","render.github.com
+render-lab.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert SHA2 High Assurance Server CA"
+2986359192,2020-06-19,2020-07-16,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+2977275103,2020-06-19,2020-07-16,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+2985270662,2020-06-19,2021-06-20,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+2977240952,2020-06-19,2021-06-20,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+2991159891,2020-06-22,2022-08-17,"*.github.com","*.github.com
+github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert SHA2 High Assurance Server CA"
+3002669402,2020-06-25,2021-06-20,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+3008385557,2020-06-25,2021-06-20,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+3025721249,2020-07-01,2021-06-20,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+3033862772,2020-07-01,2021-06-20,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+3062838069,2020-07-06,2021-06-20,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+3050590036,2020-07-06,2021-06-20,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+3150111746,2020-07-27,2021-06-20,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+3164789256,2020-07-27,2021-06-20,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+3166628318,2020-07-30,2021-06-20,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+3180174844,2020-07-30,2021-06-20,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+3170005828,2020-07-31,2022-08-05,"styleguide.github.com","styleguide.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert SHA2 High Assurance Server CA"
+3201973101,2020-08-05,2021-06-20,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+3192904960,2020-08-05,2021-06-20,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+3283943579,2020-08-24,2022-10-14,"classroom.github.com","classroom.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert SHA2 High Assurance Server CA"
+3284017867,2020-08-24,2022-10-24,"vscode-auth.github.com","vscode-auth.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert SHA2 High Assurance Server CA"
+3283992689,2020-08-24,2021-04-20,"dns-vetting1i.map.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+3333152296,2020-09-03,2021-10-05,"api.stars.github.com","api.stars.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert SHA2 High Assurance Server CA"
+3333926559,2020-09-04,2021-04-20,"dns-vetting1i.map.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+3340694860,2020-09-05,2021-06-20,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+3349448497,2020-09-05,2021-06-20,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+3413723550,2020-09-22,2021-06-20,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+3422253205,2020-09-22,2021-06-20,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+3413726301,2020-09-22,2021-06-20,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+3421930705,2020-09-22,2021-06-20,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+3440296732,2020-09-28,2021-06-20,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+3440308548,2020-09-28,2021-06-20,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+3457058102,2020-09-28,2021-06-20,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+3445099566,2020-09-29,2021-06-20,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+3457055355,2020-09-29,2021-06-20,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+3457055369,2020-09-29,2021-06-20,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+3445622922,2020-09-29,2021-06-20,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+3457055399,2020-09-30,2021-06-20,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+3449537088,2020-09-30,2021-06-20,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+3457055315,2020-09-30,2021-06-20,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+3450097213,2020-09-30,2021-06-20,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+3450312643,2020-09-30,2021-06-20,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+3457517216,2020-09-30,2021-06-20,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+3450316625,2020-09-30,2021-06-20,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+3457055456,2020-09-30,2021-06-20,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+3466337559,2020-10-02,2021-10-20,"import2.github.com","import2.github.com
+importer2.github.com
+porter2.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert SHA2 High Assurance Server CA"
+3458226055,2020-10-02,2021-10-20,"import2.github.com","import2.github.com
+importer2.github.com
+porter2.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert SHA2 High Assurance Server CA"
+3458297557,2020-10-02,2021-10-21,"jira.github.com","jira.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert SHA2 High Assurance Server CA"
+3475759877,2020-10-02,2021-10-21,"jira.github.com","jira.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert SHA2 High Assurance Server CA"
+3530971476,2020-10-19,2021-04-20,"dns-vetting1i.map.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+3530981649,2020-10-19,2021-04-20,"dns-vetting1i.map.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+3537344191,2020-10-20,2021-10-24,"mac-installer.github.com","mac-installer.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert SHA2 High Assurance Server CA"
+3556841683,2020-10-20,2021-10-24,"mac-installer.github.com","mac-installer.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert SHA2 High Assurance Server CA"
+3575609175,2020-10-30,2021-10-31,"dns-vetting1i.map.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+3598440492,2020-11-03,2021-06-20,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+3606058750,2020-11-03,2021-06-20,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+3612205810,2020-11-06,2021-06-20,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+3623908914,2020-11-06,2021-06-20,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+3660833082,2020-11-17,2021-10-04,"api.stars.github.com","api.stars.github.com","C=US, O=DigiCert Inc, CN=DigiCert TLS RSA SHA256 2020 CA1"
+3696334920,2020-11-23,2021-11-30,"support.enterprise.github.com","support.enterprise.github.com","C=US, O=DigiCert Inc, CN=DigiCert TLS RSA SHA256 2020 CA1"
+3687239435,2020-11-23,2021-11-30,"support.enterprise.github.com","support.enterprise.github.com","C=US, O=DigiCert Inc, CN=DigiCert TLS RSA SHA256 2020 CA1"
+3697640908,2020-11-26,2021-06-20,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+3703941202,2020-11-26,2021-06-20,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+3799148856,2020-12-18,2021-06-20,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+3810957972,2020-12-18,2021-06-20,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+3832112185,2020-12-24,2021-06-20,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+3821969976,2020-12-24,2021-06-20,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+3863282037,2020-12-31,2021-06-20,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+3854446393,2020-12-31,2021-06-20,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+3854449022,2020-12-31,2021-06-20,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+3860056197,2020-12-31,2021-06-20,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+3905553703,2021-01-07,2021-06-20,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+3893132356,2021-01-07,2021-06-20,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+4024287346,2021-02-01,2021-06-20,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+4016147269,2021-02-01,2021-06-20,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+4016998461,2021-02-01,2021-06-20,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+4024288337,2021-02-01,2021-06-20,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+4017002254,2021-02-01,2021-06-20,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+4024288418,2021-02-01,2021-06-20,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+4017006083,2021-02-01,2021-06-20,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+4024287314,2021-02-01,2021-06-20,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+4017109582,2021-02-01,2021-06-20,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+4024683186,2021-02-01,2021-06-20,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+4017113164,2021-02-01,2021-06-20,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+4024287626,2021-02-01,2021-06-20,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+4017123498,2021-02-01,2021-06-20,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+4024287587,2021-02-01,2021-06-20,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+4017143418,2021-02-01,2021-06-20,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+4024287647,2021-02-01,2021-06-20,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+4024287288,2021-02-01,2021-06-20,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+4017146121,2021-02-01,2021-06-20,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+4036033197,2021-02-05,2021-06-20,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+4044142365,2021-02-05,2021-06-20,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+4055760297,2021-02-09,2021-06-20,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+4106901428,2021-02-11,2021-06-20,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+4061860179,2021-02-11,2021-06-20,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+4111174703,2021-02-12,2022-02-15,"skyline.github.com","skyline.github.com
+www.skyline.github.com","C=US, O=DigiCert Inc, CN=DigiCert TLS RSA SHA256 2020 CA1"
+4071171752,2021-02-12,2022-02-15,"skyline.github.com","skyline.github.com
+www.skyline.github.com","C=US, O=DigiCert Inc, CN=DigiCert TLS RSA SHA256 2020 CA1"
+4132793240,2021-02-23,2021-06-20,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+4121480758,2021-02-23,2021-06-20,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+4208339204,2021-03-04,2022-03-09,"*.github.com","*.github.com
+github.com","C=US, O=DigiCert Inc, CN=DigiCert TLS Hybrid ECC SHA384 2020 CA1"
+4162221612,2021-03-04,2022-03-09,"*.github.com","*.github.com
+github.com","C=US, O=DigiCert Inc, CN=DigiCert TLS Hybrid ECC SHA384 2020 CA1"
+4197711157,2021-03-09,2021-06-20,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+4184436885,2021-03-09,2021-06-20,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+4227579064,2021-03-12,2022-03-23,"github.com","github.com
+www.github.com","C=US, O=DigiCert Inc, CN=DigiCert TLS Hybrid ECC SHA384 2020 CA1"
+4204557562,2021-03-12,2022-03-23,"github.com","github.com
+www.github.com","C=US, O=DigiCert Inc, CN=DigiCert TLS Hybrid ECC SHA384 2020 CA1"
+4268049285,2021-03-24,2021-06-20,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+4268053098,2021-03-24,2021-06-20,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+4282121226,2021-03-24,2021-06-20,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+4268057266,2021-03-24,2021-06-20,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+4273313580,2021-03-25,2022-03-30,"*.github.com","*.github.com
+github.com","C=US, O=\"DigiCert, Inc.\", CN=DigiCert High Assurance TLS Hybrid ECC SHA256 2020 CA1"
+5596719054,2021-03-25,2022-03-30,"github.com","github.com
+www.github.com","C=US, O=\"DigiCert, Inc.\", CN=DigiCert High Assurance TLS Hybrid ECC SHA256 2020 CA1"
+4273320465,2021-03-25,2022-03-30,"github.com","github.com
+www.github.com","C=US, O=\"DigiCert, Inc.\", CN=DigiCert High Assurance TLS Hybrid ECC SHA256 2020 CA1"
+4332205095,2021-04-05,2021-06-20,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+4349616756,2021-04-05,2021-06-20,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+4514434585,2021-05-12,2022-06-13,"f.cloud.github.com","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign Atlas R3 DV TLS CA 2020"
+4636942479,2021-06-03,2022-06-04,"r2.shared.global.fastly.net","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign CloudSSL CA - SHA256 - G3"
+5019035550,2021-08-10,2022-09-11,"fast.github.com","fast.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign GCC R3 DV TLS CA 2020"
+5141245551,2021-08-31,2022-02-27,"examregistration.github.com","examregistration.github.com","C=US, O=DigiCert Inc, CN=GeoTrust TLS DV RSA Mixed SHA256 2020 CA-1"
+5172372713,2021-09-06,2022-09-07,"api.stars.github.com","api.stars.github.com
+www.api.stars.github.com","C=US, O=DigiCert Inc, CN=DigiCert TLS RSA SHA256 2020 CA1"
+5402196615,2021-09-23,2022-09-23,"import2.github.com","import2.github.com
+importer2.github.com
+porter2.github.com","C=US, O=DigiCert Inc, CN=DigiCert TLS RSA SHA256 2020 CA1"
+5275350412,2021-09-23,2022-09-23,"import2.github.com","import2.github.com
+importer2.github.com
+porter2.github.com","C=US, O=DigiCert Inc, CN=DigiCert TLS RSA SHA256 2020 CA1"
+5275389778,2021-09-23,2022-09-23,"jira.github.com","jira.github.com
+www.jira.github.com","C=US, O=DigiCert Inc, CN=DigiCert TLS RSA SHA256 2020 CA1"
+6210504710,2021-10-20,2022-10-20,"api.security.github.com","api.security.github.com
+www.api.security.github.com","C=US, O=DigiCert Inc, CN=DigiCert TLS RSA SHA256 2020 CA1"
+5451425505,2021-10-20,2022-10-20,"api.security.github.com","api.security.github.com
+www.api.security.github.com","C=US, O=DigiCert Inc, CN=DigiCert TLS RSA SHA256 2020 CA1"
+5626968286,2021-11-04,2022-11-04,"support.enterprise.github.com","support.enterprise.github.com
+www.support.enterprise.github.com","C=US, O=DigiCert Inc, CN=DigiCert TLS RSA SHA256 2020 CA1"
+5544955078,2021-11-04,2022-11-04,"support.enterprise.github.com","support.enterprise.github.com
+www.support.enterprise.github.com","C=US, O=DigiCert Inc, CN=DigiCert TLS RSA SHA256 2020 CA1"
+5700795421,2021-11-29,2022-11-29,"help.github.com","docs.github.com
+help.github.com","C=US, O=DigiCert Inc, CN=DigiCert TLS RSA SHA256 2020 CA1"
+5921847636,2022-01-05,2023-01-05,"*.registry.github.com","*.registry.github.com
+registry.github.com","C=US, O=DigiCert Inc, CN=DigiCert TLS RSA SHA256 2020 CA1"
+6043040820,2022-01-05,2023-01-05,"*.registry.github.com","*.registry.github.com
+registry.github.com","C=US, O=DigiCert Inc, CN=DigiCert TLS RSA SHA256 2020 CA1"
+5976624534,2022-01-14,2022-07-14,"examregistration.github.com","examregistration.github.com","C=US, O=DigiCert Inc, CN=GeoTrust TLS DV RSA Mixed SHA256 2020 CA-1"
+6456306462,2022-01-14,2022-07-14,"examregistration.github.com","examregistration.github.com","C=US, O=DigiCert Inc, CN=GeoTrust TLS DV RSA Mixed SHA256 2020 CA-1"
+6040458780,2022-01-24,2023-01-24,"skyline.github.com","skyline.github.com
+www.skyline.github.com","C=US, O=DigiCert Inc, CN=DigiCert TLS RSA SHA256 2020 CA1"
+6210505299,2022-01-24,2023-01-24,"skyline.github.com","skyline.github.com
+www.skyline.github.com","C=US, O=DigiCert Inc, CN=DigiCert TLS RSA SHA256 2020 CA1"
+6171164812,2022-02-13,2023-03-17,"f.cloud.github.com","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign Atlas R3 DV TLS CA 2022 Q1"
+6377984074,2022-03-15,2023-03-15,"github.com","github.com
+www.github.com","C=US, O=DigiCert Inc, CN=DigiCert TLS Hybrid ECC SHA384 2020 CA1"
+6347649839,2022-03-15,2023-03-15,"github.com","github.com
+www.github.com","C=US, O=DigiCert Inc, CN=DigiCert TLS Hybrid ECC SHA384 2020 CA1"
+6347225167,2022-03-15,2023-03-15,"github.com","github.com
+www.github.com","C=US, O=DigiCert Inc, CN=DigiCert TLS RSA SHA256 2020 CA1"
+6345779921,2022-03-15,2023-03-15,"*.smtp.github.com","*.smtp.github.com
+smtp.github.com","C=US, O=DigiCert Inc, CN=DigiCert TLS RSA SHA256 2020 CA1"
+6352281868,2022-03-16,2023-03-16,"*.github.com","*.github.com
+github.com","C=US, O=DigiCert Inc, CN=DigiCert TLS Hybrid ECC SHA384 2020 CA1"
+6378024762,2022-03-16,2023-03-16,"*.github.com","*.github.com
+github.com","C=US, O=DigiCert Inc, CN=DigiCert TLS Hybrid ECC SHA384 2020 CA1"
+6368104287,2022-03-18,2022-09-17,"docs-front-door.github.com","docs-front-door.github.com","C=US, O=DigiCert Inc, CN=GeoTrust TLS DV RSA Mixed SHA256 2020 CA-1"
+6368101387,2022-03-18,2022-09-17,"docs.github.com","docs.github.com","C=US, O=DigiCert Inc, CN=GeoTrust TLS DV RSA Mixed SHA256 2020 CA-1"
+6378844255,2022-03-18,2023-03-21,"*.github.io","*.github.com
+github.com
+www.github.com","C=US, O=DigiCert Inc, CN=DigiCert TLS RSA SHA256 2020 CA1"
+6366561168,2022-03-18,2023-03-21,"*.github.io","*.github.com
+github.com
+www.github.com","C=US, O=DigiCert Inc, CN=DigiCert TLS RSA SHA256 2020 CA1"
+6394308596,2022-03-22,2023-03-22,"*.github.com","*.github.com
+github.com","C=US, O=DigiCert Inc, CN=DigiCert TLS RSA SHA256 2020 CA1"
+6454227761,2022-03-22,2023-03-22,"*.github.com","*.github.com
+github.com","C=US, O=DigiCert Inc, CN=DigiCert TLS RSA SHA256 2020 CA1"
+6433868006,2022-03-29,2023-03-29,"render-lab.github.com","render-lab.github.com
+www.render-lab.github.com","C=US, O=DigiCert Inc, CN=DigiCert TLS RSA SHA256 2020 CA1"
+6636010324,2022-03-29,2023-03-29,"vpn-ca.iad.github.com","vpn-ca.iad.github.com","C=US, O=DigiCert Inc, CN=DigiCert TLS RSA SHA256 2020 CA1"
+6434913929,2022-03-29,2023-03-29,"vpn-ca.iad.github.com","vpn-ca.iad.github.com","C=US, O=DigiCert Inc, CN=DigiCert TLS RSA SHA256 2020 CA1"
+6508580014,2022-04-07,2023-04-07,"*.github.com","*.github.com
+github.com
+www.github.com","C=US, O=DigiCert Inc, CN=DigiCert TLS RSA SHA256 2020 CA1"
+6498159462,2022-04-07,2023-04-07,"*.github.com","*.github.com
+github.com
+www.github.com","C=US, O=DigiCert Inc, CN=DigiCert TLS RSA SHA256 2020 CA1"
+6557518962,2022-04-13,2023-04-13,"*.pkg.github.com","*.pkg.github.com
+pkg.github.com","C=US, O=DigiCert Inc, CN=DigiCert TLS RSA SHA256 2020 CA1"
+6538236078,2022-04-13,2023-04-13,"*.pkg.github.com","*.pkg.github.com
+pkg.github.com","C=US, O=DigiCert Inc, CN=DigiCert TLS RSA SHA256 2020 CA1"
+6543374520,2022-04-14,2023-04-14,"visualstudio.github.com","visualstudio.github.com
+www.visualstudio.github.com","C=US, O=DigiCert Inc, CN=DigiCert TLS RSA SHA256 2020 CA1"
+6580183488,2022-04-20,2023-04-20,"github.com","github.com
+www.github.com","C=US, O=DigiCert Inc, CN=DigiCert TLS Hybrid ECC SHA384 2020 CA1"
+6580231913,2022-04-20,2023-04-20,"github.com","github.com
+www.github.com","C=US, O=DigiCert Inc, CN=DigiCert TLS RSA SHA256 2020 CA1"
+6580124445,2022-04-20,2023-04-20,"github.com","github.com
+www.github.com","C=US, O=DigiCert Inc, CN=DigiCert TLS RSA SHA256 2020 CA1"
+6611196756,2022-04-21,2023-04-21,"*.review-lab.github.com","*.review-lab.github.com
+review-lab.github.com","C=US, O=DigiCert Inc, CN=DigiCert TLS RSA SHA256 2020 CA1"
+6586397300,2022-04-21,2023-04-21,"*.review-lab.github.com","*.review-lab.github.com
+review-lab.github.com","C=US, O=DigiCert Inc, CN=DigiCert TLS RSA SHA256 2020 CA1"
+6836261064,2022-05-31,2022-11-30,"examregistration.github.com","examregistration.github.com","C=US, O=\"DigiCert, Inc.\", CN=GeoTrust Global TLS RSA4096 SHA256 2022 CA1"
+6868555897,2022-05-31,2022-11-30,"examregistration.github.com","examregistration.github.com","C=US, O=\"DigiCert, Inc.\", CN=GeoTrust Global TLS RSA4096 SHA256 2022 CA1"
+7167918718,2022-07-21,2023-07-21,"*.github.com","*.github.com
+github.com","C=US, O=DigiCert Inc, CN=DigiCert TLS RSA SHA256 2020 CA1"
+9035992873,2022-07-21,2023-07-21,"*.github.com","*.github.com
+github.com","C=US, O=DigiCert Inc, CN=DigiCert TLS RSA SHA256 2020 CA1"
+7216594685,2022-07-28,2023-07-28,"api.stars.github.com","api.stars.github.com
+www.api.stars.github.com","C=US, O=DigiCert Inc, CN=DigiCert TLS RSA SHA256 2020 CA1"
+7486854481,2022-09-06,2023-09-06,"import2.github.com","import2.github.com
+importer2.github.com
+porter2.github.com","C=US, O=DigiCert Inc, CN=DigiCert TLS RSA SHA256 2020 CA1"
+7681689500,2022-10-04,2023-10-04,"partnerportal.github.com","partnerportal.github.com
+www.partnerportal.github.com","C=US, O=DigiCert Inc, CN=DigiCert TLS RSA SHA256 2020 CA1"
+7687547527,2022-10-05,2023-10-05,"api.security.github.com","api.security.github.com
+www.api.security.github.com","C=US, O=DigiCert Inc, CN=DigiCert TLS RSA SHA256 2020 CA1"
+7776339654,2022-10-17,2023-04-17,"examregistration.github.com","examregistration.github.com","C=US, O=\"DigiCert, Inc.\", CN=GeoTrust Global TLS RSA4096 SHA256 2022 CA1"
+7798962909,2022-10-21,2023-10-21,"ws.support.github.com","ws.support.github.com
+www.ws.support.github.com","C=US, O=DigiCert Inc, CN=DigiCert TLS RSA SHA256 2020 CA1"
+7837200062,2022-10-26,2023-10-26,"support.enterprise.github.com","support.enterprise.github.com
+www.support.enterprise.github.com","C=US, O=DigiCert Inc, CN=DigiCert TLS RSA SHA256 2020 CA1"
+7998084684,2022-11-17,2023-12-19,"f.cloud.github.com","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign Atlas R3 DV TLS CA 2022 Q4"
+8299960444,2022-12-27,2024-01-02,"*.registry.github.com","*.registry.github.com
+registry.github.com","C=US, O=DigiCert Inc, CN=DigiCert TLS RSA SHA256 2020 CA1"
+8353864864,2023-01-05,2024-01-04,"*.proxima-review-lab.github.com","*.proxima-review-lab.github.com
+proxima-review-lab.github.com","C=US, O=DigiCert Inc, CN=DigiCert TLS RSA SHA256 2020 CA1"
+8383197569,2023-01-10,2024-01-24,"skyline.github.com","skyline.github.com
+www.skyline.github.com","C=US, O=DigiCert Inc, CN=DigiCert TLS RSA SHA256 2020 CA1"
+10975934063,2023-01-10,2024-01-24,"skyline.github.com","skyline.github.com
+www.skyline.github.com","C=US, O=DigiCert Inc, CN=DigiCert TLS RSA SHA256 2020 CA1"
+8915848121,2023-02-14,2024-03-14,"github.com","github.com
+www.github.com","C=US, O=DigiCert Inc, CN=DigiCert TLS Hybrid ECC SHA384 2020 CA1"
+8653832737,2023-02-14,2024-03-14,"github.com","github.com
+www.github.com","C=US, O=DigiCert Inc, CN=DigiCert TLS Hybrid ECC SHA384 2020 CA1"
+8653455906,2023-02-14,2024-03-14,"github.com","github.com
+www.github.com","C=US, O=DigiCert Inc, CN=DigiCert TLS RSA SHA256 2020 CA1"
+8653358486,2023-02-14,2024-03-14,"*.smtp.github.com","*.smtp.github.com
+smtp.github.com","C=US, O=DigiCert Inc, CN=DigiCert TLS RSA SHA256 2020 CA1"
+8653734320,2023-02-14,2024-03-14,"*.smtp.github.com","*.smtp.github.com
+smtp.github.com","C=US, O=DigiCert Inc, CN=DigiCert TLS RSA SHA256 2020 CA1"
+8659566885,2023-02-15,2024-02-15,"*.smtp.github.com","*.smtp.github.com
+smtp.github.com","C=US, O=DigiCert Inc, CN=DigiCert TLS RSA SHA256 2020 CA1"
+8669060484,2023-02-16,2024-03-15,"*.github.com","*.github.com
+github.com","C=US, O=DigiCert Inc, CN=DigiCert TLS Hybrid ECC SHA384 2020 CA1"
+9032239845,2023-02-21,2024-03-21,"*.github.com","*.github.com
+github.com","C=US, O=DigiCert Inc, CN=DigiCert TLS RSA SHA256 2020 CA1"
+8705949308,2023-02-21,2024-03-21,"*.github.com","*.github.com
+github.com","C=US, O=DigiCert Inc, CN=DigiCert TLS RSA SHA256 2020 CA1"
+9033007160,2023-02-21,2024-03-20,"*.github.io","*.github.com
+github.com
+www.github.com","C=US, O=DigiCert Inc, CN=DigiCert TLS RSA SHA256 2020 CA1"
+8705787614,2023-02-21,2024-03-20,"*.github.io","*.github.com
+github.com
+www.github.com","C=US, O=DigiCert Inc, CN=DigiCert TLS RSA SHA256 2020 CA1"
+8785624653,2023-03-02,2024-03-28,"vpn-ca.iad.github.com","vpn-ca.iad.github.com","C=US, O=DigiCert Inc, CN=DigiCert TLS RSA SHA256 2020 CA1"
+12395188746,2023-03-02,2024-03-28,"vpn-ca.iad.github.com","vpn-ca.iad.github.com","C=US, O=DigiCert Inc, CN=DigiCert TLS RSA SHA256 2020 CA1"
+8797087143,2023-03-04,2023-09-04,"examregistration.github.com","examregistration.github.com","C=US, O=\"DigiCert, Inc.\", CN=GeoTrust Global TLS RSA4096 SHA256 2022 CA1"
+8902877578,2023-03-16,2024-04-12,"*.pkg.github.com","*.pkg.github.com
+pkg.github.com","C=US, O=DigiCert Inc, CN=DigiCert Global G2 TLS RSA SHA256 2020 CA1"
+9202567847,2023-04-21,2024-04-23,"github.com","github.com
+www.github.com","C=US, O=DigiCert Inc, CN=DigiCert Global G2 TLS RSA SHA256 2020 CA1"
+9222455990,2023-04-24,2024-04-23,"*.review-lab.github.com","*.review-lab.github.com
+review-lab.github.com","C=US, O=DigiCert Inc, CN=DigiCert Global G2 TLS RSA SHA256 2020 CA1"
+9850676970,2023-07-07,2024-07-09,"*.github.com","*.github.com
+github.com","C=US, O=DigiCert Inc, CN=DigiCert Global G2 TLS RSA SHA256 2020 CA1"
+9956116826,2023-07-07,2024-07-09,"*.github.com","*.github.com
+github.com","C=US, O=DigiCert Inc, CN=DigiCert Global G2 TLS RSA SHA256 2020 CA1"
+9893619635,2023-07-13,2024-07-12,"api.stars.github.com","api.stars.github.com","C=US, O=DigiCert Inc, CN=DigiCert Global G2 TLS RSA SHA256 2020 CA1"
+9946327477,2023-07-20,2024-07-19,"communication.github.com","communication.github.com
+m.communication.github.com
+res.communication.github.com
+t.communication.github.com","C=US, O=DigiCert Inc, CN=DigiCert Global G2 TLS RSA SHA256 2020 CA1"
+9955171271,2023-07-21,2024-07-23,"*.github.com","*.github.com
+github.com","C=US, O=DigiCert Inc, CN=DigiCert Global G2 TLS RSA SHA256 2020 CA1"
+9963552427,2023-07-22,2024-01-22,"examregistration.github.com","examregistration.github.com","C=US, O=\"DigiCert, Inc.\", CN=GeoTrust Global TLS RSA4096 SHA256 2022 CA1"
+9967759907,2023-07-22,2024-01-22,"examregistration.github.com","examregistration.github.com","C=US, O=\"DigiCert, Inc.\", CN=GeoTrust Global TLS RSA4096 SHA256 2022 CA1"
+10149828110,2023-08-15,2024-08-14,"import2.github.com","import2.github.com
+importer2.github.com
+porter2.github.com","C=US, O=DigiCert Inc, CN=DigiCert Global G2 TLS RSA SHA256 2020 CA1"
+10192411596,2023-08-21,2024-09-21,"f.cloud.github.com","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign Atlas R3 DV TLS CA 2023 Q3"
+10192417287,2023-08-21,2024-09-21,"f.cloud.github.com","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign Atlas R3 DV TLS CA 2023 Q3"
+10304469478,2023-09-05,2024-09-04,"emails.github.com","emails.github.com","C=US, O=DigiCert Inc, CN=DigiCert Global G2 TLS RSA SHA256 2020 CA1"
+10308781666,2023-09-05,2024-09-04,"emails.github.com","emails.github.com","C=US, O=DigiCert Inc, CN=DigiCert Global G2 TLS RSA SHA256 2020 CA1"
+10502057520,2023-09-27,2024-09-26,"api.security.github.com","api.security.github.com","C=US, O=DigiCert Inc, CN=DigiCert Global G2 TLS RSA SHA256 2020 CA1"
+10521059600,2023-09-28,2024-09-27,"support.enterprise.github.com","support.enterprise.github.com","C=US, O=DigiCert Inc, CN=DigiCert Global G2 TLS RSA SHA256 2020 CA1"
+10516826617,2023-09-28,2024-09-27,"ws.support.github.com","ws.support.github.com","C=US, O=DigiCert Inc, CN=DigiCert Global G2 TLS RSA SHA256 2020 CA1"
+10975912234,2023-11-02,2024-11-01,"skyline.github.com","skyline.github.com","C=US, O=DigiCert Inc, CN=DigiCert Global G2 TLS RSA SHA256 2020 CA1"
+11107832851,2023-11-15,2024-11-14,"github.com","garage.github.com
+gist.github.com
+github.com
+www.github.com","C=US, O=DigiCert Inc, CN=DigiCert Global G2 TLS RSA SHA256 2020 CA1"
+11366363346,2023-12-09,2024-06-09,"examregistration.github.com","examregistration.github.com","C=US, O=\"DigiCert, Inc.\", CN=GeoTrust Global TLS RSA4096 SHA256 2022 CA1"
+11431185102,2023-12-20,2024-12-19,"*.proxima-review-lab.github.com","*.proxima-review-lab.github.com
+proxima-review-lab.github.com","C=US, O=DigiCert Inc, CN=DigiCert Global G2 TLS RSA SHA256 2020 CA1"
+11431184866,2023-12-20,2024-12-19,"*.registry.github.com","*.registry.github.com
+registry.github.com","C=US, O=DigiCert Inc, CN=DigiCert Global G2 TLS RSA SHA256 2020 CA1"
+11855065397,2024-01-24,2024-07-24,"examregistration-api.github.com","examregistration-api.github.com","C=US, O=\"DigiCert, Inc.\", CN=GeoTrust Global TLS RSA4096 SHA256 2022 CA1"
+11878533147,2024-01-26,2025-01-25,"*.smtp.github.com","*.smtp.github.com
+smtp.github.com","C=GB, ST=Greater Manchester, L=Salford, O=Sectigo Limited, CN=Sectigo RSA Domain Validation Secure Server CA"
+11878533151,2024-01-26,2025-01-25,"*.smtp.github.com","*.smtp.github.com
+smtp.github.com","C=GB, ST=Greater Manchester, L=Salford, O=Sectigo Limited, CN=Sectigo RSA Domain Validation Secure Server CA"
+11918408571,2024-01-30,2025-01-29,"*.smtp.ghe.com","smtp.github.com","C=GB, ST=Greater Manchester, L=Salford, O=Sectigo Limited, CN=Sectigo RSA Domain Validation Secure Server CA"
+11918408326,2024-01-30,2025-01-29,"*.smtp.ghe.com","smtp.github.com","C=GB, ST=Greater Manchester, L=Salford, O=Sectigo Limited, CN=Sectigo RSA Domain Validation Secure Server CA"
+11931112246,2024-01-31,2025-01-30,"*.smtp.ghe.com","smtp.github.com","C=GB, ST=Greater Manchester, L=Salford, O=Sectigo Limited, CN=Sectigo RSA Domain Validation Secure Server CA"
+11931371578,2024-01-31,2025-01-30,"*.smtp.ghe.com","smtp.github.com","C=GB, ST=Greater Manchester, L=Salford, O=Sectigo Limited, CN=Sectigo RSA Domain Validation Secure Server CA"
+11931112238,2024-01-31,2025-01-30,"*.smtp.ghe.com","smtp.github.com","C=GB, ST=Greater Manchester, L=Salford, O=Sectigo Limited, CN=Sectigo RSA Domain Validation Secure Server CA"
+11931371582,2024-01-31,2025-01-30,"*.smtp.ghe.com","smtp.github.com","C=GB, ST=Greater Manchester, L=Salford, O=Sectigo Limited, CN=Sectigo RSA Domain Validation Secure Server CA"
+11952341564,2024-02-02,2024-05-01,"github.com","github.com
+www.github.com","C=GB, ST=Greater Manchester, L=Salford, O=Sectigo Limited, CN=Sectigo RSA Domain Validation Secure Server CA"
+11952341805,2024-02-02,2024-05-01,"github.com","github.com
+www.github.com","C=GB, ST=Greater Manchester, L=Salford, O=Sectigo Limited, CN=Sectigo RSA Domain Validation Secure Server CA"
+11951823413,2024-02-02,2025-02-01,"*.smtp.github.com","*.smtp.github.com
+smtp.github.com","C=GB, ST=Greater Manchester, L=Salford, O=Sectigo Limited, CN=Sectigo RSA Domain Validation Secure Server CA"
+11951823418,2024-02-02,2025-02-01,"*.smtp.github.com","*.smtp.github.com
+smtp.github.com","C=GB, ST=Greater Manchester, L=Salford, O=Sectigo Limited, CN=Sectigo RSA Domain Validation Secure Server CA"
+11953549257,2024-02-02,2025-02-04,"*.smtp.github.com","*.smtp.github.com
+smtp.github.com","C=US, O=DigiCert Inc, CN=DigiCert Global G2 TLS RSA SHA256 2020 CA1"
+11952350059,2024-02-02,2024-05-01,"smtp.github.com","smtp.github.com
+www.smtp.github.com","C=GB, ST=Greater Manchester, L=Salford, O=Sectigo Limited, CN=Sectigo RSA Domain Validation Secure Server CA"
+11947036014,2024-02-02,2024-05-01,"smtp.github.com","smtp.github.com
+www.smtp.github.com","C=GB, ST=Greater Manchester, L=Salford, O=Sectigo Limited, CN=Sectigo RSA Domain Validation Secure Server CA"
+11947035713,2024-02-02,2024-05-01,"smtp.github.com","smtp.github.com
+www.smtp.github.com","C=GB, ST=Greater Manchester, L=Salford, O=Sectigo Limited, CN=Sectigo RSA Domain Validation Secure Server CA"
+11952350761,2024-02-02,2024-05-01,"smtp.github.com","smtp.github.com
+www.smtp.github.com","C=GB, ST=Greater Manchester, L=Salford, O=Sectigo Limited, CN=Sectigo RSA Domain Validation Secure Server CA"
+12219318862,2024-02-28,2025-02-27,"github.com","github.com
+www.github.com","C=GB, ST=Greater Manchester, L=Salford, O=Sectigo Limited, CN=Sectigo ECC Domain Validation Secure Server CA"
+12219318980,2024-02-28,2025-02-27,"github.com","github.com
+www.github.com","C=GB, ST=Greater Manchester, L=Salford, O=Sectigo Limited, CN=Sectigo ECC Domain Validation Secure Server CA"
+12552303974,2024-03-03,2025-03-02,"The OFCA Project","https://github.com/LeviMarvin/OFCA","C=CN, ST=Shanghai, O=TrusAuth Inc, OU=pki.trusauth.com, CN=TrusAuth Assured Code Signing SHA384 RSA4096 CA0"
+12274454627,2024-03-04,2025-03-04,"*.github.com","*.github.com
+github.com","C=GB, ST=Greater Manchester, L=Salford, O=Sectigo Limited, CN=Sectigo ECC Domain Validation Secure Server CA"
+12274454852,2024-03-04,2025-03-04,"*.github.com","*.github.com
+github.com","C=GB, ST=Greater Manchester, L=Salford, O=Sectigo Limited, CN=Sectigo ECC Domain Validation Secure Server CA"
+12292760399,2024-03-06,2025-03-06,"github.com","github.com
+www.github.com","C=GB, ST=Greater Manchester, L=Salford, O=Sectigo Limited, CN=Sectigo ECC Domain Validation Secure Server CA"
+12292760553,2024-03-06,2025-03-06,"github.com","github.com
+www.github.com","C=GB, ST=Greater Manchester, L=Salford, O=Sectigo Limited, CN=Sectigo ECC Domain Validation Secure Server CA"
+12297808485,2024-03-07,2025-03-07,"*.github.com","*.github.com
+github.com","C=GB, ST=Greater Manchester, L=Salford, O=Sectigo Limited, CN=Sectigo ECC Domain Validation Secure Server CA"
+12297808460,2024-03-07,2025-03-07,"*.github.com","*.github.com
+github.com","C=GB, ST=Greater Manchester, L=Salford, O=Sectigo Limited, CN=Sectigo ECC Domain Validation Secure Server CA"
+12297693282,2024-03-07,2025-03-07,"github.com","github.com
+www.github.com","C=GB, ST=Greater Manchester, L=Salford, O=Sectigo Limited, CN=Sectigo ECC Domain Validation Secure Server CA"
+12297693546,2024-03-07,2025-03-07,"github.com","github.com
+www.github.com","C=GB, ST=Greater Manchester, L=Salford, O=Sectigo Limited, CN=Sectigo ECC Domain Validation Secure Server CA"
+12395163206,2024-03-15,2025-03-14,"*.github.io","*.github.com
+github.com
+www.github.com","C=US, O=DigiCert Inc, CN=DigiCert Global G2 TLS RSA SHA256 2020 CA1"
+12397288428,2024-03-15,2025-03-14,"*.github.io","*.github.com
+github.com
+www.github.com","C=US, O=DigiCert Inc, CN=DigiCert Global G2 TLS RSA SHA256 2020 CA1"
+12395170695,2024-03-15,2025-03-15,"vpn-ca.iad.github.com","vpn-ca.iad.github.com","C=GB, ST=Greater Manchester, L=Salford, O=Sectigo Limited, CN=Sectigo RSA Domain Validation Secure Server CA"
+12395170868,2024-03-15,2025-03-15,"vpn-ca.iad.github.com","vpn-ca.iad.github.com","C=GB, ST=Greater Manchester, L=Salford, O=Sectigo Limited, CN=Sectigo RSA Domain Validation Secure Server CA"
+12424742470,2024-03-18,2025-03-18,"vpn-ca.iad.github.com","vpn-ca.iad.github.com","C=GB, ST=Greater Manchester, L=Salford, O=Sectigo Limited, CN=Sectigo RSA Domain Validation Secure Server CA"
+12424742468,2024-03-18,2025-03-18,"vpn-ca.iad.github.com","vpn-ca.iad.github.com","C=GB, ST=Greater Manchester, L=Salford, O=Sectigo Limited, CN=Sectigo RSA Domain Validation Secure Server CA"
+12656072743,2024-04-08,2025-04-08,"*.pkg.github.com","*.pkg.github.com
+pkg.github.com","C=GB, ST=Greater Manchester, L=Salford, O=Sectigo Limited, CN=Sectigo RSA Domain Validation Secure Server CA"
+12656072583,2024-04-08,2025-04-08,"*.pkg.github.com","*.pkg.github.com
+pkg.github.com","C=GB, ST=Greater Manchester, L=Salford, O=Sectigo Limited, CN=Sectigo RSA Domain Validation Secure Server CA"
+12656073045,2024-04-08,2025-04-08,"*.review-lab.github.com","*.review-lab.github.com
+review-lab.github.com","C=GB, ST=Greater Manchester, L=Salford, O=Sectigo Limited, CN=Sectigo RSA Domain Validation Secure Server CA"
+12656072861,2024-04-08,2025-04-08,"*.review-lab.github.com","*.review-lab.github.com
+review-lab.github.com","C=GB, ST=Greater Manchester, L=Salford, O=Sectigo Limited, CN=Sectigo RSA Domain Validation Secure Server CA"
+12668364269,2024-04-09,2025-04-09,"github.com","github.com
+www.github.com","C=GB, ST=Greater Manchester, L=Salford, O=Sectigo Limited, CN=Sectigo RSA Domain Validation Secure Server CA"
+12668364475,2024-04-09,2025-04-09,"github.com","github.com
+www.github.com","C=GB, ST=Greater Manchester, L=Salford, O=Sectigo Limited, CN=Sectigo RSA Domain Validation Secure Server CA"
+12701865519,2024-04-12,2024-10-12,"examregistration-api.github.com","examregistration-api.github.com","C=US, O=\"DigiCert, Inc.\", CN=GeoTrust Global TLS RSA4096 SHA256 2022 CA1"
+12701852963,2024-04-12,2024-10-12,"examregistration.github.com","examregistration.github.com","C=US, O=\"DigiCert, Inc.\", CN=GeoTrust Global TLS RSA4096 SHA256 2022 CA1"
+14349892338,2024-04-12,2024-10-12,"examregistration.github.com","examregistration.github.com","C=US, O=\"DigiCert, Inc.\", CN=GeoTrust Global TLS RSA4096 SHA256 2022 CA1"
+12857174090,2024-04-26,2024-10-26,"examregistration.github.com","examregistration.github.com","C=US, O=\"DigiCert, Inc.\", CN=GeoTrust Global TLS RSA4096 SHA256 2022 CA1"
+17929360350,2024-05-19,2025-05-20,"communication.github.com","communication.github.com
+www.communication.github.com","C=US, O=DigiCert Inc, CN=DigiCert Global G2 TLS RSA SHA256 2020 CA1"
+13103300795,2024-05-19,2025-05-20,"communication.github.com","communication.github.com
+www.communication.github.com","C=US, O=DigiCert Inc, CN=DigiCert Global G2 TLS RSA SHA256 2020 CA1"
+13328337914,2024-06-09,2025-06-11,"*.github.com","*.github.com
+github.com","C=US, O=DigiCert Inc, CN=DigiCert Global G2 TLS RSA SHA256 2020 CA1"
+13578714421,2024-06-09,2025-06-11,"*.github.com","*.github.com
+github.com","C=US, O=DigiCert Inc, CN=DigiCert Global G2 TLS RSA SHA256 2020 CA1"
+13344570117,2024-06-10,2024-12-10,"examregistration-api.github.com","examregistration-api.github.com","C=US, O=\"DigiCert, Inc.\", CN=GeoTrust Global TLS RSA4096 SHA256 2022 CA1"
+18079597290,2024-06-23,2025-07-25,"f.cloud.github.com","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign Atlas R3 DV TLS CA 2024 Q2"
+13492691314,2024-06-23,2025-07-25,"f.cloud.github.com","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign Atlas R3 DV TLS CA 2024 Q2"
+13494420204,2024-06-24,2025-06-24,"*.github.com","*.github.com
+github.com","C=GB, ST=Greater Manchester, L=Salford, O=Sectigo Limited, CN=Sectigo RSA Domain Validation Secure Server CA"
+13494420208,2024-06-24,2025-06-24,"*.github.com","*.github.com
+github.com","C=GB, ST=Greater Manchester, L=Salford, O=Sectigo Limited, CN=Sectigo RSA Domain Validation Secure Server CA"
+13603258100,2024-07-03,2025-07-03,"*.octocaptcha.review-lab.github.com","*.octocaptcha.review-lab.github.com
+octocaptcha.review-lab.github.com","C=GB, ST=Greater Manchester, L=Salford, O=Sectigo Limited, CN=Sectigo RSA Domain Validation Secure Server CA"
+13603258099,2024-07-03,2025-07-03,"*.octocaptcha.review-lab.github.com","*.octocaptcha.review-lab.github.com
+octocaptcha.review-lab.github.com","C=GB, ST=Greater Manchester, L=Salford, O=Sectigo Limited, CN=Sectigo RSA Domain Validation Secure Server CA"
+13791308683,2024-07-18,2025-07-17,"communication.github.com","communication.github.com
+m.communication.github.com
+res.communication.github.com
+t.communication.github.com","C=US, O=DigiCert Inc, CN=DigiCert Global G2 TLS RSA SHA256 2020 CA1"
+19111721892,2024-07-18,2025-07-17,"communication.github.com","communication.github.com
+m.communication.github.com
+res.communication.github.com
+t.communication.github.com","C=US, O=DigiCert Inc, CN=DigiCert Global G2 TLS RSA SHA256 2020 CA1"
+13922510103,2024-07-30,2025-07-29,"*.proxima-review-lab.github.com","*.proxima-review-lab.github.com
+proxima-review-lab.github.com","C=US, O=DigiCert Inc, CN=DigiCert Global G2 TLS RSA SHA256 2020 CA1"
+13922523536,2024-07-30,2025-07-29,"*.smtp.github.com","*.smtp.github.com
+smtp.github.com","C=US, O=DigiCert Inc, CN=DigiCert Global G2 TLS RSA SHA256 2020 CA1"
+13948202629,2024-08-01,2025-08-01,"import2.github.com","import2.github.com
+importer2.github.com
+porter2.github.com","C=GB, ST=Greater Manchester, L=Salford, O=Sectigo Limited, CN=Sectigo RSA Domain Validation Secure Server CA"
+13948203405,2024-08-01,2025-08-01,"import2.github.com","import2.github.com
+importer2.github.com
+porter2.github.com","C=GB, ST=Greater Manchester, L=Salford, O=Sectigo Limited, CN=Sectigo RSA Domain Validation Secure Server CA"
+13997830403,2024-08-05,2025-08-05,"emails.github.com","emails.github.com","C=GB, ST=Greater Manchester, L=Salford, O=Sectigo Limited, CN=Sectigo RSA Domain Validation Secure Server CA"
+13997834031,2024-08-05,2025-08-05,"emails.github.com","emails.github.com","C=GB, ST=Greater Manchester, L=Salford, O=Sectigo Limited, CN=Sectigo RSA Domain Validation Secure Server CA"
+14310776531,2024-08-27,2025-08-27,"api.security.github.com","api.security.github.com","C=GB, ST=Greater Manchester, L=Salford, O=Sectigo Limited, CN=Sectigo RSA Domain Validation Secure Server CA"
+14310776517,2024-08-27,2025-08-27,"api.security.github.com","api.security.github.com","C=GB, ST=Greater Manchester, L=Salford, O=Sectigo Limited, CN=Sectigo RSA Domain Validation Secure Server CA"
+14326399745,2024-08-28,2025-08-28,"support.enterprise.github.com","support.enterprise.github.com","C=GB, ST=Greater Manchester, L=Salford, O=Sectigo Limited, CN=Sectigo RSA Domain Validation Secure Server CA"
+14326399773,2024-08-28,2025-08-28,"support.enterprise.github.com","support.enterprise.github.com","C=GB, ST=Greater Manchester, L=Salford, O=Sectigo Limited, CN=Sectigo RSA Domain Validation Secure Server CA"
+14326398598,2024-08-28,2025-08-28,"ws.support.github.com","ws.support.github.com","C=GB, ST=Greater Manchester, L=Salford, O=Sectigo Limited, CN=Sectigo RSA Domain Validation Secure Server CA"
+14326398492,2024-08-28,2025-08-28,"ws.support.github.com","ws.support.github.com","C=GB, ST=Greater Manchester, L=Salford, O=Sectigo Limited, CN=Sectigo RSA Domain Validation Secure Server CA"
+15099576766,2024-08-29,2025-02-28,"examregistration-api.github.com","examregistration-api.github.com","C=US, O=\"DigiCert, Inc.\", CN=GeoTrust Global TLS RSA4096 SHA256 2022 CA1"
+14346238214,2024-08-29,2025-02-28,"examregistration-api.github.com","examregistration-api.github.com","C=US, O=\"DigiCert, Inc.\", CN=GeoTrust Global TLS RSA4096 SHA256 2022 CA1"
+16239593235,2024-08-29,2025-02-28,"examregistration.github.com","examregistration.github.com","C=US, O=\"DigiCert, Inc.\", CN=GeoTrust Global TLS RSA4096 SHA256 2022 CA1"
+14349880342,2024-08-29,2025-02-28,"examregistration.github.com","examregistration.github.com","C=US, O=\"DigiCert, Inc.\", CN=GeoTrust Global TLS RSA4096 SHA256 2022 CA1"
+14443482625,2024-09-05,2025-03-05,"examregistration-uat-api.github.com","examregistration-uat-api.github.com","C=US, O=\"DigiCert, Inc.\", CN=GeoTrust Global TLS RSA4096 SHA256 2022 CA1"
+14443462328,2024-09-05,2025-03-05,"examregistration-uat.github.com","examregistration-uat.github.com","C=US, O=\"DigiCert, Inc.\", CN=GeoTrust Global TLS RSA4096 SHA256 2022 CA1"
+14518316022,2024-09-12,2025-03-12,"examregistration.github.com","examregistration.github.com","C=US, O=\"DigiCert, Inc.\", CN=GeoTrust Global TLS RSA4096 SHA256 2022 CA1"
+14935288310,2024-10-15,2025-10-15,"github.com","garage.github.com
+gist.github.com
+github.com
+www.github.com","C=GB, ST=Greater Manchester, L=Salford, O=Sectigo Limited, CN=Sectigo RSA Domain Validation Secure Server CA"
+14935288297,2024-10-15,2025-10-15,"github.com","garage.github.com
+gist.github.com
+github.com
+www.github.com","C=GB, ST=Greater Manchester, L=Salford, O=Sectigo Limited, CN=Sectigo RSA Domain Validation Secure Server CA"
+15100172504,2024-10-27,2025-04-27,"examregistration-api.github.com","examregistration-api.github.com","C=US, O=\"DigiCert, Inc.\", CN=GeoTrust Global TLS RSA4096 SHA256 2022 CA1"
+15415170830,2024-11-19,2025-11-19,"*.registry.github.com","*.registry.github.com
+registry.github.com","C=GB, ST=Greater Manchester, L=Salford, O=Sectigo Limited, CN=Sectigo RSA Domain Validation Secure Server CA"
+15415172288,2024-11-19,2025-11-19,"*.registry.github.com","*.registry.github.com
+registry.github.com","C=GB, ST=Greater Manchester, L=Salford, O=Sectigo Limited, CN=Sectigo RSA Domain Validation Secure Server CA"
+17115561516,2025-01-15,2025-07-15,"examregistration-api.github.com","examregistration-api.github.com","C=US, O=\"DigiCert, Inc.\", CN=GeoTrust Global TLS RSA4096 SHA256 2022 CA1"
+16248865723,2025-01-15,2025-07-15,"examregistration-api.github.com","examregistration-api.github.com","C=US, O=\"DigiCert, Inc.\", CN=GeoTrust Global TLS RSA4096 SHA256 2022 CA1"
+16239583649,2025-01-15,2025-07-15,"examregistration.github.com","examregistration.github.com","C=US, O=\"DigiCert, Inc.\", CN=GeoTrust Global TLS RSA4096 SHA256 2022 CA1"
+16250843930,2025-01-15,2025-07-15,"examregistration.github.com","examregistration.github.com","C=US, O=\"DigiCert, Inc.\", CN=GeoTrust Global TLS RSA4096 SHA256 2022 CA1"
+16338309103,2025-01-20,2025-07-20,"examregistration-uat-api.github.com","examregistration-uat-api.github.com","C=US, O=\"DigiCert, Inc.\", CN=GeoTrust Global TLS RSA4096 SHA256 2022 CA1"
+16347750462,2025-01-20,2025-07-20,"examregistration-uat-api.github.com","examregistration-uat-api.github.com","C=US, O=\"DigiCert, Inc.\", CN=GeoTrust Global TLS RSA4096 SHA256 2022 CA1"
+16334646588,2025-01-20,2025-07-20,"examregistration-uat.github.com","examregistration-uat.github.com","C=US, O=\"DigiCert, Inc.\", CN=GeoTrust Global TLS RSA4096 SHA256 2022 CA1"
+16333247511,2025-01-20,2025-07-20,"examregistration-uat.github.com","examregistration-uat.github.com","C=US, O=\"DigiCert, Inc.\", CN=GeoTrust Global TLS RSA4096 SHA256 2022 CA1"
+16410583305,2025-01-27,2025-07-27,"examregistration.github.com","examregistration.github.com","C=US, O=\"DigiCert, Inc.\", CN=GeoTrust Global TLS RSA4096 SHA256 2022 CA1"
+16477936125,2025-01-31,2025-07-31,"examadmin.github.com","examadmin.github.com","C=US, O=\"DigiCert, Inc.\", CN=GeoTrust Global TLS RSA4096 SHA256 2022 CA1"
+16473640414,2025-01-31,2025-07-31,"examadmin.github.com","examadmin.github.com","C=US, O=\"DigiCert, Inc.\", CN=GeoTrust Global TLS RSA4096 SHA256 2022 CA1"
+16473831832,2025-01-31,2025-07-31,"examadmin-uat.github.com","examadmin-uat.github.com","C=US, O=\"DigiCert, Inc.\", CN=GeoTrust Global TLS RSA4096 SHA256 2022 CA1"
+16477935447,2025-01-31,2025-07-31,"examadmin-uat.github.com","examadmin-uat.github.com","C=US, O=\"DigiCert, Inc.\", CN=GeoTrust Global TLS RSA4096 SHA256 2022 CA1"
+16473677239,2025-01-31,2025-07-31,"examregistration.github.com","examregistration.github.com","C=US, O=\"DigiCert, Inc.\", CN=GeoTrust Global TLS RSA4096 SHA256 2022 CA1"
+18990340961,2025-01-31,2025-07-31,"examregistration.github.com","examregistration.github.com","C=US, O=\"DigiCert, Inc.\", CN=GeoTrust Global TLS RSA4096 SHA256 2022 CA1"
+16473850813,2025-01-31,2025-07-31,"examregistration-uat.github.com","examregistration-uat.github.com","C=US, O=\"DigiCert, Inc.\", CN=GeoTrust Global TLS RSA4096 SHA256 2022 CA1"
+16477937596,2025-01-31,2025-07-31,"examregistration-uat.github.com","examregistration-uat.github.com","C=US, O=\"DigiCert, Inc.\", CN=GeoTrust Global TLS RSA4096 SHA256 2022 CA1"
+16526192175,2025-02-05,2026-02-05,"*.github.com","*.github.com
+github.com","C=GB, ST=Greater Manchester, L=Salford, O=Sectigo Limited, CN=Sectigo ECC Domain Validation Secure Server CA"
+16526192795,2025-02-05,2026-02-05,"*.github.com","*.github.com
+github.com","C=GB, ST=Greater Manchester, L=Salford, O=Sectigo Limited, CN=Sectigo ECC Domain Validation Secure Server CA"
+16526156552,2025-02-05,2026-02-05,"github.com","github.com
+www.github.com","C=GB, ST=Greater Manchester, L=Salford, O=Sectigo Limited, CN=Sectigo ECC Domain Validation Secure Server CA"
+16526155701,2025-02-05,2026-02-05,"github.com","github.com
+www.github.com","C=GB, ST=Greater Manchester, L=Salford, O=Sectigo Limited, CN=Sectigo ECC Domain Validation Secure Server CA"
+16755377733,2025-02-17,2026-02-17,"vpn-ca.iad.github.com","vpn-ca.iad.github.com","C=GB, ST=Greater Manchester, L=Salford, O=Sectigo Limited, CN=Sectigo RSA Domain Validation Secure Server CA"
+16755379752,2025-02-17,2026-02-17,"vpn-ca.iad.github.com","vpn-ca.iad.github.com","C=GB, ST=Greater Manchester, L=Salford, O=Sectigo Limited, CN=Sectigo RSA Domain Validation Secure Server CA"
+16972710977,2025-02-27,2025-05-27,"github.com","github.com
+www.github.com","C=GB, ST=Greater Manchester, L=Salford, O=Sectigo Limited, CN=Sectigo RSA Domain Validation Secure Server CA"
+16972711380,2025-02-27,2025-05-27,"github.com","github.com
+www.github.com","C=GB, ST=Greater Manchester, L=Salford, O=Sectigo Limited, CN=Sectigo RSA Domain Validation Secure Server CA"
+16958579436,2025-03-07,2026-03-07,"*.github.io","*.github.com
+github.com
+www.github.com","C=GB, ST=Greater Manchester, L=Salford, O=Sectigo Limited, CN=Sectigo RSA Domain Validation Secure Server CA"
+16958579477,2025-03-07,2026-03-07,"*.github.io","*.github.com
+github.com
+www.github.com","C=GB, ST=Greater Manchester, L=Salford, O=Sectigo Limited, CN=Sectigo RSA Domain Validation Secure Server CA"
+16963371451,2025-03-10,2026-03-10,"github.com","github.com
+www.github.com","C=GB, ST=Greater Manchester, L=Salford, O=Sectigo Limited, CN=Sectigo RSA Domain Validation Secure Server CA"
+16963371680,2025-03-10,2026-03-10,"github.com","github.com
+www.github.com","C=GB, ST=Greater Manchester, L=Salford, O=Sectigo Limited, CN=Sectigo RSA Domain Validation Secure Server CA"
+16966917346,2025-03-10,2026-03-10,"mailing.github.com","mailing.github.com","C=GB, ST=Greater Manchester, L=Salford, O=Sectigo Limited, CN=Sectigo RSA Domain Validation Secure Server CA"
+16966916824,2025-03-10,2026-03-10,"mailing.github.com","mailing.github.com","C=GB, ST=Greater Manchester, L=Salford, O=Sectigo Limited, CN=Sectigo RSA Domain Validation Secure Server CA"
+16963370614,2025-03-10,2026-03-10,"*.pkg.github.com","*.pkg.github.com
+pkg.github.com","C=GB, ST=Greater Manchester, L=Salford, O=Sectigo Limited, CN=Sectigo RSA Domain Validation Secure Server CA"
+16963371062,2025-03-10,2026-03-10,"*.pkg.github.com","*.pkg.github.com
+pkg.github.com","C=GB, ST=Greater Manchester, L=Salford, O=Sectigo Limited, CN=Sectigo RSA Domain Validation Secure Server CA"
+16963370776,2025-03-10,2026-03-10,"*.review-lab.github.com","*.review-lab.github.com
+review-lab.github.com","C=GB, ST=Greater Manchester, L=Salford, O=Sectigo Limited, CN=Sectigo RSA Domain Validation Secure Server CA"
+16963371668,2025-03-10,2026-03-10,"*.review-lab.github.com","*.review-lab.github.com
+review-lab.github.com","C=GB, ST=Greater Manchester, L=Salford, O=Sectigo Limited, CN=Sectigo RSA Domain Validation Secure Server CA"
+17115541925,2025-03-14,2025-09-14,"examregistration-api.github.com","examregistration-api.github.com","C=US, O=\"DigiCert, Inc.\", CN=GeoTrust Global TLS RSA4096 SHA256 2022 CA1"
+18079595470,2025-04-26,2026-05-28,"f.cloud.github.com","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign Atlas R3 DV TLS CA 2025 Q2"
+18079579189,2025-04-26,2026-05-28,"f.cloud.github.com","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign Atlas R3 DV TLS CA 2025 Q2"
+18401809665,2025-05-14,2026-05-14,"*.github.com","*.github.com
+github.com","C=GB, ST=Greater Manchester, L=Salford, O=Sectigo Limited, CN=Sectigo RSA Domain Validation Secure Server CA"
+18401809519,2025-05-14,2026-05-14,"*.github.com","*.github.com
+github.com","C=GB, ST=Greater Manchester, L=Salford, O=Sectigo Limited, CN=Sectigo RSA Domain Validation Secure Server CA"
+20035351295,2025-06-01,2025-12-01,"examregistration-api.github.com","examregistration-api.github.com","C=US, O=\"DigiCert, Inc.\", CN=GeoTrust Global TLS RSA4096 SHA256 2022 CA1"
+18755121742,2025-06-01,2025-12-01,"examregistration-api.github.com","examregistration-api.github.com","C=US, O=\"DigiCert, Inc.\", CN=GeoTrust Global TLS RSA4096 SHA256 2022 CA1"
+18788962860,2025-06-03,2026-06-03,"*.octocaptcha.review-lab.github.com","*.octocaptcha.review-lab.github.com
+octocaptcha.review-lab.github.com","C=GB, O=Sectigo Limited, CN=Sectigo Public Server Authentication CA DV R36"
+18788962701,2025-06-03,2026-06-03,"*.octocaptcha.review-lab.github.com","*.octocaptcha.review-lab.github.com
+octocaptcha.review-lab.github.com","C=GB, O=Sectigo Limited, CN=Sectigo Public Server Authentication CA DV R36"
+18794004728,2025-06-04,2026-06-04,"*.github.com","*.github.com
+github.com","C=GB, O=Sectigo Limited, CN=Sectigo Public Server Authentication CA DV R36"
+18794005075,2025-06-04,2026-06-04,"*.github.com","*.github.com
+github.com","C=GB, O=Sectigo Limited, CN=Sectigo Public Server Authentication CA DV R36"
+18854238036,2025-06-06,2025-12-06,"examregistration-uat-api.github.com","examregistration-uat-api.github.com","C=US, O=\"DigiCert, Inc.\", CN=GeoTrust Global TLS RSA4096 SHA256 2022 CA1"
+18905827595,2025-06-06,2025-12-06,"examregistration-uat-api.github.com","examregistration-uat-api.github.com","C=US, O=\"DigiCert, Inc.\", CN=GeoTrust Global TLS RSA4096 SHA256 2022 CA1"
+18991211859,2025-06-13,2025-12-13,"examregistration.github.com","examregistration.github.com","C=US, O=\"DigiCert, Inc.\", CN=GeoTrust Global TLS RSA4096 SHA256 2022 CA1"
+19251889903,2025-06-17,2025-12-17,"examadmin.github.com","examadmin.github.com","C=US, O=\"DigiCert, Inc.\", CN=GeoTrust Global TLS RSA4096 SHA256 2022 CA1"
+19080372116,2025-06-17,2025-12-17,"examadmin.github.com","examadmin.github.com","C=US, O=\"DigiCert, Inc.\", CN=GeoTrust Global TLS RSA4096 SHA256 2022 CA1"
+19074853049,2025-06-17,2025-12-17,"examadmin-uat.github.com","examadmin-uat.github.com","C=US, O=\"DigiCert, Inc.\", CN=GeoTrust Global TLS RSA4096 SHA256 2022 CA1"
+19241845161,2025-06-17,2025-12-17,"examadmin-uat.github.com","examadmin-uat.github.com","C=US, O=\"DigiCert, Inc.\", CN=GeoTrust Global TLS RSA4096 SHA256 2022 CA1"
+19078523096,2025-06-17,2025-12-17,"examregistration.github.com","examregistration.github.com","C=US, O=\"DigiCert, Inc.\", CN=GeoTrust Global TLS RSA4096 SHA256 2022 CA1"
+19248607851,2025-06-17,2025-12-17,"examregistration.github.com","examregistration.github.com","C=US, O=\"DigiCert, Inc.\", CN=GeoTrust Global TLS RSA4096 SHA256 2022 CA1"
+19071211981,2025-06-17,2025-12-17,"examregistration-uat.github.com","examregistration-uat.github.com","C=US, O=\"DigiCert, Inc.\", CN=GeoTrust Global TLS RSA4096 SHA256 2022 CA1"
+19236076151,2025-06-17,2025-12-17,"examregistration-uat.github.com","examregistration-uat.github.com","C=US, O=\"DigiCert, Inc.\", CN=GeoTrust Global TLS RSA4096 SHA256 2022 CA1"
+19098105750,2025-06-18,2026-06-17,"communication.github.com","communication.github.com
+www.communication.github.com","C=US, O=DigiCert Inc, CN=DigiCert Global G2 TLS RSA SHA256 2020 CA1"
+26735472338,2025-06-19,2026-06-18,"communication.github.com","communication.github.com
+m.communication.github.com
+res.communication.github.com
+t.communication.github.com","C=US, O=DigiCert Inc, CN=DigiCert Global G2 TLS RSA SHA256 2020 CA1"
+19111705430,2025-06-19,2026-06-18,"communication.github.com","communication.github.com
+m.communication.github.com
+res.communication.github.com
+t.communication.github.com","C=US, O=DigiCert Inc, CN=DigiCert Global G2 TLS RSA SHA256 2020 CA1"
+19319365331,2025-06-29,2026-06-29,"*.smtp.github.com","*.smtp.github.com
+smtp.github.com","C=GB, O=Sectigo Limited, CN=Sectigo Public Server Authentication CA DV R36"
+19319365529,2025-06-29,2026-06-29,"*.smtp.github.com","*.smtp.github.com
+smtp.github.com","C=GB, O=Sectigo Limited, CN=Sectigo Public Server Authentication CA DV R36"
+19383785100,2025-07-02,2026-07-02,"import2.github.com","import2.github.com
+importer2.github.com
+porter2.github.com","C=GB, O=Sectigo Limited, CN=Sectigo Public Server Authentication CA DV R36"
+19383785748,2025-07-02,2026-07-02,"import2.github.com","import2.github.com
+importer2.github.com
+porter2.github.com","C=GB, O=Sectigo Limited, CN=Sectigo Public Server Authentication CA DV R36"
+19477424535,2025-07-06,2026-07-06,"emails.github.com","emails.github.com","C=GB, O=Sectigo Limited, CN=Sectigo Public Server Authentication CA DV R36"
+19477424705,2025-07-06,2026-07-06,"emails.github.com","emails.github.com","C=GB, O=Sectigo Limited, CN=Sectigo Public Server Authentication CA DV R36"
+20037182940,2025-07-31,2026-07-30,"api.security.github.com","api.security.github.com","C=US, O=DigiCert Inc, CN=DigiCert Global G2 TLS RSA SHA256 2020 CA1"
+20877560688,2025-07-31,2026-01-31,"examadmin.github.com","examadmin.github.com","C=US, O=\"DigiCert, Inc.\", CN=GeoTrust Global TLS RSA4096 SHA256 2022 CA1"
+20035964173,2025-07-31,2026-01-31,"examadmin.github.com","examadmin.github.com","C=US, O=\"DigiCert, Inc.\", CN=GeoTrust Global TLS RSA4096 SHA256 2022 CA1"
+20035981786,2025-07-31,2026-01-31,"examadmin-uat.github.com","examadmin-uat.github.com","C=US, O=\"DigiCert, Inc.\", CN=GeoTrust Global TLS RSA4096 SHA256 2022 CA1"
+20811557516,2025-07-31,2026-01-31,"examadmin-uat.github.com","examadmin-uat.github.com","C=US, O=\"DigiCert, Inc.\", CN=GeoTrust Global TLS RSA4096 SHA256 2022 CA1"
+20035330462,2025-07-31,2026-01-31,"examregistration-api.github.com","examregistration-api.github.com","C=US, O=\"DigiCert, Inc.\", CN=GeoTrust Global TLS RSA4096 SHA256 2022 CA1"
+20035945537,2025-07-31,2026-01-31,"examregistration-api.github.com","examregistration-api.github.com","C=US, O=\"DigiCert, Inc.\", CN=GeoTrust Global TLS RSA4096 SHA256 2022 CA1"
+20035855058,2025-07-31,2026-01-31,"examregistration-api.github.com","examregistration-api.github.com","C=US, O=\"DigiCert, Inc.\", CN=GeoTrust Global TLS RSA4096 SHA256 2022 CA1"
+20035925414,2025-07-31,2026-01-31,"examregistration.github.com","examregistration.github.com","C=US, O=\"DigiCert, Inc.\", CN=GeoTrust Global TLS RSA4096 SHA256 2022 CA1"
+20035982049,2025-07-31,2026-01-31,"examregistration.github.com","examregistration.github.com","C=US, O=\"DigiCert, Inc.\", CN=GeoTrust Global TLS RSA4096 SHA256 2022 CA1"
+20035906005,2025-07-31,2026-01-31,"examregistration-uat-api.github.com","examregistration-uat-api.github.com","C=US, O=\"DigiCert, Inc.\", CN=GeoTrust Global TLS RSA4096 SHA256 2022 CA1"
+20036675896,2025-07-31,2026-01-31,"examregistration-uat-api.github.com","examregistration-uat-api.github.com","C=US, O=\"DigiCert, Inc.\", CN=GeoTrust Global TLS RSA4096 SHA256 2022 CA1"
+20035982324,2025-07-31,2026-01-31,"examregistration-uat.github.com","examregistration-uat.github.com","C=US, O=\"DigiCert, Inc.\", CN=GeoTrust Global TLS RSA4096 SHA256 2022 CA1"
+20037209741,2025-07-31,2026-07-30,"support.enterprise.github.com","support.enterprise.github.com","C=US, O=DigiCert Inc, CN=DigiCert Global G2 TLS RSA SHA256 2020 CA1"
+20037195638,2025-07-31,2026-07-30,"ws.support.github.com","ws.support.github.com","C=US, O=DigiCert Inc, CN=DigiCert Global G2 TLS RSA SHA256 2020 CA1"
+20504385582,2025-08-22,2026-08-21,"api.mcp.github.com","api.mcp.github.com","C=US, O=DigiCert Inc, CN=DigiCert Global G2 TLS RSA SHA256 2020 CA1"
+20761205075,2025-09-03,2026-09-03,"*.examadmin-uat.github.com","*.examadmin-uat.github.com
+examadmin-uat.github.com","C=GB, O=Sectigo Limited, CN=Sectigo Public Server Authentication CA DV R36"
+20761205369,2025-09-03,2026-09-03,"*.examadmin-uat.github.com","*.examadmin-uat.github.com
+examadmin-uat.github.com","C=GB, O=Sectigo Limited, CN=Sectigo Public Server Authentication CA DV R36"
+20811542653,2025-09-05,2026-09-05,"*.examadmin-uat.github.com","*.examadmin-uat.github.com
+examadmin-uat.github.com","C=GB, O=Sectigo Limited, CN=Sectigo Public Server Authentication CA DV R36"
+20811542522,2025-09-05,2026-09-05,"*.examadmin-uat.github.com","*.examadmin-uat.github.com
+examadmin-uat.github.com","C=GB, O=Sectigo Limited, CN=Sectigo Public Server Authentication CA DV R36"
+20877543411,2025-09-08,2026-09-08,"*.examadmin.github.com","*.examadmin.github.com
+examadmin.github.com","C=GB, O=Sectigo Limited, CN=Sectigo Public Server Authentication CA DV R36"
+20877543254,2025-09-08,2026-09-08,"*.examadmin.github.com","*.examadmin.github.com
+examadmin.github.com","C=GB, O=Sectigo Limited, CN=Sectigo Public Server Authentication CA DV R36"
+20877563396,2025-09-08,2026-09-08,"*.examregistration-api.github.com","*.examregistration-api.github.com
+examregistration-api.github.com","C=GB, O=Sectigo Limited, CN=Sectigo Public Server Authentication CA DV R36"
+20877564555,2025-09-08,2026-09-08,"*.examregistration-api.github.com","*.examregistration-api.github.com
+examregistration-api.github.com","C=GB, O=Sectigo Limited, CN=Sectigo Public Server Authentication CA DV R36"
+20881120850,2025-09-08,2026-03-08,"examregistration.github.com","examregistration.github.com","C=US, O=\"DigiCert, Inc.\", CN=GeoTrust Global TLS RSA4096 SHA256 2022 CA1"
+20880181916,2025-09-08,2026-03-08,"examregistration.github.com","examregistration.github.com","C=US, O=\"DigiCert, Inc.\", CN=GeoTrust Global TLS RSA4096 SHA256 2022 CA1"
+20877570646,2025-09-08,2026-09-08,"*.examregistration-uat-api.github.com","*.examregistration-uat-api.github.com
+examregistration-uat-api.github.com","C=GB, O=Sectigo Limited, CN=Sectigo Public Server Authentication CA DV R36"
+20877571952,2025-09-08,2026-09-08,"*.examregistration-uat-api.github.com","*.examregistration-uat-api.github.com
+examregistration-uat-api.github.com","C=GB, O=Sectigo Limited, CN=Sectigo Public Server Authentication CA DV R36"
+21022779502,2025-09-15,2026-09-15,"github.com","garage.github.com
+gist.github.com
+github.com
+www.github.com","C=GB, O=Sectigo Limited, CN=Sectigo Public Server Authentication CA DV R36"
+21022779551,2025-09-15,2026-09-15,"github.com","garage.github.com
+gist.github.com
+github.com
+www.github.com","C=GB, O=Sectigo Limited, CN=Sectigo Public Server Authentication CA DV R36"
+21838683042,2025-10-20,2026-01-17,"*.registry.github.com","*.registry.github.com
+registry.github.com","C=GB, O=Sectigo Limited, CN=Sectigo Public Server Authentication CA DV R36"
+21838683245,2025-10-20,2026-01-17,"*.registry.github.com","*.registry.github.com
+registry.github.com","C=GB, O=Sectigo Limited, CN=Sectigo Public Server Authentication CA DV R36"
+23071390749,2025-12-12,2026-03-12,"mona-arcade.github.com","mona-arcade.github.com","C=US, O=Let's Encrypt, CN=R12"
+23071420807,2025-12-12,2026-03-12,"mona-arcade.github.com","mona-arcade.github.com","C=US, O=Let's Encrypt, CN=R12"
+23156985472,2025-12-16,2026-03-16,"ducky.github.com","ducky.github.com","C=US, O=Let's Encrypt, CN=R12"
+23157011716,2025-12-16,2026-03-16,"ducky.github.com","ducky.github.com","C=US, O=Let's Encrypt, CN=R12"
+23188289448,2025-12-18,2026-03-17,"*.registry.github.com","*.registry.github.com
+registry.github.com","C=GB, O=Sectigo Limited, CN=Sectigo Public Server Authentication CA DV R36"
+23188288925,2025-12-18,2026-03-17,"*.registry.github.com","*.registry.github.com
+registry.github.com","C=GB, O=Sectigo Limited, CN=Sectigo Public Server Authentication CA DV R36"
+23576064361,2026-01-06,2026-04-05,"*.github.com","*.github.com
+github.com","C=GB, O=Sectigo Limited, CN=Sectigo Public Server Authentication CA DV E36"
+23576063129,2026-01-06,2026-04-05,"*.github.com","*.github.com
+github.com","C=GB, O=Sectigo Limited, CN=Sectigo Public Server Authentication CA DV E36"
+23576081263,2026-01-06,2026-04-05,"github.com","github.com
+www.github.com","C=GB, O=Sectigo Limited, CN=Sectigo Public Server Authentication CA DV E36"
+23576080686,2026-01-06,2026-04-05,"github.com","github.com
+www.github.com","C=GB, O=Sectigo Limited, CN=Sectigo Public Server Authentication CA DV E36"
+23609868742,2026-01-07,2026-04-07,"bug-bash.github.com","bug-bash.github.com","C=US, O=Let's Encrypt, CN=R12"
+23609870029,2026-01-07,2026-04-07,"bug-bash.github.com","bug-bash.github.com","C=US, O=Let's Encrypt, CN=R12"
+23634916150,2026-01-08,2026-04-08,"asset-generator.github.com","asset-generator.github.com","C=US, O=Let's Encrypt, CN=R13"
+23634922847,2026-01-08,2026-04-08,"asset-generator.github.com","asset-generator.github.com","C=US, O=Let's Encrypt, CN=R13"
+23830417725,2026-01-18,2026-04-17,"vpn-ca.iad.github.com","vpn-ca.iad.github.com","C=GB, O=Sectigo Limited, CN=Sectigo Public Server Authentication CA DV R36"
+23830417252,2026-01-18,2026-04-17,"vpn-ca.iad.github.com","vpn-ca.iad.github.com","C=GB, O=Sectigo Limited, CN=Sectigo Public Server Authentication CA DV R36"
+23875829553,2026-01-20,2026-04-20,"model-launchkit.github.com","model-launchkit.github.com","C=US, O=Let's Encrypt, CN=R13"
+23875048149,2026-01-20,2026-04-20,"model-launchkit.github.com","model-launchkit.github.com","C=US, O=Let's Encrypt, CN=R13"
+24231564427,2026-02-06,2026-05-07,"*.github.io","*.github.com
+github.com","C=US, O=Let's Encrypt, CN=R12"
+24231536464,2026-02-06,2026-05-07,"*.github.io","*.github.com
+github.com","C=US, O=Let's Encrypt, CN=R12"
+24241324882,2026-02-07,2026-05-08,"livesend.github.com","livesend.github.com","C=US, O=Let's Encrypt, CN=R13"
+24241327282,2026-02-07,2026-05-08,"livesend.github.com","livesend.github.com","C=US, O=Let's Encrypt, CN=R13"
+24253179985,2026-02-08,2026-05-08,"github.com","github.com
+www.github.com","C=GB, O=Sectigo Limited, CN=Sectigo Public Server Authentication CA DV R36"
+24253174095,2026-02-08,2026-05-08,"github.com","github.com
+www.github.com","C=GB, O=Sectigo Limited, CN=Sectigo Public Server Authentication CA DV R36"
+24253101153,2026-02-08,2026-05-08,"mailing.github.com","mailing.github.com","C=GB, O=Sectigo Limited, CN=Sectigo Public Server Authentication CA DV R36"
+24253084280,2026-02-08,2026-05-08,"mailing.github.com","mailing.github.com","C=GB, O=Sectigo Limited, CN=Sectigo Public Server Authentication CA DV R36"
+24253181302,2026-02-08,2026-05-08,"*.pkg.github.com","*.pkg.github.com
+pkg.github.com","C=GB, O=Sectigo Limited, CN=Sectigo Public Server Authentication CA DV R36"
+24253189437,2026-02-08,2026-05-08,"*.pkg.github.com","*.pkg.github.com
+pkg.github.com","C=GB, O=Sectigo Limited, CN=Sectigo Public Server Authentication CA DV R36"
+24253115951,2026-02-08,2026-05-08,"*.review-lab.github.com","*.review-lab.github.com
+review-lab.github.com","C=GB, O=Sectigo Limited, CN=Sectigo Public Server Authentication CA DV R36"
+24252936716,2026-02-08,2026-05-08,"*.review-lab.github.com","*.review-lab.github.com
+review-lab.github.com","C=GB, O=Sectigo Limited, CN=Sectigo Public Server Authentication CA DV R36"
+24410679412,2026-02-14,2026-05-15,"ducky.github.com","ducky.github.com","C=US, O=Let's Encrypt, CN=R13"
+24410692162,2026-02-14,2026-05-15,"ducky.github.com","ducky.github.com","C=US, O=Let's Encrypt, CN=R13"
+24435289502,2026-02-16,2026-05-16,"*.registry.github.com","*.registry.github.com
+registry.github.com","C=GB, O=Sectigo Limited, CN=Sectigo Public Server Authentication CA DV R36"
+24435283489,2026-02-16,2026-05-16,"*.registry.github.com","*.registry.github.com
+registry.github.com","C=GB, O=Sectigo Limited, CN=Sectigo Public Server Authentication CA DV R36"
+24683165734,2026-02-27,2027-03-31,"f.cloud.github.com","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign Atlas R3 DV TLS CA 2026 Q1"
+24683180094,2026-02-27,2027-03-31,"f.cloud.github.com","f.cloud.github.com","C=BE, O=GlobalSign nv-sa, CN=GlobalSign Atlas R3 DV TLS CA 2026 Q1"
+24723262924,2026-03-01,2026-05-30,"gameoff.github.com","gameoff.github.com","C=US, O=Let's Encrypt, CN=R12"
+24723285207,2026-03-01,2026-05-30,"gameoff.github.com","gameoff.github.com","C=US, O=Let's Encrypt, CN=R12"
+24809160511,2026-03-06,2026-06-03,"*.github.com","*.github.com
+github.com","C=GB, O=Sectigo Limited, CN=Sectigo Public Server Authentication CA DV E36"
+24809159167,2026-03-06,2026-06-03,"*.github.com","*.github.com
+github.com","C=GB, O=Sectigo Limited, CN=Sectigo Public Server Authentication CA DV E36"
+24809178038,2026-03-06,2026-06-03,"github.com","github.com
+www.github.com","C=GB, O=Sectigo Limited, CN=Sectigo Public Server Authentication CA DV E36"
+24809177625,2026-03-06,2026-06-03,"github.com","github.com
+www.github.com","C=GB, O=Sectigo Limited, CN=Sectigo Public Server Authentication CA DV E36"
+24858267870,2026-03-08,2026-06-06,"bug-bash.github.com","bug-bash.github.com","C=US, O=Let's Encrypt, CN=R13"
+24858269410,2026-03-08,2026-06-06,"bug-bash.github.com","bug-bash.github.com","C=US, O=Let's Encrypt, CN=R13"
+24864450731,2026-03-08,2026-06-06,"awesome-copilot.github.com","awesome-copilot.github.com","C=US, O=Let's Encrypt, CN=R13"
+24864450222,2026-03-08,2026-06-06,"awesome-copilot.github.com","awesome-copilot.github.com","C=US, O=Let's Encrypt, CN=R13"
+24892716274,2026-03-10,2026-06-08,"asset-generator.github.com","asset-generator.github.com","C=US, O=Let's Encrypt, CN=R12"
+24892701437,2026-03-10,2026-06-08,"asset-generator.github.com","asset-generator.github.com","C=US, O=Let's Encrypt, CN=R12"
+25130524165,2026-03-21,2026-06-19,"model-launchkit.github.com","model-launchkit.github.com","C=US, O=Let's Encrypt, CN=R12"
+25130540008,2026-03-21,2026-06-19,"model-launchkit.github.com","model-launchkit.github.com","C=US, O=Let's Encrypt, CN=R12"
+25454150150,2026-03-31,2026-06-29,"vpn-ca.iad.github.com","vpn-ca.iad.github.com","C=US, O=Let's Encrypt, CN=R13"
+25322240693,2026-03-31,2026-06-29,"vpn-ca.iad.github.com","vpn-ca.iad.github.com","C=US, O=Let's Encrypt, CN=R13"
+25391803426,2026-04-06,2026-07-05,"*.proxima-review-lab.github.com","*.proxima-review-lab.github.com
+proxima-review-lab.github.com","C=US, O=Let's Encrypt, CN=R12"
+25426857111,2026-04-06,2026-07-05,"*.proxima-review-lab.github.com","*.proxima-review-lab.github.com
+proxima-review-lab.github.com","C=US, O=Let's Encrypt, CN=R12"
+25393069353,2026-04-06,2026-07-05,"*.github.io","*.github.com
+github.com","C=US, O=Let's Encrypt, CN=R12"
+25384930831,2026-04-06,2026-07-05,"*.github.io","*.github.com
+github.com","C=US, O=Let's Encrypt, CN=R12"
+25694947365,2026-04-08,2026-07-06,"github.com","github.com
+www.github.com","C=GB, O=Sectigo Limited, CN=Sectigo Public Server Authentication CA DV R36"
+25694948611,2026-04-08,2026-07-06,"github.com","github.com
+www.github.com","C=GB, O=Sectigo Limited, CN=Sectigo Public Server Authentication CA DV R36"
+25694782620,2026-04-08,2026-07-06,"mailing.github.com","mailing.github.com","C=GB, O=Sectigo Limited, CN=Sectigo Public Server Authentication CA DV R36"
+25694781741,2026-04-08,2026-07-06,"mailing.github.com","mailing.github.com","C=GB, O=Sectigo Limited, CN=Sectigo Public Server Authentication CA DV R36"
+25694771010,2026-04-08,2026-07-06,"*.pkg.github.com","*.pkg.github.com
+pkg.github.com","C=GB, O=Sectigo Limited, CN=Sectigo Public Server Authentication CA DV R36"
+25489786358,2026-04-08,2026-07-06,"*.pkg.github.com","*.pkg.github.com
+pkg.github.com","C=GB, O=Sectigo Limited, CN=Sectigo Public Server Authentication CA DV R36"
+25694610876,2026-04-08,2026-07-06,"*.review-lab.github.com","*.review-lab.github.com
+review-lab.github.com","C=GB, O=Sectigo Limited, CN=Sectigo Public Server Authentication CA DV R36"
+25458007852,2026-04-08,2026-07-06,"*.review-lab.github.com","*.review-lab.github.com
+review-lab.github.com","C=GB, O=Sectigo Limited, CN=Sectigo Public Server Authentication CA DV R36"
+25527678049,2026-04-12,2026-07-11,"livesend.github.com","livesend.github.com","C=US, O=Let's Encrypt, CN=R13"
+25492681042,2026-04-12,2026-07-11,"livesend.github.com","livesend.github.com","C=US, O=Let's Encrypt, CN=R13"
+25868190730,2026-04-14,2026-07-12,"*.github.com","*.github.com
+github.com","C=GB, O=Sectigo Limited, CN=Sectigo Public Server Authentication CA DV R36"
+25499440764,2026-04-14,2026-07-12,"*.github.com","*.github.com
+github.com","C=GB, O=Sectigo Limited, CN=Sectigo Public Server Authentication CA DV R36"
+25731543348,2026-04-16,2026-07-14,"*.registry.github.com","*.registry.github.com
+registry.github.com","C=GB, O=Sectigo Limited, CN=Sectigo Public Server Authentication CA DV R36"
+25629002241,2026-04-16,2026-07-14,"*.registry.github.com","*.registry.github.com
+registry.github.com","C=GB, O=Sectigo Limited, CN=Sectigo Public Server Authentication CA DV R36"
+25539591385,2026-04-16,2026-07-15,"ducky.github.com","ducky.github.com","C=US, O=Let's Encrypt, CN=R13"
+25649444459,2026-04-16,2026-07-15,"ducky.github.com","ducky.github.com","C=US, O=Let's Encrypt, CN=R13"
+25955783375,2026-04-30,2026-07-29,"gameoff.github.com","gameoff.github.com","C=US, O=Let's Encrypt, CN=R12"
+25955648461,2026-04-30,2026-07-29,"gameoff.github.com","gameoff.github.com","C=US, O=Let's Encrypt, CN=R12"
+25985893205,2026-05-01,2026-07-30,"copilot-billing-preview.github.com","copilot-billing-preview.github.com","C=US, O=Let's Encrypt, CN=R13"
+25985893121,2026-05-01,2026-07-30,"copilot-billing-preview.github.com","copilot-billing-preview.github.com","C=US, O=Let's Encrypt, CN=R13"
+26138471289,2026-05-04,2026-08-01,"*.github.com","*.github.com
+github.com","C=GB, O=Sectigo Limited, CN=Sectigo Public Server Authentication CA DV E36"
+26138471647,2026-05-04,2026-08-01,"*.github.com","*.github.com
+github.com","C=GB, O=Sectigo Limited, CN=Sectigo Public Server Authentication CA DV E36"
+26138410901,2026-05-04,2026-08-01,"github.com","github.com
+www.github.com","C=GB, O=Sectigo Limited, CN=Sectigo Public Server Authentication CA DV E36"
+26138410612,2026-05-04,2026-08-01,"github.com","github.com
+www.github.com","C=GB, O=Sectigo Limited, CN=Sectigo Public Server Authentication CA DV E36"
+26138256230,2026-05-04,2026-08-01,"*.octocaptcha.review-lab.github.com","*.octocaptcha.review-lab.github.com
+octocaptcha.review-lab.github.com","C=GB, O=Sectigo Limited, CN=Sectigo Public Server Authentication CA DV R36"
+26046424098,2026-05-04,2026-08-01,"*.octocaptcha.review-lab.github.com","*.octocaptcha.review-lab.github.com
+octocaptcha.review-lab.github.com","C=GB, O=Sectigo Limited, CN=Sectigo Public Server Authentication CA DV R36"
+26149633602,2026-05-05,2026-08-02,"*.github.com","*.github.com
+github.com","C=GB, O=Sectigo Limited, CN=Sectigo Public Server Authentication CA DV R36"
+26149633701,2026-05-05,2026-08-02,"*.github.com","*.github.com
+github.com","C=GB, O=Sectigo Limited, CN=Sectigo Public Server Authentication CA DV R36"
+26076469454,2026-05-05,2026-08-02,"github.com","github.com
+www.github.com","C=GB, O=Sectigo Limited, CN=Sectigo Public Server Authentication CA DV E36"
+26149652545,2026-05-05,2026-08-02,"github.com","github.com
+www.github.com","C=GB, O=Sectigo Limited, CN=Sectigo Public Server Authentication CA DV E36"
+26078301460,2026-05-05,2026-08-03,"copilot-reports.github.com","copilot-reports.github.com","C=US, O=Let's Encrypt, CN=R13"
+26077380122,2026-05-05,2026-08-03,"copilot-reports.github.com","copilot-reports.github.com","C=US, O=Let's Encrypt, CN=R13"
+26156695637,2026-05-07,2026-08-05,"bug-bash.github.com","bug-bash.github.com","C=US, O=Let's Encrypt, CN=R13"
+26156715871,2026-05-07,2026-08-05,"bug-bash.github.com","bug-bash.github.com","C=US, O=Let's Encrypt, CN=R13"
+26163164242,2026-05-07,2026-08-05,"awesome-copilot.github.com","awesome-copilot.github.com","C=US, O=Let's Encrypt, CN=R12"
+26163663362,2026-05-07,2026-08-05,"awesome-copilot.github.com","awesome-copilot.github.com","C=US, O=Let's Encrypt, CN=R12"
+26199834158,2026-05-09,2026-08-07,"asset-generator.github.com","asset-generator.github.com","C=US, O=Let's Encrypt, CN=R12"
+26199836177,2026-05-09,2026-08-07,"asset-generator.github.com","asset-generator.github.com","C=US, O=Let's Encrypt, CN=R12"
+26495782136,2026-05-20,2026-08-18,"model-launchkit.github.com","model-launchkit.github.com","C=US, O=Let's Encrypt, CN=R12"
+26493901760,2026-05-20,2026-08-18,"model-launchkit.github.com","model-launchkit.github.com","C=US, O=Let's Encrypt, CN=R12"
+26735443831,2026-05-29,2026-08-27,"communication.github.com","communication.github.com
+m.communication.github.com
+res.communication.github.com
+t.communication.github.com","C=AT, O=ZeroSSL GmbH, CN=ZeroSSL RSA DV SSL CA 2"
+26735441937,2026-05-29,2026-08-27,"communication.github.com","communication.github.com
+m.communication.github.com
+res.communication.github.com
+t.communication.github.com","C=AT, O=ZeroSSL GmbH, CN=ZeroSSL RSA DV SSL CA 2"
+26743968501,2026-05-29,2026-08-27,"vpn-ca.iad.github.com","vpn-ca.iad.github.com","C=US, O=Let's Encrypt, CN=YR2"
+26743969214,2026-05-29,2026-08-27,"vpn-ca.iad.github.com","vpn-ca.iad.github.com","C=US, O=Let's Encrypt, CN=YR2"
+26743520343,2026-05-30,2026-08-27,"*.smtp.github.com","*.smtp.github.com
+smtp.github.com","C=GB, O=Sectigo Limited, CN=Sectigo Public Server Authentication CA DV R36"
+26743519132,2026-05-30,2026-08-27,"*.smtp.github.com","*.smtp.github.com
+smtp.github.com","C=GB, O=Sectigo Limited, CN=Sectigo Public Server Authentication CA DV R36"
+26846556512,2026-06-03,2026-09-01,"spotlights-feed.github.com","spotlights-feed.github.com","C=US, O=Let's Encrypt, CN=YR1"
+26846547524,2026-06-03,2026-09-01,"spotlights-feed.github.com","spotlights-feed.github.com","C=US, O=Let's Encrypt, CN=YR1"
+26898575700,2026-06-04,2026-09-02,"*.proxima-review-lab.github.com","*.proxima-review-lab.github.com
+proxima-review-lab.github.com","C=US, O=Let's Encrypt, CN=YR1"
+26898585885,2026-06-04,2026-09-02,"*.proxima-review-lab.github.com","*.proxima-review-lab.github.com
+proxima-review-lab.github.com","C=US, O=Let's Encrypt, CN=YR1"
+26898798191,2026-06-04,2026-09-02,"*.github.io","*.github.com
+github.com","C=US, O=Let's Encrypt, CN=YR2"
+26898793347,2026-06-04,2026-09-02,"*.github.io","*.github.com
+github.com","C=US, O=Let's Encrypt, CN=YR2"
+26918348053,2026-06-05,2026-09-03,"design-camp.github.com","design-camp.github.com","C=US, O=Let's Encrypt, CN=YR2"
+26918343994,2026-06-05,2026-09-03,"design-camp.github.com","design-camp.github.com","C=US, O=Let's Encrypt, CN=YR2"
+26924470736,2026-06-05,2026-09-03,"ghicons.github.com","ghicons.github.com","C=US, O=Let's Encrypt, CN=YR2"
+26924458352,2026-06-05,2026-09-03,"ghicons.github.com","ghicons.github.com","C=US, O=Let's Encrypt, CN=YR2"
+26927230394,2026-06-06,2026-09-03,"emails.github.com","emails.github.com","C=GB, O=Sectigo Limited, CN=Sectigo Public Server Authentication CA DV R36"
+26927230551,2026-06-06,2026-09-03,"emails.github.com","emails.github.com","C=GB, O=Sectigo Limited, CN=Sectigo Public Server Authentication CA DV R36"
+26928007283,2026-06-06,2026-09-03,"github.com","github.com
+www.github.com","C=GB, O=Sectigo Limited, CN=Sectigo Public Server Authentication CA DV R36"
+26928006870,2026-06-06,2026-09-03,"github.com","github.com
+www.github.com","C=GB, O=Sectigo Limited, CN=Sectigo Public Server Authentication CA DV R36"
+26927565367,2026-06-06,2026-09-03,"mailing.github.com","mailing.github.com","C=GB, O=Sectigo Limited, CN=Sectigo Public Server Authentication CA DV R36"
+26927565692,2026-06-06,2026-09-03,"mailing.github.com","mailing.github.com","C=GB, O=Sectigo Limited, CN=Sectigo Public Server Authentication CA DV R36"
+26927695013,2026-06-06,2026-09-03,"*.pkg.github.com","*.pkg.github.com
+pkg.github.com","C=GB, O=Sectigo Limited, CN=Sectigo Public Server Authentication CA DV R36"
+26927692562,2026-06-06,2026-09-03,"*.pkg.github.com","*.pkg.github.com
+pkg.github.com","C=GB, O=Sectigo Limited, CN=Sectigo Public Server Authentication CA DV R36"
+26927614120,2026-06-06,2026-09-03,"*.review-lab.github.com","*.review-lab.github.com
+review-lab.github.com","C=GB, O=Sectigo Limited, CN=Sectigo Public Server Authentication CA DV R36"
+26927558398,2026-06-06,2026-09-03,"*.review-lab.github.com","*.review-lab.github.com
+review-lab.github.com","C=GB, O=Sectigo Limited, CN=Sectigo Public Server Authentication CA DV R36"
+27108839830,2026-06-12,2026-09-09,"*.github.com","*.github.com
+github.com","C=GB, O=Sectigo Limited, CN=Sectigo Public Server Authentication CA DV R36"
+27105277295,2026-06-12,2026-09-09,"*.github.com","*.github.com
+github.com","C=GB, O=Sectigo Limited, CN=Sectigo Public Server Authentication CA DV R36"
+27127587248,2026-06-12,2026-12-26,"gsnlink.github.com","gsnlink.github.com","C=US, O=Amazon, CN=Amazon RSA 2048 M04"
+27265751983,2026-06-12,2026-12-26,"gsnlink.github.com","gsnlink.github.com","C=US, O=Amazon, CN=Amazon RSA 2048 M04"
+27144941553,2026-06-13,2026-09-11,"livesend.github.com","livesend.github.com","C=US, O=Let's Encrypt, CN=YR2"
+27144939203,2026-06-13,2026-09-11,"livesend.github.com","livesend.github.com","C=US, O=Let's Encrypt, CN=YR2"
+27166012929,2026-06-14,2026-09-11,"*.registry.github.com","*.registry.github.com
+registry.github.com","C=GB, O=Sectigo Limited, CN=Sectigo Public Server Authentication CA DV R36"
+27166006129,2026-06-14,2026-09-11,"*.registry.github.com","*.registry.github.com
+registry.github.com","C=GB, O=Sectigo Limited, CN=Sectigo Public Server Authentication CA DV R36"
+27313642852,2026-06-15,2026-12-15,"dev.gtm.github.com","dev.gtm.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=GeoTrust TLS RSA CA G1"
+27212647776,2026-06-15,2026-12-15,"dev.gtm.github.com","dev.gtm.github.com","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=GeoTrust TLS RSA CA G1"
+27201806107,2026-06-15,2026-09-13,"ducky.github.com","ducky.github.com","C=US, O=Let's Encrypt, CN=YR2"
+27201810410,2026-06-15,2026-09-13,"ducky.github.com","ducky.github.com","C=US, O=Let's Encrypt, CN=YR2"
+27578788123,2026-06-29,2026-09-27,"gameoff.github.com","gameoff.github.com","C=US, O=Let's Encrypt, CN=YR1"
+27578783124,2026-06-29,2026-09-27,"gameoff.github.com","gameoff.github.com","C=US, O=Let's Encrypt, CN=YR1"
+27603953549,2026-06-30,2026-09-28,"copilot-billing-preview.github.com","copilot-billing-preview.github.com","C=US, O=Let's Encrypt, CN=YR1"
+27603950069,2026-06-30,2026-09-28,"copilot-billing-preview.github.com","copilot-billing-preview.github.com","C=US, O=Let's Encrypt, CN=YR1"
+27629587350,2026-07-02,2026-09-29,"*.github.com","*.github.com
+github.com","C=GB, O=Sectigo Limited, CN=Sectigo Public Server Authentication CA DV E36"
+27629588028,2026-07-02,2026-09-29,"*.github.com","*.github.com
+github.com","C=GB, O=Sectigo Limited, CN=Sectigo Public Server Authentication CA DV E36"
+27629386251,2026-07-02,2026-09-29,"*.octocaptcha.review-lab.github.com","*.octocaptcha.review-lab.github.com
+octocaptcha.review-lab.github.com","C=GB, O=Sectigo Limited, CN=Sectigo Public Server Authentication CA DV R36"
+27629386556,2026-07-02,2026-09-29,"*.octocaptcha.review-lab.github.com","*.octocaptcha.review-lab.github.com
+octocaptcha.review-lab.github.com","C=GB, O=Sectigo Limited, CN=Sectigo Public Server Authentication CA DV R36"
+27654300613,2026-07-03,2026-09-30,"*.github.com","*.github.com
+github.com","C=GB, O=Sectigo Limited, CN=Sectigo Public Server Authentication CA DV R36"
+27654300697,2026-07-03,2026-09-30,"*.github.com","*.github.com
+github.com","C=GB, O=Sectigo Limited, CN=Sectigo Public Server Authentication CA DV R36"
+27654017677,2026-07-03,2026-09-30,"github.com","github.com
+www.github.com","C=GB, O=Sectigo Limited, CN=Sectigo Public Server Authentication CA DV E36"
+27654017534,2026-07-03,2026-09-30,"github.com","github.com
+www.github.com","C=GB, O=Sectigo Limited, CN=Sectigo Public Server Authentication CA DV E36"
+27676959669,2026-07-03,2026-10-01,"copilot-reports.github.com","copilot-reports.github.com","C=US, O=Let's Encrypt, CN=YR1"
+27676968516,2026-07-03,2026-10-01,"copilot-reports.github.com","copilot-reports.github.com","C=US, O=Let's Encrypt, CN=YR1"
+27747654253,2026-07-07,2026-10-05,"awesome-copilot.github.com","awesome-copilot.github.com","C=US, O=Let's Encrypt, CN=YR2"
+27747578413,2026-07-07,2026-10-05,"awesome-copilot.github.com","awesome-copilot.github.com","C=US, O=Let's Encrypt, CN=YR2"
+27759783689,2026-07-07,2026-10-05,"bug-bash.github.com","bug-bash.github.com","C=US, O=Let's Encrypt, CN=YR2"
+27759778723,2026-07-07,2026-10-05,"bug-bash.github.com","bug-bash.github.com","C=US, O=Let's Encrypt, CN=YR2"
+27777569951,2026-07-08,2026-10-06,"asset-generator.github.com","asset-generator.github.com","C=US, O=Let's Encrypt, CN=YR2"
+27777566568,2026-07-08,2026-10-06,"asset-generator.github.com","asset-generator.github.com","C=US, O=Let's Encrypt, CN=YR2"
+28067136316,2026-07-19,2026-10-17,"model-launchkit.github.com","model-launchkit.github.com","C=US, O=Let's Encrypt, CN=YR1"
+28067130510,2026-07-19,2026-10-17,"model-launchkit.github.com","model-launchkit.github.com","C=US, O=Let's Encrypt, CN=YR1"
+28137451358,2026-07-21,2026-10-19,"ws.support.github.com","ws.support.github.com","C=US, O=Let's Encrypt, CN=YR2"
+28137460538,2026-07-21,2026-10-19,"ws.support.github.com","ws.support.github.com","C=US, O=Let's Encrypt, CN=YR2"
+28137456264,2026-07-21,2026-10-19,"api.security.github.com","api.security.github.com","C=US, O=Let's Encrypt, CN=YR1"
+28137468158,2026-07-21,2026-10-19,"api.security.github.com","api.security.github.com","C=US, O=Let's Encrypt, CN=YR1"
+28149404798,2026-07-22,2026-10-20,"api.security.github.com","api.security.github.com","C=US, O=Let's Encrypt, CN=YR2"
+28149401176,2026-07-22,2026-10-20,"api.security.github.com","api.security.github.com","C=US, O=Let's Encrypt, CN=YR2"
+28149397542,2026-07-22,2026-10-20,"ws.support.github.com","ws.support.github.com","C=US, O=Let's Encrypt, CN=YR2"
+28149407427,2026-07-22,2026-10-20,"ws.support.github.com","ws.support.github.com","C=US, O=Let's Encrypt, CN=YR2"
+28166498840,2026-07-22,2026-10-20,"support.enterprise.github.com","support.enterprise.github.com","C=US, O=Let's Encrypt, CN=YR2"
+28166484989,2026-07-22,2026-10-20,"support.enterprise.github.com","support.enterprise.github.com","C=US, O=Let's Encrypt, CN=YR2"
+28220567579,2026-07-24,2026-10-22,"api.mcp.github.com","api.mcp.github.com","C=US, O=Let's Encrypt, CN=YR2"
+28220554587,2026-07-24,2026-10-22,"api.mcp.github.com","api.mcp.github.com","C=US, O=Let's Encrypt, CN=YR2"
+28302818161,2026-07-27,2026-10-25,"classroom.github.com","classroom.github.com","C=US, O=Let's Encrypt, CN=YR1"
+28302816983,2026-07-27,2026-10-25,"classroom.github.com","classroom.github.com","C=US, O=Let's Encrypt, CN=YR1"
+28302841562,2026-07-27,2026-10-25,"classroom.github.com","classroom.github.com","C=US, O=Let's Encrypt, CN=YR1"
+28302835259,2026-07-27,2026-10-25,"classroom.github.com","classroom.github.com","C=US, O=Let's Encrypt, CN=YR1"
+28302872732,2026-07-27,2026-10-25,"classroom.github.com","classroom.github.com","C=US, O=Let's Encrypt, CN=YR1"
+28302875101,2026-07-27,2026-10-25,"classroom.github.com","classroom.github.com","C=US, O=Let's Encrypt, CN=YR1"
+28305562484,2026-07-27,2026-10-25,"vpn-ca.iad.github.com","vpn-ca.iad.github.com","C=US, O=Let's Encrypt, CN=YR2"
+28305538527,2026-07-27,2026-10-25,"vpn-ca.iad.github.com","vpn-ca.iad.github.com","C=US, O=Let's Encrypt, CN=YR2"
+28305442116,2026-07-28,2026-10-25,"*.smtp.github.com","*.smtp.github.com
+smtp.github.com","C=GB, O=Sectigo Limited, CN=Sectigo Public Server Authentication CA DV R36"
+28305450233,2026-07-28,2026-10-25,"*.smtp.github.com","*.smtp.github.com
+smtp.github.com","C=GB, O=Sectigo Limited, CN=Sectigo Public Server Authentication CA DV R36"
+28306827666,2026-07-28,2026-10-26,"classroom.github.com","classroom.github.com","C=US, O=Let's Encrypt, CN=YR1"
+28306851484,2026-07-28,2026-10-26,"classroom.github.com","classroom.github.com","C=US, O=Let's Encrypt, CN=YR1"
+28306865644,2026-07-28,2026-10-26,"classroom.github.com","classroom.github.com","C=US, O=Let's Encrypt, CN=YR2"
+28306867393,2026-07-28,2026-10-26,"classroom.github.com","classroom.github.com","C=US, O=Let's Encrypt, CN=YR2"
+28306907758,2026-07-28,2026-10-26,"classroom.github.com","classroom.github.com","C=US, O=Let's Encrypt, CN=YR1"
+28306892666,2026-07-28,2026-10-26,"classroom.github.com","classroom.github.com","C=US, O=Let's Encrypt, CN=YR1"
+28325019029,2026-07-28,2026-10-26,"classroom.github.com","classroom.github.com","C=US, O=Let's Encrypt, CN=YR1"
+28325016810,2026-07-28,2026-10-26,"classroom.github.com","classroom.github.com","C=US, O=Let's Encrypt, CN=YR1"
+28325064198,2026-07-28,2026-10-26,"classroom.github.com","classroom.github.com","C=US, O=Let's Encrypt, CN=YR2"
+28325072437,2026-07-28,2026-10-26,"classroom.github.com","classroom.github.com","C=US, O=Let's Encrypt, CN=YR2"
+28453638770,2026-08-02,2026-10-31,"spotlights-feed.github.com","spotlights-feed.github.com","C=US, O=Let's Encrypt, CN=YR2"
+28453632039,2026-08-02,2026-10-31,"spotlights-feed.github.com","spotlights-feed.github.com","C=US, O=Let's Encrypt, CN=YR2"
+28476249449,2026-08-02,2026-10-31,"*.github.io","*.github.com
+github.com","C=US, O=Let's Encrypt, CN=YR1"
+28476246866,2026-08-02,2026-10-31,"*.github.io","*.github.com
+github.com","C=US, O=Let's Encrypt, CN=YR1"
+28491400633,2026-08-03,2026-11-01,"classroom.github.com","classroom.github.com","C=US, O=Let's Encrypt, CN=YR1"
+28491406682,2026-08-03,2026-11-01,"classroom.github.com","classroom.github.com","C=US, O=Let's Encrypt, CN=YR1"
+28510606651,2026-08-04,2026-11-01,"emails.github.com","emails.github.com","C=GB, O=Sectigo Limited, CN=Sectigo Public Server Authentication CA DV R36"
+28510607316,2026-08-04,2026-11-01,"emails.github.com","emails.github.com","C=GB, O=Sectigo Limited, CN=Sectigo Public Server Authentication CA DV R36"
+28510817954,2026-08-04,2026-11-01,"github.com","github.com
+www.github.com","C=GB, O=Sectigo Limited, CN=Sectigo Public Server Authentication CA DV R36"
+28510818037,2026-08-04,2026-11-01,"github.com","github.com
+www.github.com","C=GB, O=Sectigo Limited, CN=Sectigo Public Server Authentication CA DV R36"
+28510709935,2026-08-04,2026-11-01,"mailing.github.com","mailing.github.com","C=GB, O=Sectigo Limited, CN=Sectigo Public Server Authentication CA DV R36"
+28510710174,2026-08-04,2026-11-01,"mailing.github.com","mailing.github.com","C=GB, O=Sectigo Limited, CN=Sectigo Public Server Authentication CA DV R36"
+28510764598,2026-08-04,2026-11-01,"*.pkg.github.com","*.pkg.github.com
+pkg.github.com","C=GB, O=Sectigo Limited, CN=Sectigo Public Server Authentication CA DV R36"
+28510764389,2026-08-04,2026-11-01,"*.pkg.github.com","*.pkg.github.com
+pkg.github.com","C=GB, O=Sectigo Limited, CN=Sectigo Public Server Authentication CA DV R36"
+28511172820,2026-08-04,2026-11-01,"*.review-lab.github.com","*.review-lab.github.com
+review-lab.github.com","C=GB, O=Sectigo Limited, CN=Sectigo Public Server Authentication CA DV R36"
+28511173702,2026-08-04,2026-11-01,"*.review-lab.github.com","*.review-lab.github.com
+review-lab.github.com","C=GB, O=Sectigo Limited, CN=Sectigo Public Server Authentication CA DV R36"
+28529006700,2026-08-04,2026-11-02,"classroom.github.com","classroom.github.com","C=US, O=Let's Encrypt, CN=YR1"
+28528991198,2026-08-04,2026-11-02,"classroom.github.com","classroom.github.com","C=US, O=Let's Encrypt, CN=YR1"
+28542686885,2026-08-05,2026-11-03,"design-camp.github.com","design-camp.github.com","C=US, O=Let's Encrypt, CN=YR2"
+28542689312,2026-08-05,2026-11-03,"design-camp.github.com","design-camp.github.com","C=US, O=Let's Encrypt, CN=YR2"
+28547065448,2026-08-05,2026-11-03,"ghicons.github.com","ghicons.github.com","C=US, O=Let's Encrypt, CN=YR2"
+28547065695,2026-08-05,2026-11-03,"ghicons.github.com","ghicons.github.com","C=US, O=Let's Encrypt, CN=YR2"
+28661623961,2026-08-09,2026-11-06,"*.examadmin.github.com","*.examadmin.github.com
+examadmin.github.com","C=GB, O=Sectigo Limited, CN=Sectigo Public Server Authentication CA DV R36"
+28661623958,2026-08-09,2026-11-06,"*.examadmin.github.com","*.examadmin.github.com
+examadmin.github.com","C=GB, O=Sectigo Limited, CN=Sectigo Public Server Authentication CA DV R36"
+28661681109,2026-08-09,2026-11-06,"*.examregistration-api.github.com","*.examregistration-api.github.com
+examregistration-api.github.com","C=GB, O=Sectigo Limited, CN=Sectigo Public Server Authentication CA DV R36"
+28661680418,2026-08-09,2026-11-06,"*.examregistration-api.github.com","*.examregistration-api.github.com
+examregistration-api.github.com","C=GB, O=Sectigo Limited, CN=Sectigo Public Server Authentication CA DV R36"
+28661756034,2026-08-09,2026-11-06,"*.examregistration-uat-api.github.com","*.examregistration-uat-api.github.com
+examregistration-uat-api.github.com","C=GB, O=Sectigo Limited, CN=Sectigo Public Server Authentication CA DV R36"
+28661755950,2026-08-09,2026-11-06,"*.examregistration-uat-api.github.com","*.examregistration-uat-api.github.com
+examregistration-uat-api.github.com","C=GB, O=Sectigo Limited, CN=Sectigo Public Server Authentication CA DV R36"
+28690332968,2026-08-10,2026-11-07,"*.github.com","*.github.com
+github.com","C=GB, O=Sectigo Limited, CN=Sectigo Public Server Authentication CA DV R36"
+28690333559,2026-08-10,2026-11-07,"*.github.com","*.github.com
+github.com","C=GB, O=Sectigo Limited, CN=Sectigo Public Server Authentication CA DV R36"
+28756224961,2026-08-12,2026-11-09,"*.registry.github.com","*.registry.github.com
+registry.github.com","C=GB, O=Sectigo Limited, CN=Sectigo Public Server Authentication CA DV R36"
+28756212227,2026-08-12,2026-11-09,"*.registry.github.com","*.registry.github.com
+registry.github.com","C=GB, O=Sectigo Limited, CN=Sectigo Public Server Authentication CA DV R36"
+28894350321,2026-08-14,2026-11-12,"livesend.github.com","livesend.github.com","C=US, O=Let's Encrypt, CN=YR2"
+28840496781,2026-08-14,2026-11-12,"livesend.github.com","livesend.github.com","C=US, O=Let's Encrypt, CN=YR2"
+28849204446,2026-08-14,2026-11-12,"ducky.github.com","ducky.github.com","C=US, O=Let's Encrypt, CN=YR1"
+28834079905,2026-08-14,2026-11-12,"ducky.github.com","ducky.github.com","C=US, O=Let's Encrypt, CN=YR1"
+28865610444,2026-08-14,2026-11-12,"ws.help.github.com","ws.help.github.com","C=US, O=Let's Encrypt, CN=YR1"
+28840262177,2026-08-14,2026-11-12,"ws.help.github.com","ws.help.github.com","C=US, O=Let's Encrypt, CN=YR1"
+28907814728,2026-08-16,2026-11-13,"github.com","garage.github.com
+gist.github.com
+github.com
+www.github.com","C=GB, O=Sectigo Limited, CN=Sectigo Public Server Authentication CA DV R36"
+28907814145,2026-08-16,2026-11-13,"github.com","garage.github.com
+gist.github.com
+github.com
+www.github.com","C=GB, O=Sectigo Limited, CN=Sectigo Public Server Authentication CA DV R36"
+28975378749,2026-08-18,2026-11-16,"communication.github.com","communication.github.com
+m.communication.github.com
+res.communication.github.com
+t.communication.github.com","C=AT, O=ZeroSSL GmbH, CN=ZeroSSL RSA DV SSL CA 2"
+28975392447,2026-08-18,2026-11-16,"communication.github.com","communication.github.com
+m.communication.github.com
+res.communication.github.com
+t.communication.github.com","C=AT, O=ZeroSSL GmbH, CN=ZeroSSL RSA DV SSL CA 2"
+28941777803,2026-08-18,2026-11-16,"dev-days.github.com","dev-days.github.com","C=US, O=Let's Encrypt, CN=YR2"
+28913315804,2026-08-18,2026-11-16,"dev-days.github.com","dev-days.github.com","C=US, O=Let's Encrypt, CN=YR2"
+28949689995,2026-08-19,2026-11-17,"communication.github.com","communication.github.com
+m.communication.github.com
+res.communication.github.com
+t.communication.github.com","C=US, O=Let's Encrypt, CN=YR1"
+28973282985,2026-08-19,2026-11-17,"communication.github.com","communication.github.com
+m.communication.github.com
+res.communication.github.com
+t.communication.github.com","C=US, O=Let's Encrypt, CN=YR1"
+29345217214,2026-08-28,2026-11-26,"gameoff.github.com","gameoff.github.com","C=US, O=Let's Encrypt, CN=YR2"
+29131414669,2026-08-28,2026-11-26,"gameoff.github.com","gameoff.github.com","C=US, O=Let's Encrypt, CN=YR2"
+29491151568,2026-08-30,2026-11-27,"*.github.com","*.github.com
+github.com","C=GB, O=Sectigo Limited, CN=Sectigo Public Server Authentication CA DV E36"
+29491150310,2026-08-30,2026-11-27,"*.github.com","*.github.com
+github.com","C=GB, O=Sectigo Limited, CN=Sectigo Public Server Authentication CA DV E36"
+29490431429,2026-08-30,2026-11-27,"*.octocaptcha.review-lab.github.com","*.octocaptcha.review-lab.github.com
+octocaptcha.review-lab.github.com","C=GB, O=Sectigo Limited, CN=Sectigo Public Server Authentication CA DV R36"
+29147563935,2026-08-30,2026-11-27,"*.octocaptcha.review-lab.github.com","*.octocaptcha.review-lab.github.com
+octocaptcha.review-lab.github.com","C=GB, O=Sectigo Limited, CN=Sectigo Public Server Authentication CA DV R36"
+29164720548,2026-08-30,2026-11-28,"copilot-billing-preview.github.com","copilot-billing-preview.github.com","C=US, O=Let's Encrypt, CN=YR1"
+29176760909,2026-08-30,2026-11-28,"copilot-billing-preview.github.com","copilot-billing-preview.github.com","C=US, O=Let's Encrypt, CN=YR1"
+29554656163,2026-08-31,2026-11-28,"*.github.com","*.github.com
+github.com","C=GB, O=Sectigo Limited, CN=Sectigo Public Server Authentication CA DV R36"
+29554656437,2026-08-31,2026-11-28,"*.github.com","*.github.com
+github.com","C=GB, O=Sectigo Limited, CN=Sectigo Public Server Authentication CA DV R36"
+29650991223,2026-09-01,2026-11-29,"github.com","github.com
+www.github.com","C=GB, O=Sectigo Limited, CN=Sectigo Public Server Authentication CA DV E36"
+29547128909,2026-09-01,2026-11-29,"github.com","github.com
+www.github.com","C=GB, O=Sectigo Limited, CN=Sectigo Public Server Authentication CA DV E36"
+29212308008,2026-09-01,2026-11-30,"copilot-reports.github.com","copilot-reports.github.com","C=US, O=Let's Encrypt, CN=YR2"
+29212306539,2026-09-01,2026-11-30,"copilot-reports.github.com","copilot-reports.github.com","C=US, O=Let's Encrypt, CN=YR2"
+29375042519,2026-09-05,2026-12-04,"awesome-copilot.github.com","awesome-copilot.github.com","C=US, O=Let's Encrypt, CN=YR2"
+29375078172,2026-09-05,2026-12-04,"awesome-copilot.github.com","awesome-copilot.github.com","C=US, O=Let's Encrypt, CN=YR2"
+29713060449,2026-09-05,2026-12-04,"bug-bash.github.com","bug-bash.github.com","C=US, O=Let's Encrypt, CN=YR1"
+29520918193,2026-09-17,2026-12-16,"skills.github.com","skills.github.com","C=US, O=Let's Encrypt, CN=YR2"
+29533647640,2026-09-17,2026-12-16,"model-launchkit.github.com","model-launchkit.github.com","C=US, O=Let's Encrypt, CN=YR1"
+29561440932,2026-09-18,2026-12-17,"ws.support.github.com","ws.support.github.com","C=US, O=Let's Encrypt, CN=YR1"
+29650544395,2026-09-18,2026-12-17,"ws.support.github.com","ws.support.github.com","C=US, O=Let's Encrypt, CN=YR1"
+29650579160,2026-09-18,2026-12-17,"api.security.github.com","api.security.github.com","C=US, O=Let's Encrypt, CN=YR1"
+29561251142,2026-09-18,2026-12-17,"api.security.github.com","api.security.github.com","C=US, O=Let's Encrypt, CN=YR1"
+29675824784,2026-09-19,2026-12-18,"api.security.github.com","api.security.github.com","C=US, O=Let's Encrypt, CN=YR2"
+29676117857,2026-09-19,2026-12-18,"ws.support.github.com","ws.support.github.com","C=US, O=Let's Encrypt, CN=YR1"
+29675618468,2026-09-19,2026-12-18,"ws.support.github.com","ws.support.github.com","C=US, O=Let's Encrypt, CN=YR1"
+29767932861,2026-09-19,2026-12-18,"support.enterprise.github.com","support.enterprise.github.com","C=US, O=Let's Encrypt, CN=YR2"
+29569232199,2026-09-25,2026-12-23,"*.smtp.github.com","*.smtp.github.com
+smtp.github.com","C=GB, O=Sectigo Limited, CN=Sectigo Public Server Authentication CA DV R36"
+29599214266,2026-10-02,2026-12-30,"*.pkg.github.com","*.pkg.github.com
+pkg.github.com","C=GB, O=Sectigo Limited, CN=Sectigo Public Server Authentication CA DV R36"
+29663329007,2026-10-04,2027-01-02,"ghicons.github.com","ghicons.github.com","C=US, O=Let's Encrypt, CN=YR2"
+29723056449,2026-10-04,2027-01-02,"ghicons.github.com","ghicons.github.com","C=US, O=Let's Encrypt, CN=YR2"
+29798834937,2026-10-04,2027-01-02,"design-camp.github.com","design-camp.github.com","C=US, O=Let's Encrypt, CN=YR1"
+29701320122,2026-10-08,2027-01-05,"*.github.com","*.github.com
+github.com","C=GB, O=Sectigo Limited, CN=Sectigo Public Server Authentication CA DV R36"
+29740567377,2026-10-10,2027-01-07,"*.registry.github.com","*.registry.github.com
+registry.github.com","C=GB, O=Sectigo Limited, CN=Sectigo Public Server Authentication CA DV R36"
+29824981846,2026-10-14,2027-01-11,"github.com","garage.github.com
+gist.github.com
+github.com
+www.github.com","C=GB, O=Sectigo Limited, CN=Sectigo Public Server Authentication CA DV R36"

@@ -1,0 +1,192 @@
+##CLOUDFLARE — 1.1.1.1
+
+$ nslookup -type=NS github.com 1.1.1.1
+Server: 1.1.1.1
+Address: 1.1.1.1#53
+Non-authoritative answer:
+github.com nameserver = dns1.p08.nsone.net.
+github.com nameserver = dns2.p08.nsone.net.
+github.com nameserver = dns3.p08.nsone.net.
+github.com nameserver = dns4.p08.nsone.net.
+github.com nameserver = ns-1283.awsdns-32.org.
+github.com nameserver = ns-1707.awsdns-21.co.uk.
+github.com nameserver = ns-421.awsdns-52.com.
+github.com nameserver = ns-520.awsdns-01.net.
+
+$ nslookup -type=SOA github.com 1.1.1.1
+Server: 1.1.1.1
+Address: 1.1.1.1#53
+Non-authoritative answer:
+github.com
+  origin = dns1.p08.nsone.net
+  mail addr = hostmaster.nsone.net
+  serial = 1656468023
+  refresh = 43200
+  retry = 7200
+  expire = 1209600
+  minimum = 3600
+
+$ nslookup -type=MX github.com 1.1.1.1
+Server: 1.1.1.1
+Address: 1.1.1.1#53
+Non-authoritative answer:
+github.com mail exchanger = 0 github-com.mail.protection.outlook.com.
+
+$ nslookup -type=TXT github.com 1.1.1.1
+;; Truncated, retrying in TCP mode.
+Server: 1.1.1.1
+Address: 1.1.1.1#53
+Non-authoritative answer:
+github.com text = "00Dd0000000hHE0=1TBKg000000TN2r"
+github.com text = "MS=6BF03E6AF5CB689E315FB6199603BABF2C88D805"
+github.com text = "MS=ms44452932"
+github.com text = "MS=ms58704441"
+github.com text = "TAILSCALE-xOzoDvFUzZr5YYVCQFuD"
+github.com text = "adobe-idp-site-verification=b92c9e999aef825edc36e0a3d847d2dbad5b2fc0e05c79ddd7a16139b48ecf4b"
+github.com text = "anthropic-domain-verification-4az7qn=if8YWuRRqwLycGJDooumzHtxm"
+github.com text = "apple-domain-verification=RyQhdzTl6Z6x8ZP4"
+github.com text = "atlassian-domain-verification=jjgw98AKv2aeoYFxiL/VFaoyPkn3undEssTRuMg6C/3Fp/iqhkV4HVV7WjYlVeF8"
+github.com text = "calendly-site-verification=at0DQARi7IZvJtXQAWhMqpmIzpvoBNF7aam5VKKxP"
+github.com text = "cursor-domain-verification-gtfwmt=1rfLOtiTngX5QSxD5HvNKTvm3"
+github.com text = "docusign=087098e3-3d46-47b7-9b4e-8a23028154cd"
+github.com text = "facebook-domain-verification=39xu4jzl7roi7x0n93ldkxjiaarx50"
+github.com text = "google-site-verification=82Le34Flgtd15ojYhHlGF_6g72muSjamlMVThBOJpks"
+github.com text = "google-site-verification=UTM-3akMgubp6tQtgEuAkYNYLyYAvpTnnSrDMWoDR3o"
+github.com text = "jamf-site-verification=XtaPNIYghF_e_xRDI8CjgQ"
+github.com text = "krisp-domain-verification=ZlyiK7XLhnaoUQb2hpak1PLY7dFkl1WE"
+github.com text = "loom-site-verification=f3787154f1154b7880e720a511ea664d"
+github.com text = "miro-verification=d2e174fdb00c71e0bcf58f8e58c3da2dd80dcfa9"
+github.com text = "openai-domain-verification=dv-3nh33eQwdkotMIAzLrIDVZo1"
+github.com text = "serval-domain-verification-ydryhj=qbkiEakpwEpTvHh5fIiCqtaue"
+github.com text = "shopify-verification-code=t1YPwcmvnxZyBycaCpk1MPyWoFs72o"
+github.com text = "stripe-verification=f88ef17321660a01bab1660454192e014defa29ba7b8de9633c69d6b4912217f"
+github.com text = "v=spf1 ip4:192.30.252.0/22 ip4:172.170.10.240/28 ip4:40.78.162.192/28 ip4:172.170.3.48/28 include:spf.protection.outlook.com include:_netblocks.google.com include:_netblocks2.google.com include:mail.zendesk.com include:_spf.salesforce.com include:servers.mcsv.net include:mktomail.com include:sendgrid.net ip4:62.253.227.114 ip4:166.78.69.169 ip4:166.78.69.170 ip4:166.78.71.131 ~all"
+
+$ nslookup -type=AAAA github.com 1.1.1.1
+Server: 1.1.1.1
+Address: 1.1.1.1#53
+Non-authoritative answer:
+*** Can't find github.com: No answer
+
+$ nslookup -type=A github.com 1.1.1.1
+Server: 1.1.1.1
+Address: 1.1.1.1#53
+Non-authoritative answer:
+Name: github.com
+Address: 140.82.121.3
+
+$ nslookup -type=PTR 140.82.121.3 1.1.1.1
+Server: 1.1.1.1
+Address: 1.1.1.1#53
+Non-authoritative answer:
+3.121.82.140.in-addr.arpa name = lb-140-82-121-3-fra.github.com.
+
+$ nslookup -type=PTR 140.82.121.4 1.1.1.1
+Server: 1.1.1.1
+Address: 1.1.1.1#53
+Non-authoritative answer:
+4.121.82.140.in-addr.arpa name = lb-140-82-121-4-fra.github.com.
+
+$ nslookup -type=CAA github.com 1.1.1.1
+Server: 1.1.1.1
+Address: 1.1.1.1#53
+Non-authoritative answer:
+github.com rdata_257 = 0 issue "digicert.com"
+github.com rdata_257 = 0 issue "globalsign.com"
+github.com rdata_257 = 0 issue "letsencrypt.org"
+github.com rdata_257 = 0 issue "sectigo.com"
+github.com rdata_257 = 0 issuewild "digicert.com"
+github.com rdata_257 = 0 issuewild "letsencrypt.org"
+github.com rdata_257 = 0 issuewild "sectigo.com"
+
+
+
+
+##QUAD9 — 9.9.9.9
+
+$ nslookup -type=NS github.com 9.9.9.9
+Server: 9.9.9.9
+Address: 9.9.9.9#53
+Non-authoritative answer:
+github.com nameserver = dns4.p08.nsone.net.
+github.com nameserver = ns-1283.awsdns-32.org.
+github.com nameserver = ns-1707.awsdns-21.co.uk.
+github.com nameserver = dns3.p08.nsone.net.
+github.com nameserver = dns2.p08.nsone.net.
+github.com nameserver = ns-520.awsdns-01.net.
+github.com nameserver = dns1.p08.nsone.net.
+github.com nameserver = ns-421.awsdns-52.com.
+
+$ nslookup -type=SOA github.com 9.9.9.9
+Server: 9.9.9.9
+Address: 9.9.9.9#53
+Non-authoritative answer:
+github.com
+  origin = dns1.p08.nsone.net
+  mail addr = hostmaster.nsone.net
+  serial = 1656468023
+  refresh = 43200
+  retry = 7200
+  expire = 1209600
+  minimum = 3600
+
+$ nslookup -type=MX github.com 9.9.9.9
+Server: 9.9.9.9
+Address: 9.9.9.9#53
+Non-authoritative answer:
+github.com mail exchanger = 0 github-com.mail.protection.outlook.com.
+
+$ nslookup -type=TXT github.com 9.9.9.9
+;; Truncated, retrying in TCP mode.
+Server: 9.9.9.9
+Address: 9.9.9.9#53
+Non-authoritative answer:
+github.com text = "facebook-domain-verification=39xu4jzl7roi7x0n93ldkxjiaarx50"
+github.com text = "MS=ms44452932"
+github.com text = "loom-site-verification=f3787154f1154b7880e720a511ea664d"
+github.com text = "serval-domain-verification-ydryhj=qbkiEakpwEpTvHh5fIiCqtaue"
+github.com text = "stripe-verification=f88ef17321660a01bab1660454192e014defa29ba7b8de9633c69d6b4912217f"
+github.com text = "adobe-idp-site-verification=b92c9e999aef825edc36e0a3d847d2dbad5b2fc0e05c79ddd7a16139b48ecf4b"
+github.com text = "krisp-domain-verification=ZlyiK7XLhnaoUQb2hpak1PLY7dFkl1WE"
+github.com text = "shopify-verification-code=t1YPwcmvnxZyBycaCpk1MPyWoFs72o"
+github.com text = "MS=ms58704441"
+github.com text = "00Dd0000000hHE0=1TBKg000000TN2r"
+github.com text = "google-site-verification=82Le34Flgtd15ojYhHlGF_6g72muSjamlMVThBOJpks"
+github.com text = "apple-domain-verification=RyQhdzTl6Z6x8ZP4"
+github.com text = "MS=6BF03E6AF5CB689E315FB6199603BABF2C88D805"
+github.com text = "miro-verification=d2e174fdb00c71e0bcf58f8e58c3da2dd80dcfa9"
+github.com text = "openai-domain-verification=dv-3nh33eQwdkotMIAzLrIDVZo1"
+github.com text = "cursor-domain-verification-gtfwmt=1rfLOtiTngX5QSxD5HvNKTvm3"
+github.com text = "anthropic-domain-verification-4az7qn=if8YWuRRqwLycGJDooumzHtxm"
+github.com text = "TAILSCALE-xOzoDvFUzZr5YYVCQFuD"
+github.com text = "calendly-site-verification=at0DQARi7IZvJtXQAWhMqpmIzpvoBNF7aam5VKKxP"
+github.com text = "google-site-verification=UTM-3akMgubp6tQtgEuAkYNYLyYAvpTnnSrDMWoDR3o"
+github.com text = "jamf-site-verification=XtaPNIYghF_e_xRDI8CjgQ"
+github.com text = "docusign=087098e3-3d46-47b7-9b4e-8a23028154cd"
+github.com text = "atlassian-domain-verification=jjgw98AKv2aeoYFxiL/VFaoyPkn3undEssTRuMg6C/3Fp/iqhkV4HVV7WjYlVeF8"
+github.com text = "v=spf1 ip4:192.30.252.0/22 ip4:172.170.10.240/28 ip4:40.78.162.192/28 ip4:172.170.3.48/28 include:spf.protection.outlook.com include:_netblocks.google.com include:_netblocks2.google.com include:mail.zendesk.com include:_spf.salesforce.com include:servers." "mcsv.net include:mktomail.com include:sendgrid.net ip4:62.253.227.114 ip4:166.78.69.169 ip4:166.78.69.170 ip4:166.78.71.131 ~all"
+
+$ nslookup -type=AAAA github.com 9.9.9.9
+Server: 9.9.9.9
+Address: 9.9.9.9#53
+Non-authoritative answer:
+*** Can't find github.com: No answer
+
+$ nslookup -type=A github.com 9.9.9.9
+Server: 9.9.9.9
+Address: 9.9.9.9#53
+Non-authoritative answer:
+Name: github.com
+Address: 140.82.121.4
+
+$ nslookup -type=CAA github.com 9.9.9.9
+Server: 9.9.9.9
+Address: 9.9.9.9#53
+Non-authoritative answer:
+github.com rdata_257 = 0 issue "digicert.com"
+github.com rdata_257 = 0 issuewild "sectigo.com"
+github.com rdata_257 = 0 issuewild "digicert.com"
+github.com rdata_257 = 0 issuewild "letsencrypt.org"
+github.com rdata_257 = 0 issue "globalsign.com"
+github.com rdata_257 = 0 issue "letsencrypt.org"
+github.com rdata_257 = 0 issue "sectigo.com"
